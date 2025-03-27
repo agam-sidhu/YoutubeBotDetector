@@ -1,3 +1,4 @@
+import json
 import os
 import google_auth_oauthlib.flow
 import googleapiclient.discovery
@@ -21,17 +22,29 @@ def main():
     # print(f'key: {YOUTUBE_API_KEY}')
     # print(f'service name: {API_SERVICE_NAME}')
     # print(f'version: {API_VERSION}')
-    youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey=YOUTUBE_API_KEY)
+    youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey="AIzaSyAiPecVj0SD41x480zXT-nTVSVtm3RY8rs") #use you
 
-    request = youtube.channels().list(
-        part="snippet,contentDetails,statistics",
-        id="UC_x5XG1OV2P6uZZ5FSM9Ttw"
-    )
+    request = youtube.commentThreads().list(
+        part="snippet, replies",
+        videoId ="CH1XGdu-hzQ",         #Gangum style vid
+        textFormat="plainText",         # You can also use 'html' if you prefer
+        maxResults=20,               # Adjust as needed; note that responses are paginated
+        order="relevance"  # This will fetch the top (most relevant) comments
+
+)
 
     response = request.execute()
-
-    print(response)
-
+    
+    # Print the response to the console (optional)
+    # print(response)
+    
+    # Write the response to a text file as formatted JSON
+    with open("comments.txt", "w", encoding="utf-8") as file:
+        for item in response.get("items", []):
+            # Dump the comment thread as formatted JSON
+            file.write(json.dumps(item, indent=4))
+            # Add extra newline to separate each comment thread
+            file.write("\n\n\nNEW COMMENT\n")
 
 if __name__ == "__main__":
     main()

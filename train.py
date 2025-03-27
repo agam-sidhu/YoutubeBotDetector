@@ -1,3 +1,4 @@
+import json
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 import pandas as pd
@@ -7,39 +8,113 @@ from torch.utils.data import Dataset, DataLoader
 from transformers import DistilBertTokenizer
 from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
-from bert_fusion_model import BERTWithMetadata
+from bert import BERTWithMetadata
+import google_auth_oauthlib.flow
+import googleapiclient.discovery
+import googleapiclient.errors
+from tqdm import tqdm
 
-# 1. Load .env and API key
+# Load environment variables (e.g., API keys)
 load_dotenv()
-API_KEY = os.getenv("YOUTUBE_API_KEY")
+YOUTUBE_API_KEY = os.getenv("API-KEY")  # Your YouTube API key
+API_SERVICE_NAME = "youtube"
+API_VERSION = "v3"
 
-# 2. Dummy Dataset (replace with real scraped + labeled data)
-data = pd.DataFrame({
-    'text': [
-        'Click this link now!', 'Nice video!', 'Free crypto giveaway!', 'Sub for sub?', 'Love this content!'
-    ],
-    'like_count': [0, 5, 0, 1, 12],
-    'hour': [3, 15, 2, 5, 20],
-    'viewer_rating': [1, 0, 1, 1, 0],
-    'emoji_count': [3, 0, 5, 1, 0],
-    'has_link': [1, 0, 1, 0, 0],
-    'label': [1, 0, 1, 1, 0]
-})
+def heuristic_label(comment_dict):
+    """
+    Apply heuristic rules to determine a label for a comment.
+    For instance, if the comment text contains spam-related keywords or if it contains a link but no likes,
+    we label it as 1 (potential spam/bot). Otherwise, label it as 0.
+    """
+    text = comment_dict["text"].lower()
+    # List of keywords that might indicate spam or bot activity.
+    spam_keywords = ["click", "subscribe", "free", "crypto", "giveaway", "bot"]
+    
+    # If any spam keyword is found, assign label 1.
+    if any(keyword in text for keyword in spam_keywords):
+        return 1
 
-# 3. Normalize metadata
+    # Alternatively, if the comment has a link but no likes, that might be suspicious.
+    if comment_dict["has_link"] == 1 and comment_dict["like_count"] == 0:
+        return 1
+
+    # Default to 0.
+    return 0
+
+def fetch_youtube_comments(video_id, max_results):
+    """
+    Fetch comments from a given YouTube video, apply heuristic labeling,
+    write each parsed comment to a txt file, and return the results as a pandas DataFrame.
+    """
+    youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey="AIzaSyAiPecVj0SD41x480zXT-nTVSVtm3RY8rs")
+    request = youtube.commentThreads().list(
+        part="snippet",
+        videoId=video_id,
+        textFormat="plainText",
+        maxResults=max_results,
+        order="time"
+    )
+    response = request.execute()
+
+    comments_data = []
+    
+    # Open the file in write mode.
+    with open("comments.txt", "w", encoding="utf-8") as f:
+        for item in tqdm(response.get("items", []), desc="Parsing Comments"):
+            # Extract the snippet of the top-level comment.
+            snippet = item['snippet']['topLevelComment']['snippet']
+            text = snippet.get("textDisplay", "")
+            like_count = snippet.get("likeCount", 0)
+            
+            # Placeholder values for additional metadata.
+            hour = 0              # Placeholder: derive from snippet.get("publishedAt") if needed.
+            viewer_rating = 0     # Placeholder: requires additional info or logic.
+            emoji_count = 0       # Placeholder: could count emojis in text.
+            has_link = 1 if "http" in text else 0
+
+            # Build the comment dictionary.
+            comment_dict = {
+                'text': text,
+                'like_count': like_count,
+                'hour': hour,
+                'viewer_rating': viewer_rating,
+                'emoji_count': emoji_count,
+                'has_link': has_link,
+                # Initially, label is not set.
+            }
+            
+            # Apply heuristic-based labeling.
+            comment_dict['label'] = heuristic_label(comment_dict)
+            
+            comments_data.append(comment_dict)
+            
+            # Write the comment as formatted JSON to the file.
+            f.write(json.dumps(comment_dict, indent=4))
+            f.write("\n\n--- NEW COMMENT ---\n\n")
+        
+    return pd.DataFrame(comments_data)
+
+# Fetch data from YouTube for a specific video.
+video_id = "CH1XGdu-hzQ"  # Gandum style video
+data = fetch_youtube_comments(video_id, max_results=100)
+
+# (Optional) Print the DataFrame to inspect the fetched data.
+print(data.head())
+
+# Preprocess metadata features.
 meta_features = ['like_count', 'hour', 'viewer_rating', 'emoji_count', 'has_link']
 scaler = StandardScaler()
 meta_scaled = scaler.fit_transform(data[meta_features])
 meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
 
-# 4. Tokenize text
+# Tokenize text using the DistilBertTokenizer.
 tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
 encodings = tokenizer(list(data['text']), padding=True, truncation=True, return_tensors='pt')
 
-# 5. Labels
+# Prepare labels.
 labels = torch.tensor(data['label'].values).float().unsqueeze(1)
 
-# 6. Create custom dataset
+# Create a custom Dataset class.
 class YouTubeCommentDataset(Dataset):
     def __init__(self, encodings, metadata, labels):
         self.encodings = encodings
@@ -60,27 +135,53 @@ class YouTubeCommentDataset(Dataset):
 dataset = YouTubeCommentDataset(encodings, meta_tensor, labels)
 loader = DataLoader(dataset, batch_size=2, shuffle=True)
 
-# 7. Initialize model
+# Initialize your BERT-based model.
 model = BERTWithMetadata(metadata_dim=meta_tensor.shape[1])
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 model.to(device)
 
-# 8. Training setup
+# Set up loss function and optimizer.
 criterion = nn.BCELoss()
 optimizer = torch.optim.Adam(model.parameters(), lr=2e-5)
 
-# 9. Training loop (1 epoch for demo)
+# Training loop (1 epoch for demonstration).
+xount = 0
+epochs = 5
+
 model.train()
-for batch in loader:
-    input_ids = batch['input_ids'].to(device)
-    attention_mask = batch['attention_mask'].to(device)
-    metadata = batch['metadata'].to(device)
-    labels = batch['label'].to(device)
+for epoch in range(epochs):
+    print(f"Epoch {epoch+1}/{epochs}")
+    for batch in tqdm(loader, desc="Training"):
+        xount += 1
+        input_ids = batch['input_ids'].to(device)
+        attention_mask = batch['attention_mask'].to(device)
+        metadata = batch['metadata'].to(device)
+        labels_batch = batch['label'].to(device)
 
-    optimizer.zero_grad()
-    outputs = model(input_ids, attention_mask, metadata)
-    loss = criterion(outputs, labels)
-    loss.backward()
-    optimizer.step()
+        optimizer.zero_grad()
+        outputs = model(input_ids, attention_mask, metadata)
+        loss = criterion(outputs, labels_batch)
+        loss.backward()
+        optimizer.step()
 
-    print(f"Loss: {loss.item():.4f}")
+    print(xount, f"Loss: {loss.item():.4f}")
+
+
+# Set the model to training mode
+# model.train()
+
+# # Use tqdm to wrap the DataLoader so you see progress bar
+# for batch in tqdm(loader, desc="Training"):
+#     # Move data to the appropriate device
+#     input_ids = batch['input_ids'].to(device)
+#     attention_mask = batch['attention_mask'].to(device)
+#     metadata = batch['metadata'].to(device)
+#     labels_batch = batch['label'].to(device)
+
+#     optimizer.zero_grad()           # Reset gradients
+#     outputs = model(input_ids, attention_mask, metadata)
+#     loss = criterion(outputs, labels_batch)
+#     loss.backward()                 # Backpropagation
+#     optimizer.step()                # Update model parameters
+    
+#     print(f"\nLoss: {loss.item():.4f}")
