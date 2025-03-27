@@ -1,11 +1,8 @@
 
-import kagglehub
 import csv
 import numpy
 
-
-def get_data_path() -> str:
-    return kagglehub.dataset_download("ahsenwaheed/youtube-comments-spam-dataset")
+import dataset
 
 def read_file(path:str):
     with open(path, 'r') as file:
@@ -15,8 +12,4 @@ def read_file(path:str):
 
 if __name__ == "__main__":
     
-    DATA_PATH = get_data_path()
-    DATASET_NAME = "Youtube-Spam-Dataset.csv"
-    print(f'data path = {DATA_PATH}')   
-
-    read_file(DATA_PATH + "/" + DATASET_NAME) 
+    read_file(dataset.DATA_PATH + "/" + dataset.DATASET_NAME) 
