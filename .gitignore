@@ -1,0 +1,6 @@
+.venv
+.venv/*
+.env
+.DS_Store
+.idea
+*.swp
