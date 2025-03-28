@@ -6,6 +6,7 @@ import torch
 import torch.nn as nn
 from torch.utils.data import Dataset, DataLoader
 from transformers import DistilBertTokenizer
+from transformers import AdamW
 from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
 from bert import BERTWithMetadata
@@ -13,6 +14,9 @@ import google_auth_oauthlib.flow
 import googleapiclient.discovery
 import googleapiclient.errors
 from tqdm import tqdm
+from datetime import datetime, timezone, timedelta
+from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score
+import numpy as np
 
 # Load environment variables (e.g., API keys)
 load_dotenv()
@@ -23,28 +27,21 @@ API_VERSION = "v3"
 def heuristic_label(comment_dict):
     """
     Apply heuristic rules to determine a label for a comment.
-    For instance, if the comment text contains spam-related keywords or if it contains a link but no likes,
-    we label it as 1 (potential spam/bot). Otherwise, label it as 0.
+    This example checks if spam keywords appear or if the comment has a link but zero likes.
     """
     text = comment_dict["text"].lower()
-    # List of keywords that might indicate spam or bot activity.
     spam_keywords = ["click", "subscribe", "free", "crypto", "giveaway", "bot"]
-    
-    # If any spam keyword is found, assign label 1.
     if any(keyword in text for keyword in spam_keywords):
         return 1
-
-    # Alternatively, if the comment has a link but no likes, that might be suspicious.
     if comment_dict["has_link"] == 1 and comment_dict["like_count"] == 0:
         return 1
-
-    # Default to 0.
     return 0
 
 def fetch_youtube_comments(video_id, max_results):
     """
-    Fetch comments from a given YouTube video, apply heuristic labeling,
-    write each parsed comment to a txt file, and return the results as a pandas DataFrame.
+    Fetch comments from a given YouTube video, check the age of the author’s channel,
+    and write each parsed comment (with a bot label if the channel is less than a month old)
+    to a txt file. Returns a pandas DataFrame of the comments.
     """
     youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey="AIzaSyAiPecVj0SD41x480zXT-nTVSVtm3RY8rs")
     request = youtube.commentThreads().list(
@@ -52,39 +49,75 @@ def fetch_youtube_comments(video_id, max_results):
         videoId=video_id,
         textFormat="plainText",
         maxResults=max_results,
-        order="time"
+        order="relevance"
     )
     response = request.execute()
+    
+    # Cache to avoid duplicate channel API calls.
+    channel_cache = {}
+
+    def is_new_channel(channel_id):
+        """Return True if the channel was created less than 30 days ago."""
+        if channel_id in channel_cache:
+            return channel_cache[channel_id]
+        try:
+            channel_request = youtube.channels().list(
+                part="snippet",
+                id=channel_id
+            )
+            channel_response = channel_request.execute()
+            if not channel_response.get("items"):
+                result = False
+            else:
+                publishedAt = channel_response["items"][0]["snippet"]["publishedAt"]
+                published_date = datetime.strptime(publishedAt, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                now = datetime.now(timezone.utc)
+                result = (now - published_date) < timedelta(days=30)
+            channel_cache[channel_id] = result
+            return result
+        except Exception as e:
+            print(f"Error fetching channel {channel_id}: {e}")
+            channel_cache[channel_id] = False
+            return False
 
     comments_data = []
     
     # Open the file in write mode.
     with open("comments.txt", "w", encoding="utf-8") as f:
         for item in tqdm(response.get("items", []), desc="Parsing Comments"):
-            # Extract the snippet of the top-level comment.
             snippet = item['snippet']['topLevelComment']['snippet']
             text = snippet.get("textDisplay", "")
             like_count = snippet.get("likeCount", 0)
             
             # Placeholder values for additional metadata.
-            hour = 0              # Placeholder: derive from snippet.get("publishedAt") if needed.
-            viewer_rating = 0     # Placeholder: requires additional info or logic.
-            emoji_count = 0       # Placeholder: could count emojis in text.
+            published_at = snippet.get("publishedAt", "")  # New: Capture date & time the comment was posted.
+            viewer_rating = 0     # Placeholder: requires additional logic.
+            emoji_count = 0       # Placeholder: you could count emojis in text.
             has_link = 1 if "http" in text else 0
-
+            # if is_new_channel == True: new_channel = 1
+            
+            # Extract the channel ID from the snippet.
+            channel_info = snippet.get("authorChannelId", {})
+            channel_id = channel_info.get("value")
+            
             # Build the comment dictionary.
             comment_dict = {
                 'text': text,
                 'like_count': like_count,
                 'hour': hour,
                 'viewer_rating': viewer_rating,
-                'emoji_count': emoji_count,
+                # 'emoji_count': emoji_count,
                 'has_link': has_link,
-                # Initially, label is not set.
+                # 'new_channel': new_channel
+                # 'label' will be set below.
             }
             
-            # Apply heuristic-based labeling.
-            comment_dict['label'] = heuristic_label(comment_dict)
+            # If we have a channel_id and it's a new channel (< 30 days old),
+            # then mark it as a bot. Otherwise, use our heuristic.
+            if channel_id and is_new_channel(channel_id):
+                comment_dict['new_channel'] = 1
+            # else:
+            #     comment_dict['label'] = heuristic_label(comment_dict)
             
             comments_data.append(comment_dict)
             
@@ -96,7 +129,7 @@ def fetch_youtube_comments(video_id, max_results):
 
 # Fetch data from YouTube for a specific video.
 video_id = "CH1XGdu-hzQ"  # Gandum style video
-data = fetch_youtube_comments(video_id, max_results=100)
+data = fetch_youtube_comments(video_id, max_results=800)
 
 # (Optional) Print the DataFrame to inspect the fetched data.
 print(data.head())
@@ -142,15 +175,15 @@ model.to(device)
 
 # Set up loss function and optimizer.
 criterion = nn.BCELoss()
-optimizer = torch.optim.Adam(model.parameters(), lr=2e-5)
+optimizer = Adamw(model.parameters(), lr=2e-5)
 
-# Training loop (1 epoch for demonstration).
-xount = 0
-epochs = 5
+# Training loop
+xount = 1
+num_epochs = 5
 
 model.train()
-for epoch in range(epochs):
-    print(f"Epoch {epoch+1}/{epochs}")
+for epoch in range(num_epochs):
+    print(xount, f"Epoch {epoch+1}/{num_epochs}")
     for batch in tqdm(loader, desc="Training"):
         xount += 1
         input_ids = batch['input_ids'].to(device)
@@ -163,25 +196,43 @@ for epoch in range(epochs):
         loss = criterion(outputs, labels_batch)
         loss.backward()
         optimizer.step()
+        print(f"Batch Loss: {loss.item():.4f}")
+    print("----- End of Epoch -----\n")
 
-    print(xount, f"Loss: {loss.item():.4f}")
 
+# Switch to evaluation mode
+model.eval()
 
-# Set the model to training mode
-# model.train()
+all_preds = []
+all_labels = []
 
-# # Use tqdm to wrap the DataLoader so you see progress bar
-# for batch in tqdm(loader, desc="Training"):
-#     # Move data to the appropriate device
-#     input_ids = batch['input_ids'].to(device)
-#     attention_mask = batch['attention_mask'].to(device)
-#     metadata = batch['metadata'].to(device)
-#     labels_batch = batch['label'].to(device)
+# Disable gradient calculations for inference
+with torch.no_grad():
+    for batch in loader:  # ideally a test or validation DataLoader
+        input_ids = batch['input_ids'].to(device)
+        attention_mask = batch['attention_mask'].to(device)
+        metadata = batch['metadata'].to(device)
+        labels_batch = batch['label'].to(device)
+        
+        # Forward pass
+        outputs = model(input_ids, attention_mask, metadata)
+        
+        # Convert outputs to binary predictions using a threshold (e.g., 0.5)
+        preds = (outputs > 0.5).float()
+        
+        # Collect predictions and true labels
+        all_preds.extend(preds.cpu().numpy())
+        all_labels.extend(labels_batch.cpu().numpy())
 
-#     optimizer.zero_grad()           # Reset gradients
-#     outputs = model(input_ids, attention_mask, metadata)
-#     loss = criterion(outputs, labels_batch)
-#     loss.backward()                 # Backpropagation
-#     optimizer.step()                # Update model parameters
-    
-#     print(f"\nLoss: {loss.item():.4f}")
+# Convert lists to numpy arrays and reshape
+all_preds = np.array(all_preds).reshape(-1)
+all_labels = np.array(all_labels).reshape(-1)
+
+# Compute and print various metrics
+print("Accuracy:", accuracy_score(all_labels, all_preds))
+print("Precision:", precision_score(all_labels, all_preds, zero_division=0))
+print("Recall:", recall_score(all_labels, all_preds, zero_division=0))
+print("F1 Score:", f1_score(all_labels, all_preds, zero_division=0))
+
+# Print a detailed classification report
+print("\nClassification Report:\n", classification_report(all_labels, all_preds, zero_division=0))
