@@ -1,8 +1,9 @@
+import math
 
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from torch.utils.data import Dataset, DataLoader
+from torch.utils.data import Dataset, DataLoader, random_split
 import re
 import pandas as pd
 from collections import Counter
@@ -61,7 +62,17 @@ class CommentDataset(Dataset):
 # Create dataset and data loader
 dataset = CommentDataset(df, vocab, max_len=100)
 batch_size = 32
-data_loader = DataLoader(dataset, batch_size=batch_size, shuffle=True, drop_last=True)
+
+# Split datasets
+dataset_len = len(dataset)
+train_size = int(0.8 * dataset_len)
+test_size = dataset_len - train_size
+train_dataset, test_dataset = random_split(dataset, [train_size, test_size])
+
+# Create data loader
+train_data_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
+test_data_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
+
 
 class CNN(torch.nn.Module):
     """
@@ -72,21 +83,21 @@ class CNN(torch.nn.Module):
         super(CNN, self).__init__()
         self.embedding = nn.Embedding(vocab_size, embedding_dim)
         self.conv1 = nn.Conv1d(embedding_dim, batch_size, 5)
-        # self.pool = nn.MaxPool2d(2, 2)
-        self.conv2 = nn.Conv1d(batch_size, 4, 5)
-        self.fc1 = nn.Linear(4 * 92, 256)
+        self.pool = nn.MaxPool2d(2, 2)
+        self.conv2 = nn.Conv1d(16, 4, 5)
+        self.fc1 = nn.Linear(176, 256)
         self.fc2 = nn.Linear(256, output_dim)
 
     def forward(self, x):
         embedded = self.embedding(x)
         output = self.conv1(embedded)
         # print(f'conv1 output shape: {output.shape}')
-        # output = self.pool(output)
+        output = self.pool(output)
         # print(f'pool output shape: {output.shape}')
         output = self.conv2(output)
-        print(f'conv2 output shape: {output.shape}')
+        # print(f'conv2 output shape: {output.shape}')
         output = output.view(32, -1)
-        print(f'view output shape: {output.shape}')
+        # print(f'view output shape: {output.shape}')
         output = self.fc1(output)
         # print(f'fc1 output shape: {output.shape}')
         # output = output[:, -1, :]  # Use the last hidden state
@@ -117,13 +128,13 @@ if __name__ == "__main__":
     # Train the model
     model.to(device)
 
-    for epoch in range(5):  # Train for 5 epochs
+    for epoch in range(10):  # Train for 5 epochs
         model.train()
         total_loss = 0
         correct = 0
         total = 0
         test_count = 0
-        for batch in data_loader:
+        for batch in train_data_loader:
             # print(f'batch {test_count}: {len(batch)}, {batch_size}')
             test_count += 1
             text = batch['text'].to(device)
@@ -145,7 +156,7 @@ if __name__ == "__main__":
             total += labels.size(0)
 
         accuracy = correct / total
-        print(f'Epoch {epoch+1}, Loss: {total_loss / len(data_loader)}, Accuracy: {accuracy:.4f}')
+        print(f'Epoch {epoch+1}, Loss: {total_loss / len(train_data_loader)}, Accuracy: {accuracy:.4f}')
 
     # Evaluate the model
     model.eval()
@@ -153,7 +164,7 @@ if __name__ == "__main__":
     test_total = 0
 
     with torch.no_grad():
-        for batch in data_loader:
+        for batch in test_data_loader:
             text = batch['text'].to(device)
             labels = batch['label'].to(device)
 
