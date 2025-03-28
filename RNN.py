@@ -8,7 +8,7 @@ import re
 from collections import Counter
 
 # Load the dataset
-df = pd.read_csv('.\Youtube Spam Dataset\Youtube-Spam-Dataset.csv')
+df = pd.read_csv('data/Youtube Spam Dataset\Youtube-Spam-Dataset.csv')
 
 # Define a function to clean the text
 def clean_text(text):
