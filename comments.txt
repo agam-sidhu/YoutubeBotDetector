@@ -1,4 +1,76 @@
 {
+    "text": "Superstonkers.  Reddit is down.  LFG!  BTFD.  +1130 shares of GME today!  March 27th, 2025!",
+    "like_count": 0,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Boys the option chain is going crazy. Someone is going to do a post probably (I will not) but the inflow is greater than DFV's from last year. Take notice and take advantage of the options today. We are talking 1000%+ in option buying today. Both calls and puts. The only time ive seen this many was in our squeezes. Something is up. Im loading up on calls July 18th 22 strike. \nThis is the fire sale I think. \n\nIf this worries you just get shares. \nBut this really could be it, this could be our year. \n\nAs larry said, you can join the game at any time but by the ending is most rewarding. \n\nDont take my word for it. Look at the options chain today. Its fucking bonkers. This is not normal. The volumes of the chain match weeks to even months at times, just for today.",
+    "like_count": 2,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "25% down. i think the announcements of the CBs are causing panic.",
+    "like_count": 2,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "It's not a real dip if reddit doesnt crash and burn.",
+    "like_count": 4,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Reddit is crashing hard.  Great fire sale, maybe the last dip.",
+    "like_count": 2,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Reddit down xD",
+    "like_count": 0,
+    "hour": 0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
     "text": "XD \n2025",
     "like_count": 0,
     "hour": 0,
@@ -360,7 +432,7 @@
 
 {
     "text": "Who watch in 2025",
-    "like_count": 37,
+    "like_count": 38,
     "hour": 0,
     "viewer_rating": 0,
     "emoji_count": 0,
@@ -1105,78 +1177,6 @@
 {
     "text": "2024 anybody?",
     "like_count": 4,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Anyone here cause SuperStonk and Reddit are down? Okay then nevermind....",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "none of your Concern?",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "non of your Concern?",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2024... Meu nobre. Que m\u00fasica de macho.",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "watching it in 2024...........",
-    "like_count": 4,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "This man arrived to remind us what not giving a fuck was always about",
-    "like_count": 0,
     "hour": 0,
     "viewer_rating": 0,
     "emoji_count": 0,
