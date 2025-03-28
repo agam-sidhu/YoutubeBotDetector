@@ -147,7 +147,6 @@ def fetch_youtube_comments(video_id, max_results):
         
         # Optional additional metadata.
         viewer_rating = 0     # Placeholder; add logic if available.
-        emoji_count = 0       # Placeholder; could count emojis in text.
         
         # Extract the author's channel ID.
         channel_info = snippet.get("authorChannelId", {})
@@ -159,7 +158,6 @@ def fetch_youtube_comments(video_id, max_results):
             'like_count': like_count,
             'published_at': published_at_numeric,  # Numeric timestamp feature
             'viewer_rating': viewer_rating,
-            'emoji_count': emoji_count,
             'has_link': has_link,
         }
         
