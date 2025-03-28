@@ -1,5 +1,6 @@
 import json
 import os
+import re
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 import pandas as pd
 import torch
@@ -28,18 +29,46 @@ def heuristic_label(comment_dict):
     """
     text = comment_dict["text"].lower()
     # List of keywords that might indicate spam or bot activity.
-    spam_keywords = ["click", "subscribe", "free", "crypto", "giveaway", "bot"]
+        
+    score = 0
+    spam_patterns = {
+        r'\b(?:click|subscribe|free|giveaway|bot)\b': 2,
+        r'\b(?:crypto|bitcoin|ethereum|nft|blockchain|dogecoin|altcoin|solana|shiba inu|meme)\b': 3,
+        r'(?:check out|visit) (?:my|our) (?:channel|site|website)': 3,
+        r'\b(?:win|winner|limited offer|discount|promo)\b': 2
+    }
     
-    # If any spam keyword is found, assign label 1.
-    if any(keyword in text for keyword in spam_keywords):
+    has_link = comment_dict["has_link"] == 1
+    has_likes = comment_dict["like_count"] > 0
+    has_crypto_address = re.search(r"(0x[a-fA-F0-9]{40}|bc1[a-zA-Z0-9]{39}|[13][a-km-zA-HJ-NP-Z1-9]{25,34})", text)
+    
+    for pattern, weight in spam_patterns.items():
+        if re.search(pattern, text):
+            score += weight
+            
+    if has_crypto_address:
+        score += 5
+        
+    if has_link:
+        score += 2
+        if not has_likes:
+            score += 3
+        # shortened links
+        if re.search(r"(bit\.ly|goo\.gl|tinyurl|t\.co|ow\.ly)", text):
+            score += 2
+        # multiple links
+        if len(re.findall(r"http[s]?://", text)) > 1:
+            score += 1
+    
+    # If any spam keyword or has crypto address is found, assign label 1.
+    if has_crypto_address:
         return 1
 
     # Alternatively, if the comment has a link but no likes, that might be suspicious.
-    if comment_dict["has_link"] == 1 and comment_dict["like_count"] == 0:
+    if has_link and not has_likes:
         return 1
 
-    # Default to 0.
-    return 0
+    return 1 if score >= 5 else 0
 
 def fetch_youtube_comments(video_id, max_results):
     """
