@@ -7,19 +7,22 @@ from torch.utils.data import Dataset, DataLoader, random_split
 import re
 import pandas as pd
 from collections import Counter
+import torch.nn.functional as F
 
 # Load the dataset
 df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
+real_comments_df = pd.read_csv('validation_data.csv')
 
 # Define a function to clean the text
 def clean_text(text):
-    text = re.sub(r'http\S+', '', text)  # Remove URLs
+    text = re.sub(r'http\S+', '', str(text))  # Remove URLs
     text = re.sub(r'\W', ' ', text)  # Remove non-word characters
     text = text.strip()
     return text
 
 # Clean the text data
 df['CONTENT'] = df['CONTENT'].apply(clean_text)
+real_comments_df['CONTENT'] = real_comments_df['CONTENT'].apply(clean_text)
 
 # Tokenize the text
 def tokenize_text(text):
@@ -31,8 +34,17 @@ for text in df['CONTENT']:
     tokens = tokenize_text(text)
     all_tokens.extend(tokens)
 
+# Create a vocabulary
+real_comments_all_tokens = []
+for text in real_comments_df['CONTENT']:
+    tokens = tokenize_text(text)
+    real_comments_all_tokens.extend(tokens)
+
 vocab = Counter(all_tokens)
 vocab = {word: idx for idx, (word, _) in enumerate(vocab.most_common())}
+
+real_comments_vocab = Counter(real_comments_all_tokens)
+real_comments_vocab = {word: idx for idx, (word, _) in enumerate(real_comments_vocab.most_common())}
 
 # Create a dataset class
 class CommentDataset(Dataset):
@@ -59,19 +71,43 @@ class CommentDataset(Dataset):
             'label': torch.tensor(label, dtype=torch.long)
         }
 
+class ValDataset(Dataset):
+    def __init__(self, df, vocab, max_len):
+        self.df = df
+        self.vocab = vocab
+        self.max_len = max_len
+
+    def __len__(self):
+        return len(self.df)
+
+    def __getitem__(self, idx):
+        text = self.df.iloc[idx, 3]
+
+        # Tokenize and convert to tensor
+        tokens = tokenize_text(text)
+        tokens = [self.vocab.get(token, 0) for token in tokens]  # Use 0 for unknown tokens
+        tokens = tokens[:self.max_len]  # Truncate if necessary
+        tokens += [0] * (self.max_len - len(tokens))  # Pad if necessary
+
+        return {
+            'text': torch.tensor(tokens),
+        }
+
 # Create dataset and data loader
 dataset = CommentDataset(df, vocab, max_len=100)
+real_comments_dataset = ValDataset(real_comments_df, vocab, max_len=100)
 batch_size = 32
 
 # Split datasets
 dataset_len = len(dataset)
-train_size = int(0.8 * dataset_len)
+train_size = int(0.7 * dataset_len)
 test_size = dataset_len - train_size
 train_dataset, test_dataset = random_split(dataset, [train_size, test_size])
 
 # Create data loader
 train_data_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
 test_data_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
+real_comments_data_loader = DataLoader(real_comments_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
 
 
 class CNN(torch.nn.Module):
@@ -79,9 +115,9 @@ class CNN(torch.nn.Module):
     CNN model to test.
     """
 
-    def __init__(self, vocab_size, batch_size, embedding_dim, output_dim):
+    def __init__(self, batch_size, embedding_dim, output_dim):
         super(CNN, self).__init__()
-        self.embedding = nn.Embedding(vocab_size, embedding_dim)
+        self.embedding = nn.Embedding(16, embedding_dim)
         self.conv1 = nn.Conv1d(embedding_dim, batch_size, 5)
         self.pool = nn.MaxPool2d(2, 2)
         self.conv2 = nn.Conv1d(16, 4, 5)
@@ -90,19 +126,12 @@ class CNN(torch.nn.Module):
 
     def forward(self, x):
         embedded = self.embedding(x)
-        output = self.conv1(embedded)
-        # print(f'conv1 output shape: {output.shape}')
+        output = F.relu(self.conv1(embedded))
         output = self.pool(output)
-        # print(f'pool output shape: {output.shape}')
-        output = self.conv2(output)
-        # print(f'conv2 output shape: {output.shape}')
+        output = F.relu(self.conv2(output))
         output = output.view(32, -1)
-        # print(f'view output shape: {output.shape}')
         output = self.fc1(output)
-        # print(f'fc1 output shape: {output.shape}')
-        # output = output[:, -1, :]  # Use the last hidden state
         output = self.fc2(output)
-        # print(f'fc2 output shape: {output.shape}')
 
         return output
 
@@ -120,7 +149,7 @@ if __name__ == "__main__":
 
     # Initialize the model, optimizer, and loss function
     vocab_size = len(vocab) + 1  # +1 for padding token
-    model = CNN(vocab_size, batch_size=32, embedding_dim=100, output_dim=2)
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     criterion = nn.CrossEntropyLoss()
     print(f'vocab_size {vocab_size}')
@@ -128,7 +157,7 @@ if __name__ == "__main__":
     # Train the model
     model.to(device)
 
-    for epoch in range(10):  # Train for 5 epochs
+    for epoch in range(25):  # Train for 5 epochs
         model.train()
         total_loss = 0
         correct = 0
@@ -176,4 +205,24 @@ if __name__ == "__main__":
     test_accuracy = test_correct / test_total
     print(f'Test Accuracy: {test_accuracy:.4f}')
 
+
+
+
+    # Try the real comments dataset.
+    real_correct = 0
+    real_total = 0
+    with torch.no_grad():
+        for batch in real_comments_data_loader:
+            text = batch['text'].to(device)
+            # labels = batch['label'].to(device)
+
+            outputs = model(text)
+
+            _, predicted = torch.max(outputs, dim=1)
+            print(predicted)
+            real_correct += sum(predicted)
+            real_total += len(predicted)
+
+    bot_percent = real_correct / real_total
+    print(f'Bot Percent: {bot_percent:.4f}')
      

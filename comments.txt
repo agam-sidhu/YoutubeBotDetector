@@ -1,1188 +1,2492 @@
 {
-    "text": "If you're watching this in 2020, your childhood was awesome",
-    "like_count": 10730,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2012: *one of my favorite songs*\n\n2015: *forgets about it*\n\n2020: *randomly remembers it*\n\nEdit: \n2021: discovers this comment again",
-    "like_count": 1827,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "If you\u2019re watching this in 2020 ur a legend",
-    "like_count": 6410,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "It's not a real dip if reddit doesnt crash and burn.",
-    "like_count": 4,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "If you\u2019re still listening to this during quarantine, you are an absolute legend",
-    "like_count": 2573,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Let\u2019s be honest this is the first k-pop Music that any of us heard when we were kids",
-    "like_count": 2027,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "0% Drugs\n0% Alcohol\n20% Sexy lady\n79% Gangnam Style\n1% Horses",
-    "like_count": 3796,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Hello Superstonk! <3",
-    "like_count": 20,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who else just felt like they went back 8 years after listening to this song\n\n\nEdit: thank you for 92 likes",
-    "like_count": 156,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Remembering how everybody danced to this, not knowing this is k-pop...",
-    "like_count": 2538,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Before Blackpink\r\nBefore BTS\r\nThere was the legendary man who broke YouTube\r\nThe legendary PSY",
-    "like_count": 45,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "OOGA BOOGA just checking in \ud83e\udd8d\ud83d\ude80\ud83c\udf19",
-    "like_count": 12,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "To all people who only know english,\nWEVE BEEN VIBING TO A SONG WE DONT EVEN KNOW THE LYRICS TO",
-    "like_count": 823,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "9 years ago. Real legends remember dancing to this when it came out.",
-    "like_count": 863,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2009: THIS IS EPIC\n\n2020: THIS IS EPIC",
-    "like_count": 595,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "just checking this is still the place to come when down...",
-    "like_count": 56,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "LOVE THIS VIDEO; but not as much as I love GME",
-    "like_count": 180,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Has anyone else heard this song when you were a child?  \ud83d\ude17",
-    "like_count": 214,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "the things we remember when on lockdown",
-    "like_count": 1813,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "too funny that the backup plan is still working strong. never selling.",
-    "like_count": 17,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I love how 90% the comments are from like 2 weeks ago, 3 days ago",
-    "like_count": 533,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Me: There is no good Kpop song\nGangnam style: *exist*\nMe: Nevermind",
-    "like_count": 263,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Checking out GME moon base looks good cannot wait to check in.",
-    "like_count": 136,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Ah yes, good to know this is still where to go when reddit is down.",
-    "like_count": 11,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Be honest...\nWho searched this up in 2021? \nFeels good to hear this again after so many years\ud83d\ude02",
-    "like_count": 899,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Came here cause Reddit is down, stayed for the dank music",
-    "like_count": 78,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Him: Ayyyyyy sexy lady\n\nMe and I da bois in year 1: ayyyyyy chips and gravy",
-    "like_count": 369,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "No reddit, Gangnam.",
-    "like_count": 7,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "iconic song \u2764\ufe0f\u2764\ufe0f",
-    "like_count": 852,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "This guy technically ruled the world at one point-",
-    "like_count": 1911,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who are here after 8 years just to remember our child memories?",
-    "like_count": 54,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "checking in here, Ape reporting for duty",
-    "like_count": 12,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2012: Best song of the decade\n2014: everyone forgets about it \n2020: The one or two people on YT randomly remembers this in quarantine",
-    "like_count": 261,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Ape checking in\ud83d\ude80",
-    "like_count": 41,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Imagine people who use Reddit who aren\u2019t apart of the gme/amc crowd. \u201cWhat? Why\u2019s my Reddit not working? Must me my damn WiFi\u201d",
-    "like_count": 54,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Absolutely we're here!",
-    "like_count": 7,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Cheers to us who have no idea of what he's talking about but still listen to it anyway\ud83c\udf7b\ud83e\udd42\ud83c\udf7b\ud83c\udf7b",
-    "like_count": 141,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Let\u2019s just thank god TikTok wasn\u2019t around yet",
-    "like_count": 1419,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "How many times you watch this\n\n\n\n\n2015:25\n\n\n\n2016:37\n\n\n\n\n2018:None\n\n2019:nope!\n\n\n2020:Everyday        \n\n\n\noh and don't ask about 2017",
-    "like_count": 56,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "GIVE ME TENDIES, GREAT TO SEE ALL THE LADS AT THE SPOT",
-    "like_count": 7,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "False alarm. Reddit is up. Good job on the practice run apes!",
-    "like_count": 139,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I love that I checked to see if we're all here and sure enough... To the freaking moon y'all!!\nObligatory rockets\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80",
-    "like_count": 247,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I love how this guy completely broke the internet for an entire year and the just dipped like nothing happened",
-    "like_count": 126,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "RC broke Reddit with a Twitter machine?",
-    "like_count": 7,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Me: Reads comments\nAlso me: Guess I'm a legend",
-    "like_count": 409,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "The fact that we all come here when Reddit goes down is hilarious and awesome hahaha",
-    "like_count": 152,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "\u201cLook at me, I am Group now\u201d - HODL\nWhats up ape family!!",
-    "like_count": 168,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2021.. \u270c\ufe0f\ud83d\ude00",
-    "like_count": 316,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I rmeember dancing to this in second grade",
-    "like_count": 1764,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "\"Just buy the fuckin' dip, and HODL.'\n-Warren Buffet (probably)",
-    "like_count": 50,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "The fact this really used to be played in middle school dances is just \ud83d\udc80",
-    "like_count": 355,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "GME gang checking in.  Reddit down.",
-    "like_count": 7,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I love how everyone is here in 2019 enjoying this iconic song \ud83d\ude0a\ud83d\ude02\ud83d\ude02",
-    "like_count": 580,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Can't believe it was already 8 years ago when this song was released\ud83e\udd2f",
-    "like_count": 207,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Our moon base seems ready fo action.   It\u2019s even got background ambience",
-    "like_count": 61,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Reddit down, hi Superstonk.",
-    "like_count": 33,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "*Who randomly remembered this song and came back to watch it*",
-    "like_count": 6356,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "If you're watching this in 2021, ur still covid free.",
-    "like_count": 569,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 1
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "What a freaking coincidence reddit is down during this release",
-    "like_count": 77,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "im here Redditt is down for me.",
-    "like_count": 10,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "If you listen to this song in 2020 you're a legend \ud83d\udc4c\ud83e\udd23",
-    "like_count": 149,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who brought the dip? TO THE MOON",
-    "like_count": 219,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I remember singing this as a kid and I\u2019d say \u201cAAAAAYYYYYY PEPSI LADY!!!\u201d\u201d \ud83d\ude02",
-    "like_count": 753,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "idk what to do with the internet when reddit goes down :(",
-    "like_count": 10,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Everyone who is watching this 7 years later is a legend",
-    "like_count": 1082,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Still no MOASS. But glad to still have my ape brethren with me.",
-    "like_count": 55,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "GME Ape here to confirm backup muster is online. Carry on apes. Hold to the moon",
-    "like_count": 82,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Why this feel like a fever dream \ud83d\udc80",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "omg i remember jamming to this in school at like 2nd grade, everyone loved it even tho nobody understood it",
-    "like_count": 209,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "The only words I know is \"ayeeee sexy lady\" and I'm okay with that \ud83d\ude02\ud83d\ude02",
-    "like_count": 376,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "*It's 2019, and I'm STILL HERE! WHO ELSE?!?*",
-    "like_count": 3061,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Reddit down, Reddit down, long live gme",
-    "like_count": 8,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "The internet used to be so pure",
-    "like_count": 226,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Why can\u2019t we go back to times when this was the best song ever",
-    "like_count": 281,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "HODL STRONG \ud83d\ude80",
-    "like_count": 88,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "checking in \ud83d\ude80",
-    "like_count": 5,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Did you notice that a lot of super-popular songs were released in 2012?",
-    "like_count": 1960,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "When everyone returns here during Corona outbreak.",
-    "like_count": 1880,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "If you\u2019re watching this is 2021, you are a legend.",
-    "like_count": 208,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Are we still meeting on this video when Reddit goes down?",
-    "like_count": 2,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I'll never be able to hear this song again without thinking about you guys. HODL!",
-    "like_count": 194,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Can\u2019t close the whole internet Kenny \ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\ude80",
-    "like_count": 155,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "checking in from r/superstonk in the case reddit goes dark",
-    "like_count": 86,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I'm never selling either. Gmerica!",
-    "like_count": 12,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "When the world end. This is the song play during the credits.",
-    "like_count": 781,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "We were all kpop stans before even knowing what kpop is",
-    "like_count": 162,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "How is this song not old yet. I STILL LOVE THIS!!",
-    "like_count": 62,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Is this not the place to come anymore when reddit is down?",
-    "like_count": 13,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I remember when I was younger I thought it all was in English",
-    "like_count": 185,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Bruh remember when everybody in America loved this song and ever one was signing this it was in the malls,shops,any public place back nobody even knew this was in korean or korea existed but now with bts,blackpink,got7,nct127 now everyone like why do you even like them you dont even understand Korean or whatever there saying like sis \n\n\nthis song still slaps doe",
-    "like_count": 163,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who else just remembered this song in 2020 during corona break and wanted to listen to this bc I did",
-    "like_count": 97,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Good to see our fall back is working.  Waiting on Reddit to come back up.  Maybe tomorrow is the day?",
-    "like_count": 5,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Good to see the backup is still working",
-    "like_count": 243,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "This music was in my toy car when I was a kid\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
-    "like_count": 46,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Me: has sleep paralysis \n\nMy sleep paralysis demon:",
-    "like_count": 213,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Kinda wish Reddit would go down more often.",
-    "like_count": 8,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Just found out about this protocol. Good to know lol. Anyone else think it\u2019s weird that Reddit goes down right when HOC 2 gets posted?",
-    "like_count": 39,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Just admit it. You randomly thought of this song during quarantine. \n\n\nI- this comment is getting too many likes... thx :D",
-    "like_count": 2899,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "gonna tell my kids this was kim jong un",
-    "like_count": 853,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
+    "kind": "youtube#commentThread",
+    "etag": "RKk5MS2pwh00nQDj0_SVDgbNDkw",
+    "id": "UgxbzFWouClKx3ld46N4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "ZRrqWis65XXGrbuTtts1zrOOcrs",
+            "id": "UgxbzFWouClKx3ld46N4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "If you're watching this in 2020, your childhood was awesome",
+                "textOriginal": "If you're watching this in 2020, your childhood was awesome",
+                "authorDisplayName": "@fluxytp",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ZP-GokLCUFadmoloHACypbeV2pEq8e5ZjuZQTmAo1x4nnXtDKe0sQDZkMIfeJdTx-z7ICtTF=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@fluxytp",
+                "authorChannelId": {
+                    "value": "UCoBTfJ9L4KwnyQzyOA6DlRQ"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 10730,
+                "publishedAt": "2020-01-01T00:01:53Z",
+                "updatedAt": "2020-01-01T00:01:53Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 471,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "NWI2uuKvm5oAZQreGF7xU36bW6Q",
+                "id": "UgxbzFWouClKx3ld46N4AaABAg.93DuBMHY-pf93L1yj2nua4",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yes",
+                    "textOriginal": "Yes",
+                    "parentId": "UgxbzFWouClKx3ld46N4AaABAg",
+                    "authorDisplayName": "@deew6273",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mOqXL1Gd9vS7MezgBSPhOCL7EgNYYuNB3Bnv9BiVc2TaM=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@deew6273",
+                    "authorChannelId": {
+                        "value": "UCkeztC37Y3qDG-afWfm5PhQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 93,
+                    "publishedAt": "2020-01-03T18:33:21Z",
+                    "updatedAt": "2020-01-03T18:33:21Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "PJsHc2hdIfZqWjdksLdy-TSmfRw",
+                "id": "UgxbzFWouClKx3ld46N4AaABAg.93DuBMHY-pf93QIWlEbiDc",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@deew6273 8 Jahre likklmmmwww",
+                    "textOriginal": "@@deew6273 8 Jahre likklmmmwww",
+                    "parentId": "UgxbzFWouClKx3ld46N4AaABAg",
+                    "authorDisplayName": "@melikderin1070",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m7nFKlrgjjTMb0VVBIkLa7SXbH4cYwY6GHJLOLa7U=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@melikderin1070",
+                    "authorChannelId": {
+                        "value": "UCh4cRlXOrLOBNr2H7PBv_IA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 38,
+                    "publishedAt": "2020-01-05T19:34:09Z",
+                    "updatedAt": "2020-01-05T19:34:09Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "-_CLnb-w5WXnxDV8OP2taLAjefw",
+                "id": "UgxbzFWouClKx3ld46N4AaABAg.93DuBMHY-pf93S_BocApHn",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Thanks",
+                    "textOriginal": "Thanks",
+                    "parentId": "UgxbzFWouClKx3ld46N4AaABAg",
+                    "authorDisplayName": "@funtimeruby6640",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nXgqbIVmaod4INmp4SR9Cu0VfMip5pf1yg7soJXX0adLw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@funtimeruby6640",
+                    "authorChannelId": {
+                        "value": "UCFLpfB_d4wCGmILe2E0T1yQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 33,
+                    "publishedAt": "2020-01-06T16:47:03Z",
+                    "updatedAt": "2020-01-06T16:47:03Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "qeqwsoXjzvc-cIlqdxMG1IEMcTI",
+                "id": "UgxbzFWouClKx3ld46N4AaABAg.93DuBMHY-pf93SxJzl7JzB",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "My adulthood was awesome. 23 year old me loved this song.",
+                    "textOriginal": "My adulthood was awesome. 23 year old me loved this song.",
+                    "parentId": "UgxbzFWouClKx3ld46N4AaABAg",
+                    "authorDisplayName": "@misfitbrit1989",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ktsztHo5C8TNigDfK03YhRZqGH1S0DRZ1oTITb_GUvwlo=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@misfitbrit1989",
+                    "authorChannelId": {
+                        "value": "UCoPTAe6a9ZbjEyLJGdVVjtg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 52,
+                    "publishedAt": "2020-01-06T20:17:53Z",
+                    "updatedAt": "2020-01-06T20:17:53Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Te3tEJ6SSqdD0WGOX_w_c0ccpcQ",
+                "id": "UgxbzFWouClKx3ld46N4AaABAg.93DuBMHY-pf93SytKyxHLq",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Ah good old days",
+                    "textOriginal": "Ah good old days",
+                    "parentId": "UgxbzFWouClKx3ld46N4AaABAg",
+                    "authorDisplayName": "@hatredisvengeance5777",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/uEQ---FjQtu51CKvQ30sT-DCWc4W0i0EUimziozD06zOp1wfc85oAuFEL5cSkDIDXb1i9tu9s6o=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@hatredisvengeance5777",
+                    "authorChannelId": {
+                        "value": "UCq71u3KEE9ZT3GbpY-fDSkw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 25,
+                    "publishedAt": "2020-01-06T20:31:35Z",
+                    "updatedAt": "2020-01-06T20:31:35Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "vcbCcip0Ys2q5I1GkQondD3dK30",
+    "id": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "uK5sf10_B6jUUh66DQld8PHz_zg",
+            "id": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "2012: *one of my favorite songs*\n\n2015: *forgets about it*\n\n2020: *randomly remembers it*\n\nEdit: \n2021: discovers this comment again",
+                "textOriginal": "2012: *one of my favorite songs*\n\n2015: *forgets about it*\n\n2020: *randomly remembers it*\n\nEdit: \n2021: discovers this comment again",
+                "authorDisplayName": "@eva5897",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/hsGOq3wnv8nfUn_0diO5goeylfw9kMVpo28YyuB_4JbeBOIOR6nH2GciDyQormDjGmDZVpgF7CI=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@eva5897",
+                "authorChannelId": {
+                    "value": "UCbzDUf8Kq7S59jIhPhJM7XQ"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 1827,
+                "publishedAt": "2020-06-18T05:58:43Z",
+                "updatedAt": "2021-01-28T13:08:25Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 62,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "bfVPqnS9YaROzwFK95CBPbXJhsU",
+                "id": "UgyYGt2xsjw-w0ldMyt4AaABAg.9A1hMl6rY_Y9Ac5a9I1Gzk",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Same girl",
+                    "textOriginal": "Same girl",
+                    "parentId": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+                    "authorDisplayName": "@egyptianqueen7779",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nHsUHdeMX75o3uJ4kq1d-bjp3P84on3g-XeUqy1nCogA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@egyptianqueen7779",
+                    "authorChannelId": {
+                        "value": "UCEfLbm2tW7FZBej13ufdcYQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 9,
+                    "publishedAt": "2020-07-02T18:31:02Z",
+                    "updatedAt": "2020-07-02T18:31:02Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "D4NUfTecu_asoOs1Ls3oRUDb_9o",
+                "id": "UgyYGt2xsjw-w0ldMyt4AaABAg.9A1hMl6rY_Y9AfbKjh650O",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Mine is cause of bts than I was like kpop than ohhhh gangnam style",
+                    "textOriginal": "Mine is cause of bts than I was like kpop than ohhhh gangnam style",
+                    "parentId": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+                    "authorDisplayName": "@expensivegurl4039",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/-IM3L4vLsK_mibi2YmMJHxsFzHvZKzkc5BbMCXI15aCJAIP5hXIMcUFE2JuJWX7xgRb1w0BU5A=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@expensivegurl4039",
+                    "authorChannelId": {
+                        "value": "UC9o0CJ7DQc0-CctsOEtaDdg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 8,
+                    "publishedAt": "2020-07-04T03:14:52Z",
+                    "updatedAt": "2020-07-04T03:14:52Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "BWxQQhJ9DqJWo2Zjess-FUPmJhE",
+                "id": "UgyYGt2xsjw-w0ldMyt4AaABAg.9A1hMl6rY_Y9Al-vfVp8FK",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Same here",
+                    "textOriginal": "Same here",
+                    "parentId": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+                    "authorDisplayName": "@PrismaGlitch",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/_Cv-efYlTDqXeZQucIq88nKxQyeciVISa4cyx6slCN6YBBKkcnMNcLrUPWe3JXQvfAMYN4dpvQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@PrismaGlitch",
+                    "authorChannelId": {
+                        "value": "UCDRIkHl5kTYmAaN60G3XAag"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2020-07-06T05:34:42Z",
+                    "updatedAt": "2020-07-06T05:34:42Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "MVDPgURvE8N9f4Pl1ry7CjjJtCg",
+                "id": "UgyYGt2xsjw-w0ldMyt4AaABAg.9A1hMl6rY_Y9AsDVcb-zIr",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Same",
+                    "textOriginal": "Same",
+                    "parentId": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+                    "authorDisplayName": "@1adrian174",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/uyh7dfa8O2nOURIzka3UJ21Oc7P-Gpb1zrDdpJRLuS9EIdhveboVt5eAXUDS7UjImBGNzOq_=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@1adrian174",
+                    "authorChannelId": {
+                        "value": "UCJJjqp-Re3yj7j_NIX6Hqmg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2020-07-09T00:48:02Z",
+                    "updatedAt": "2020-07-09T00:48:02Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "JWZso4GtbUS3lxVRybdrdD1l-KE",
+                "id": "UgyYGt2xsjw-w0ldMyt4AaABAg.9A1hMl6rY_Y9B6zLzy8x41",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Raaaaaiiiii-yaaaaaagggghhhhtttt",
+                    "textOriginal": "Raaaaaiiiii-yaaaaaagggghhhhtttt",
+                    "parentId": "UgyYGt2xsjw-w0ldMyt4AaABAg",
+                    "authorDisplayName": "@peachygoogles6359",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lAP_c7EB2mBedDKAE-M0kcuWdyhhfB2OUlPHMc-IawCotW=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@peachygoogles6359",
+                    "authorChannelId": {
+                        "value": "UCDTtaoBctcmSaBEpvKcwreA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2020-07-15T03:43:30Z",
+                    "updatedAt": "2020-07-15T03:43:30Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "TFpWzHqnM3nt5uH4FVY0dz1VphM",
+    "id": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "dslSoMcsBDdMYbNXNFxEQ70RTCg",
+            "id": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "If you\u2019re watching this in 2020 ur a legend",
+                "textOriginal": "If you\u2019re watching this in 2020 ur a legend",
+                "authorDisplayName": "@aaronmartin8242",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/TIxA8VlULRrby9pzXgFIq_K9nH5OR9OoqAjf5WPVSAOzSxz3Jv0YCCxUD6M9xm0AfoekZ-gkxw=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@aaronmartin8242",
+                "authorChannelId": {
+                    "value": "UCz0txDrM7dAgofeWwosBL-g"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 6411,
+                "publishedAt": "2020-09-08T04:24:50Z",
+                "updatedAt": "2020-10-02T22:11:46Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 477,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "OgRxGaO3UW08ZUE717s50VAM7lM",
+                "id": "UgyIlhzUfSTPRGPlPHp4AaABAg.9DKfnps-JhM9Derg9xvitC",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@The Czarcasm72 :/Yep",
+                    "textOriginal": "@The Czarcasm72 :/Yep",
+                    "parentId": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+                    "authorDisplayName": "@fairtessa1234",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/D6_qKKMDjoBhYN57BRZz9-AC5SiiBBdc5y--GmvVHzDzOn14rnHuoVXnS4i39o7sy6GEmdeFzTA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@fairtessa1234",
+                    "authorChannelId": {
+                        "value": "UCLAjbFwTKSugtfGjRh0MDdg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 38,
+                    "publishedAt": "2020-09-16T09:52:41Z",
+                    "updatedAt": "2020-09-16T09:52:41Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Iz-vABqu18qpVlLimc2eWRR2tRs",
+                "id": "UgyIlhzUfSTPRGPlPHp4AaABAg.9DKfnps-JhM9DiEQFJN9Rb",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Thank you",
+                    "textOriginal": "Thank you",
+                    "parentId": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+                    "authorDisplayName": "@julsjuls5089",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kFlLZAB_nWiFcW7VKkcPZseTawLagzxDk4NefHNiA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@julsjuls5089",
+                    "authorChannelId": {
+                        "value": "UCGEydF3_NzWWVAIf2Z4D6Qg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 38,
+                    "publishedAt": "2020-09-17T17:17:49Z",
+                    "updatedAt": "2020-09-17T17:17:49Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "h93jnaE2qidTAy1iBPK_rlRKgzY",
+                "id": "UgyIlhzUfSTPRGPlPHp4AaABAg.9DKfnps-JhM9DnD_xtPnfS",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "yeahhh",
+                    "textOriginal": "yeahhh",
+                    "parentId": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+                    "authorDisplayName": "@baruna3253",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/U4wu_6cNCtiLhvO1IdafIUIRwnsU5TUTcZa8hDmbZVk3S2E85yw2lAK75q0JKp6A52rh8ABAeQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@baruna3253",
+                    "authorChannelId": {
+                        "value": "UCkpGkSc-Ot3wzU6Ps66f90g"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 20,
+                    "publishedAt": "2020-09-19T15:46:44Z",
+                    "updatedAt": "2020-09-19T15:46:44Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "oMROUtcC1m3sEA8bYnGO8PTdngQ",
+                "id": "UgyIlhzUfSTPRGPlPHp4AaABAg.9DKfnps-JhM9DoNg7nCwb2",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@gangsta4440 thhxcxxdxxx",
+                    "textOriginal": "@@gangsta4440 thhxcxxdxxx",
+                    "parentId": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+                    "authorDisplayName": "@kimcuong1923",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lahN-eEEqRmsETqGz4YxScQMJl1ZPAwZSW-OEDDlIL8g=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@kimcuong1923",
+                    "authorChannelId": {
+                        "value": "UCuG8yPCM8CBjb3DWncP1hKA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 9,
+                    "publishedAt": "2020-09-20T02:34:12Z",
+                    "updatedAt": "2020-09-20T02:34:12Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "RQ-jyZaNlTRyL1leFaaI7-vQcAc",
+                "id": "UgyIlhzUfSTPRGPlPHp4AaABAg.9DKfnps-JhM9DrSiphe4Zv",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yup me !\ud83d\ude02",
+                    "textOriginal": "Yup me !\ud83d\ude02",
+                    "parentId": "UgyIlhzUfSTPRGPlPHp4AaABAg",
+                    "authorDisplayName": "@fellafelz5686",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nCk__1hZ0Gzwehb52beXUlzmZvWHxEScMzMFy5eTOLAdY=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@fellafelz5686",
+                    "authorChannelId": {
+                        "value": "UCEigx8yPoI7aRaLYWiQOvQQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 14,
+                    "publishedAt": "2020-09-21T07:15:59Z",
+                    "updatedAt": "2020-09-21T07:15:59Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "nomT6PTkqEQmaHfRiYMvTVPnMSY",
+    "id": "Ugzs0bbM6jKcnSiS8GJ4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "sliug33_z3QNgMYF6hH5kkoYxF0",
+            "id": "Ugzs0bbM6jKcnSiS8GJ4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "It's not a real dip if reddit doesnt crash and burn.",
+                "textOriginal": "It's not a real dip if reddit doesnt crash and burn.",
+                "authorDisplayName": "@AdDM101",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m5MkQj_07qWsbBqZ5D64XT40Hyqfvou0M4TosAWKFfFoQ=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@AdDM101",
+                "authorChannelId": {
+                    "value": "UCfAwl4QQYnbiT60HFgSP1yw"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 4,
+                "publishedAt": "2025-03-27T19:30:19Z",
+                "updatedAt": "2025-03-27T19:30:19Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "VfD-Z-6iS068-U90FwzxkbUPars",
+    "id": "Ugzmk0463_KMqbUOgG54AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "woxd6Da1jDVWXrrYWvfB3JVOVb4",
+            "id": "Ugzmk0463_KMqbUOgG54AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "If you\u2019re still listening to this during quarantine, you are an absolute legend",
+                "textOriginal": "If you\u2019re still listening to this during quarantine, you are an absolute legend",
+                "authorDisplayName": "@kaemae3",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/uVCOnVZKQIjq1qXKULnZpjtjuXHEoLchPEKhUq9IWkGMsqktG5OKPyQajOgZRdDTCbrmsuo267Q=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@kaemae3",
+                "authorChannelId": {
+                    "value": "UCB_V8KU2f7CtKVhxo0vzKiw"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 2573,
+                "publishedAt": "2020-07-28T05:13:34Z",
+                "updatedAt": "2020-07-28T05:13:34Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 177,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "rk1O23KazNnmtSe4khwnHCWiNWY",
+                "id": "Ugzmk0463_KMqbUOgG54AaABAg.9Bdc-5g8pyC9BqSo3Fs-oy",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Ik I am",
+                    "textOriginal": "Ik I am",
+                    "parentId": "Ugzmk0463_KMqbUOgG54AaABAg",
+                    "authorDisplayName": "@evoxxe7533",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/vfWEP32uKeIwS9z5Zrkchl0efBUjIKnxfWjOyoHkBZj_6AfGwEQfpvg_6fylNLeU1EcBaM-aRg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@evoxxe7533",
+                    "authorChannelId": {
+                        "value": "UC8MtY2qZ4grj70gYkp1bmZw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 22,
+                    "publishedAt": "2020-08-02T04:54:40Z",
+                    "updatedAt": "2020-08-02T04:54:40Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "0lhFjtPVZPExPbCtW0NtAnHq3fk",
+                "id": "Ugzmk0463_KMqbUOgG54AaABAg.9Bdc-5g8pyC9BtYZoxfa4D",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "S Iam\ud83d\ude0e\ud83d\ude0c",
+                    "textOriginal": "S Iam\ud83d\ude0e\ud83d\ude0c",
+                    "parentId": "Ugzmk0463_KMqbUOgG54AaABAg",
+                    "authorDisplayName": "@sulujohnson9026",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kMXqNe3ld-CCwnXg9I-a9DLz9GuhwC0tZAFoZ-fT6Mi4Em=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@sulujohnson9026",
+                    "authorChannelId": {
+                        "value": "UCkjOrIPCgKj-1SI0br2Q76g"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 14,
+                    "publishedAt": "2020-08-03T09:42:44Z",
+                    "updatedAt": "2020-08-03T09:42:44Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "TMYu1id-aHjGrRpyvsF-KIQvCpU",
+                "id": "Ugzmk0463_KMqbUOgG54AaABAg.9Bdc-5g8pyC9BvNZCCubnd",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "yep i just remembered this when i was little me and my dad watched it XD",
+                    "textOriginal": "yep i just remembered this when i was little me and my dad watched it XD",
+                    "parentId": "Ugzmk0463_KMqbUOgG54AaABAg",
+                    "authorDisplayName": "@Jayboosuzy",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/_tiXhx2H5bsLWy2SrO-frY5oTeiwq9Vcpd4FITnKx7AopuSseqS09NOo1xt4HRh18WhxNScbCQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@Jayboosuzy",
+                    "authorChannelId": {
+                        "value": "UC8Tvj1vN--zN6XwJUiDwHtw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 6,
+                    "publishedAt": "2020-08-04T02:45:01Z",
+                    "updatedAt": "2020-08-04T02:45:01Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "5IMa5OgwhXpQlJau9vtwXDVMp1M",
+                "id": "Ugzmk0463_KMqbUOgG54AaABAg.9Bdc-5g8pyC9BvVcQAE4SR",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yah I know right",
+                    "textOriginal": "Yah I know right",
+                    "parentId": "Ugzmk0463_KMqbUOgG54AaABAg",
+                    "authorDisplayName": "@khrissandjose",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/URHoQO7vMjGP0OOs3hm2gbfmtt5B_UHmHEer5qY2uZpIMnc2j0g1jiw9L20Sxy2e_YQ-A7eeMPo=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@khrissandjose",
+                    "authorChannelId": {
+                        "value": "UCSBgpNH9ZUl8pMLjZtRus9w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 6,
+                    "publishedAt": "2020-08-04T03:55:30Z",
+                    "updatedAt": "2020-08-04T03:55:30Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "whoNYe3KxV-8jxXjP2cYhZrGTQ4",
+                "id": "Ugzmk0463_KMqbUOgG54AaABAg.9Bdc-5g8pyC9BwM36jtmnV",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Thx",
+                    "textOriginal": "Thx",
+                    "parentId": "Ugzmk0463_KMqbUOgG54AaABAg",
+                    "authorDisplayName": "@thepolskiguy",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/p8kZushz9EyXUZEu6JVSca_T46a-RtPTHxrk_mRtTZryiU345NxP_BWTs4LucAWv_mn6Iwgo=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@thepolskiguy",
+                    "authorChannelId": {
+                        "value": "UCb6YHpbCi41Pjy8LuZ88t4w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 6,
+                    "publishedAt": "2020-08-04T11:51:08Z",
+                    "updatedAt": "2020-08-04T11:51:08Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "vbCde19Usxbuw2-FmEuVIAiBOYA",
+    "id": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "pjUEAYfcn6ecVfVbggLbDPlFI7g",
+            "id": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Let\u2019s be honest this is the first k-pop Music that any of us heard when we were kids",
+                "textOriginal": "Let\u2019s be honest this is the first k-pop Music that any of us heard when we were kids",
+                "authorDisplayName": "@toyaswife1762",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l2VGoj2EHgUztVgQBIz85eHgwp2_qApp9fNIKCrdc=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@toyaswife1762",
+                "authorChannelId": {
+                    "value": "UCugz5W8G341cdNv5UbHSNyw"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 2027,
+                "publishedAt": "2020-08-30T01:21:46Z",
+                "updatedAt": "2020-08-30T01:21:46Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 98,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "7kkxxJHugJEGZQWEyY3FbpxaDGc",
+                "id": "UgzCVrJuRqcbWx-x4yR4AaABAg.9CyAhAICO3L9DDSgi9QBgd",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Kathy Baker yesssss",
+                    "textOriginal": "Kathy Baker yesssss",
+                    "parentId": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+                    "authorDisplayName": "@Shakermahmud10",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/VjbEsEYiqC-UBLLuPIZnYuLntWjqdajYtaS0fS-i0ubvqwGNbALX_ycgMJ5g_qQW5HhTV-k75g=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@Shakermahmud10",
+                    "authorChannelId": {
+                        "value": "UC7KQiaqYN3pgDd8AHqBGj1w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 11,
+                    "publishedAt": "2020-09-05T09:06:50Z",
+                    "updatedAt": "2020-09-05T09:06:50Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "WgrMGffqCXcF0G8u_JGuVa1MT4o",
+                "id": "UgzCVrJuRqcbWx-x4yR4AaABAg.9CyAhAICO3L9DDxXrFt1ua",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "jn4e\u00e83aqqf2ddw vvv\u01370948@@Shakermahmud10 yc3",
+                    "textOriginal": "jn4e\u00e83aqqf2ddw vvv\u01370948@@Shakermahmud10 yc3",
+                    "parentId": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+                    "authorDisplayName": "@elcinqubadluiioo9537",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kY2XAmcp7Y6i6Kpi6LOurTFPRPHLiDAhENix6UJnY=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@elcinqubadluiioo9537",
+                    "authorChannelId": {
+                        "value": "UC_KuUG3YmQyAZEeGnL-hM9Q"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2020-09-05T13:45:07Z",
+                    "updatedAt": "2020-09-05T13:45:07Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "BkHEadzzvHcc-_1tpeQ5Ramnsno",
+                "id": "UgzCVrJuRqcbWx-x4yR4AaABAg.9CyAhAICO3L9DJaFbVbZeY",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yes",
+                    "textOriginal": "Yes",
+                    "parentId": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+                    "authorDisplayName": "@zunna4392",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m1kyQR-L9Ej1GGqsMTPY3hWwOpTRtcp6YAtpQVpOg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@zunna4392",
+                    "authorChannelId": {
+                        "value": "UCptalVcaR_LAOfaEzqFyIWQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-09-07T18:17:05Z",
+                    "updatedAt": "2020-09-07T18:17:05Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "TwjLAHeOgGZfObU4eN2BosXOqIM",
+                "id": "UgzCVrJuRqcbWx-x4yR4AaABAg.9CyAhAICO3L9DRU1LkZmDy",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yes",
+                    "textOriginal": "Yes",
+                    "parentId": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+                    "authorDisplayName": "@cyphercutdesign6082",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mOfbTduzwUwZIfUCLMcw25hN9emmpyNSgoy5sggyI=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@cyphercutdesign6082",
+                    "authorChannelId": {
+                        "value": "UCh_wRzTJqZCNR32ZE9Rpq9A"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2020-09-10T19:47:54Z",
+                    "updatedAt": "2020-09-10T19:47:54Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Hoc4HxYlJWwTtTqNIaDkrX0jAN4",
+                "id": "UgzCVrJuRqcbWx-x4yR4AaABAg.9CyAhAICO3L9D_KzUIdrsK",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "This is kpop?",
+                    "textOriginal": "This is kpop?",
+                    "parentId": "UgzCVrJuRqcbWx-x4yR4AaABAg",
+                    "authorDisplayName": "@manuelcamarillo2769",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/GTxJ9riNJFJ4NnKbJ0NfgUQ2V5HceQRnCQZIq9upBAXHElWMB7AikQsB2A9TyTPMP2tTbeq0rr0=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@manuelcamarillo2769",
+                    "authorChannelId": {
+                        "value": "UC9FiDGFUECKL5BF0NL0U-XA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 5,
+                    "publishedAt": "2020-09-14T06:22:02Z",
+                    "updatedAt": "2020-09-14T06:22:02Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "YRR8_Sn0CQcz5dSVgaKRU5_gMPg",
+    "id": "Ugz80rKTcfcKS90uviF4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "ZVRD8SOlZEzkzfXrcgLcBsWHaYI",
+            "id": "Ugz80rKTcfcKS90uviF4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "0% Drugs\n0% Alcohol\n20% Sexy lady\n79% Gangnam Style\n1% Horses",
+                "textOriginal": "0% Drugs\n0% Alcohol\n20% Sexy lady\n79% Gangnam Style\n1% Horses",
+                "authorDisplayName": "@KeyEpic",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/cfLEooMud0CFb5UhrUVAyExW2Xor1kQXLqDU-sxTf2Hp5e17Qus1jcZE0l_9KSKYYeDQ1n-NQBc=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@KeyEpic",
+                "authorChannelId": {
+                    "value": "UC4GQ8I7kK5VDw1vJzKioYTg"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 3797,
+                "publishedAt": "2020-11-05T23:52:49Z",
+                "updatedAt": "2020-11-05T23:52:49Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 91,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "EClrqudALX1vaumZKXpZtI1j3z8",
+                "id": "Ugz80rKTcfcKS90uviF4AaABAg.9Fh6_A_V8id9Fi1FhO9dXw",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "First",
+                    "textOriginal": "First",
+                    "parentId": "Ugz80rKTcfcKS90uviF4AaABAg",
+                    "authorDisplayName": "@sheershgames398",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/-06IoyekytFd5bD6KLXpwp_vo3XSEadL36R-VTjws1w5gMvsFfIsez5uCPHBh87f-wdNE_tBJQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@sheershgames398",
+                    "authorChannelId": {
+                        "value": "UCasL1di4nqIgfd3bQupu4PQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 23,
+                    "publishedAt": "2020-11-06T08:25:34Z",
+                    "updatedAt": "2020-11-06T08:25:34Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "gx9KTXPCAY9OK9pGjzeUiKU2gQI",
+                "id": "Ugz80rKTcfcKS90uviF4AaABAg.9Fh6_A_V8id9FkJ13qUzGn",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Was that sarcasm? \ud83e\udd23\ud83e\udd23",
+                    "textOriginal": "Was that sarcasm? \ud83e\udd23\ud83e\udd23",
+                    "parentId": "Ugz80rKTcfcKS90uviF4AaABAg",
+                    "authorDisplayName": "@ibethalfaro236",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mS3hS7y7vKtVgZyW5PqQdsu8tRPo-st6aSKai9P-hiWA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@ibethalfaro236",
+                    "authorChannelId": {
+                        "value": "UCbtEBePSfEMrDSgwC_SCk2Q"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 26,
+                    "publishedAt": "2020-11-07T05:39:20Z",
+                    "updatedAt": "2020-11-07T05:39:20Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "w_EkRizv1pj3hS4cHyPvKyncKXU",
+                "id": "Ugz80rKTcfcKS90uviF4AaABAg.9Fh6_A_V8id9FlQGgejZk9",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "I saw ur comment on the on THE real vid",
+                    "textOriginal": "I saw ur comment on the on THE real vid",
+                    "parentId": "Ugz80rKTcfcKS90uviF4AaABAg",
+                    "authorDisplayName": "@bubbensubben2343",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n4T2VpkJHTpbxNMToCsTlc1TiHI4FRK1yTKzafh5p3tss=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@bubbensubben2343",
+                    "authorChannelId": {
+                        "value": "UCFVbIu7Kmvf3fCWDJ_zlcSQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 18,
+                    "publishedAt": "2020-11-07T16:01:53Z",
+                    "updatedAt": "2020-11-07T16:01:53Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "qoiQyj-CFHAKnJyuvpjIP0qQ5ec",
+                "id": "Ugz80rKTcfcKS90uviF4AaABAg.9Fh6_A_V8id9FouI7U04qL",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "What about being a crackhead?",
+                    "textOriginal": "What about being a crackhead?",
+                    "parentId": "Ugz80rKTcfcKS90uviF4AaABAg",
+                    "authorDisplayName": "@sunoosacclaimedboyfriend2646",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/uRIDWaACafSib3GV6Ze_uosJ0TYSnnIDZiqVpUCP9n6Di866Ta53KYoqNPZt3L2IPd7FHjv_K7M=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@sunoosacclaimedboyfriend2646",
+                    "authorChannelId": {
+                        "value": "UCd8k3pOes4aP4AN5QksKV6g"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 14,
+                    "publishedAt": "2020-11-09T00:30:41Z",
+                    "updatedAt": "2020-11-09T00:30:41Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "AlGxzu9i-s_4zN9aigMhGEgLVTk",
+                "id": "Ugz80rKTcfcKS90uviF4AaABAg.9Fh6_A_V8id9FrtjevINaJ",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "I saw you\u2019re comment on the official music video",
+                    "textOriginal": "I saw you\u2019re comment on the official music video",
+                    "parentId": "Ugz80rKTcfcKS90uviF4AaABAg",
+                    "authorDisplayName": "@shaheerburney398",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nyTxerkWvcRLERZE42GiWXW7HeA0wyM02VTv_LkgTx=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@shaheerburney398",
+                    "authorChannelId": {
+                        "value": "UCDmHQqf2Nrx9CgR8paA8RCA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 10,
+                    "publishedAt": "2020-11-10T04:23:33Z",
+                    "updatedAt": "2020-11-10T04:23:41Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "kagl0J33A_V0vl2FLxutrEGVS94",
+    "id": "UgyPG64XW1YtH1ET_F94AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "bcEdaJH22iVHfCYirgHtQ0e9F0s",
+            "id": "UgyPG64XW1YtH1ET_F94AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Hello Superstonk! <3",
+                "textOriginal": "Hello Superstonk! <3",
+                "authorDisplayName": "@JackvoProductions",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/jwFJNdcmDJnLcuTb6_aprQC5VdHch6CgQv3mDeOosjTiJH-oYJBwyAe34BWQ_V40nzH3ZZvoNA=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@JackvoProductions",
+                "authorChannelId": {
+                    "value": "UCzbgWC5UgznipWUqYWVgkHQ"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 20,
+                "publishedAt": "2023-03-14T21:17:09Z",
+                "updatedAt": "2023-03-14T21:17:09Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "YHcPQ1zUdHTQkOPm6O2ad8FeFOY",
+    "id": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "xkypYa7CpHUuSR72OgV45GPKJ60",
+            "id": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Who else just felt like they went back 8 years after listening to this song\n\n\nEdit: thank you for 92 likes",
+                "textOriginal": "Who else just felt like they went back 8 years after listening to this song\n\n\nEdit: thank you for 92 likes",
+                "authorDisplayName": "@ventithebard80",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/E62wAvnyaNGGaLg7evsDBSNrayUlwa2k8l9Bqw-Hs-W8ytFyN2XhJgk6v6LH6bMWzUajL4JXKg=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@ventithebard80",
+                "authorChannelId": {
+                    "value": "UCynzBJAl1exJFXwHjYGquGg"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 156,
+                "publishedAt": "2021-04-09T14:54:29Z",
+                "updatedAt": "2021-05-08T00:03:06Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "Sycz1DT4hRgIuIn4ssDjPzW8e8M",
+                "id": "UgwPz-IBuZs17XpVKZJ4AaABAg.9LvGAuLFRQK9MIQvoUBMvQ",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "I\u2019m not sure how long but I definitely went back a few years to elementary and middle school",
+                    "textOriginal": "I\u2019m not sure how long but I definitely went back a few years to elementary and middle school",
+                    "parentId": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+                    "authorDisplayName": "@xnortheast1106",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/18X2zBOCSgO-KAS9Nror4wgFyaQID_nMEUsYbighct56ikDJuXDRnPccCVsu6gr26cCl1m-K2-g=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@xnortheast1106",
+                    "authorChannelId": {
+                        "value": "UCrDxX2PBJQB04r4XVJeuJuQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2021-04-19T00:10:10Z",
+                    "updatedAt": "2021-04-19T00:10:10Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Mzyc0IDO_3XQMufoIxNBJ9RWsyM",
+                "id": "UgwPz-IBuZs17XpVKZJ4AaABAg.9LvGAuLFRQK9MgW7isK0vm",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "I used to listen to this when I wasSOOOO YOUNG",
+                    "textOriginal": "I used to listen to this when I wasSOOOO YOUNG",
+                    "parentId": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+                    "authorDisplayName": "@theafterlife3329",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/EawM4qn8ju5JhyFnMoE-cUrIj6R5vUrtbYEvgmBbGfyIA0HVox1k_52EdzRSEqDRhWO0kThoRw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@theafterlife3329",
+                    "authorChannelId": {
+                        "value": "UCeHxiD9fWkcqBKiX4SyhInw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2021-04-28T17:56:38Z",
+                    "updatedAt": "2021-04-28T17:56:38Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "TRcIBcjk6kwCsTz0AnVApX8DkcU",
+                "id": "UgwPz-IBuZs17XpVKZJ4AaABAg.9LvGAuLFRQK9Mub9PYU9qE",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "gon wth- \ud83d\ude29",
+                    "textOriginal": "gon wth- \ud83d\ude29",
+                    "parentId": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+                    "authorDisplayName": "@definitionofepic",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/XagIHId-23_gtRnbzYRCGZHeSen5whm-n9MX-3ei3DtJwh84SpIkRWkhAAz7-91SYqTTRZs1PGE=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@definitionofepic",
+                    "authorChannelId": {
+                        "value": "UCSl77kW9X80ZTzEmQHG5Enw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2021-05-04T05:18:40Z",
+                    "updatedAt": "2021-05-04T05:18:40Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "qkbg2owp9J8tL_NN1TqKK4DXevc",
+                "id": "UgwPz-IBuZs17XpVKZJ4AaABAg.9LvGAuLFRQK9N3KvtanMVU",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Me",
+                    "textOriginal": "Me",
+                    "parentId": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+                    "authorDisplayName": "@NissanSilviaKs",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/YyDJ4-J9Adv4lFNlw1ddOnyhI4fwDXiGNatsz6684fjt8pK2FAzPND4XDHQR2doRoup2XuFNlcU=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@NissanSilviaKs",
+                    "authorChannelId": {
+                        "value": "UCH7y2e4E13NumSWr-RkbX8g"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2021-05-08T00:00:32Z",
+                    "updatedAt": "2021-05-08T00:00:32Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Uc9UfRm-n1UZOlye81lHx9o2bhU",
+                "id": "UgwPz-IBuZs17XpVKZJ4AaABAg.9LvGAuLFRQK9N4nf9Hql8r",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yes",
+                    "textOriginal": "Yes",
+                    "parentId": "UgwPz-IBuZs17XpVKZJ4AaABAg",
+                    "authorDisplayName": "@killaqueen3005",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kL5DPx8zjwrmOboS4sSkDOByG0yXTHBxBqFMDIrAmyzA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@killaqueen3005",
+                    "authorChannelId": {
+                        "value": "UC4X_TaozemKoUd60RXC9m-w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2021-05-08T13:39:38Z",
+                    "updatedAt": "2021-05-08T13:39:38Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "xTo6ElLgGq9nXnTs8mg7DKO5y3o",
+    "id": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "-6y8tV9F5hO8WYo9b9Qis__PIi4",
+            "id": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Remembering how everybody danced to this, not knowing this is k-pop...",
+                "textOriginal": "Remembering how everybody danced to this, not knowing this is k-pop...",
+                "authorDisplayName": "@helmivirta3562",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kSQjPPMruC90phHshygpVbLACpEXclsNCJCxFi6Fk=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@helmivirta3562",
+                "authorChannelId": {
+                    "value": "UCSwi699pw3nPWEy83he2cEg"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 2538,
+                "publishedAt": "2020-06-05T08:11:18Z",
+                "updatedAt": "2020-06-05T08:11:18Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 126,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "zhrUC-qpWoO3Zcbw1BkTTpOFvms",
+                "id": "UgxCmvDL2rfbQFQXYZp4AaABAg.99WTCTgUEf09A0qBW62LRX",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "So underrated",
+                    "textOriginal": "So underrated",
+                    "parentId": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+                    "authorDisplayName": "@suspiciushomer5909",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_njpMtanXqp2wV_o6WwiW5IvUktbswh9Gz-K38OklTHDA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@suspiciushomer5909",
+                    "authorChannelId": {
+                        "value": "UCHrAVg7BXTV6eR1SSOa0WsA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 41,
+                    "publishedAt": "2020-06-17T21:56:35Z",
+                    "updatedAt": "2020-06-17T21:56:35Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Mt1GBZs0kus2BNpSXJp_sB99Pu4",
+                "id": "UgxCmvDL2rfbQFQXYZp4AaABAg.99WTCTgUEf09A2CbU0uyE8",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "This is Straight K-pop... and the BTS K-pop is Gay-Kpop",
+                    "textOriginal": "This is Straight K-pop... and the BTS K-pop is Gay-Kpop",
+                    "parentId": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+                    "authorDisplayName": "@TheArtorias",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/VDFoNvgPTCmxLlhMUyF1IZeZhxv1NsHmjINcvXwXSp5iumWmnPfzgSAuaS4DyJLwi41gTVFn=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@TheArtorias",
+                    "authorChannelId": {
+                        "value": "UCfJy8Kx_YaaHr1xVdmGF2wg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 107,
+                    "publishedAt": "2020-06-18T10:40:29Z",
+                    "updatedAt": "2020-06-18T10:40:29Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "5_7v2-VpFwoN20hQKB00PxMLiSU",
+                "id": "UgxCmvDL2rfbQFQXYZp4AaABAg.99WTCTgUEf09A5J4e1jfmV",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Alupede how can you say that to bts they both are better in their own ways okay stop spreading hate",
+                    "textOriginal": "Alupede how can you say that to bts they both are better in their own ways okay stop spreading hate",
+                    "parentId": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+                    "authorDisplayName": "@hetalpatel2520",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n03n-iUbzCuJHMjahtMygDO97LiyyUh30v3bzMFrEYsDE=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@hetalpatel2520",
+                    "authorChannelId": {
+                        "value": "UCwD0efhksFy_wlnjJSpuMsg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 50,
+                    "publishedAt": "2020-06-19T15:34:45Z",
+                    "updatedAt": "2020-06-19T15:34:45Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "fCRlomA9Za7mGHq5Vf1r9yPxw4o",
+                "id": "UgxCmvDL2rfbQFQXYZp4AaABAg.99WTCTgUEf09A5K9N6Fwo9",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "hetal patel \u0646\u064a\u0643\u0648\u0644\u0632 \u0645\u0644\u062f\u0645\u062b\u0649\u062f\u062b\u0648\u0632\u062b\u062f\u0635\u061f",
+                    "textOriginal": "hetal patel \u0646\u064a\u0643\u0648\u0644\u0632 \u0645\u0644\u062f\u0645\u062b\u0649\u062f\u062b\u0648\u0632\u062b\u062f\u0635\u061f",
+                    "parentId": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+                    "authorDisplayName": "@TheArtorias",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/VDFoNvgPTCmxLlhMUyF1IZeZhxv1NsHmjINcvXwXSp5iumWmnPfzgSAuaS4DyJLwi41gTVFn=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@TheArtorias",
+                    "authorChannelId": {
+                        "value": "UCfJy8Kx_YaaHr1xVdmGF2wg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 7,
+                    "publishedAt": "2020-06-19T15:44:08Z",
+                    "updatedAt": "2020-06-19T15:44:08Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "vrxNYxkZuHPO7QzT11ROrmFs2b0",
+                "id": "UgxCmvDL2rfbQFQXYZp4AaABAg.99WTCTgUEf09A5KH8josyW",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "hetal patel Ficken?",
+                    "textOriginal": "hetal patel Ficken?",
+                    "parentId": "UgxCmvDL2rfbQFQXYZp4AaABAg",
+                    "authorDisplayName": "@TheArtorias",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/VDFoNvgPTCmxLlhMUyF1IZeZhxv1NsHmjINcvXwXSp5iumWmnPfzgSAuaS4DyJLwi41gTVFn=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@TheArtorias",
+                    "authorChannelId": {
+                        "value": "UCfJy8Kx_YaaHr1xVdmGF2wg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-06-19T15:45:12Z",
+                    "updatedAt": "2020-06-19T15:45:12Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "S47AOLM6_kyqJIMRv9waFNWdALo",
+    "id": "UgxqaRy-1BnKmg2TiGx4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "cEyoKV_vv4Mk8PvW3zFmW44W92U",
+            "id": "UgxqaRy-1BnKmg2TiGx4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Before Blackpink\r\nBefore BTS\r\nThere was the legendary man who broke YouTube\r\nThe legendary PSY",
+                "textOriginal": "Before Blackpink\r\nBefore BTS\r\nThere was the legendary man who broke YouTube\r\nThe legendary PSY",
+                "authorDisplayName": "@200subswithnovideochalleng7",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n_KoaBrFKvMfk4O3Xr3SahEy-YNRWC5kG_2QHL4dRE0Q=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@200subswithnovideochalleng7",
+                "authorChannelId": {
+                    "value": "UCuMQjGUr-36hU5isfcsCbCg"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 45,
+                "publishedAt": "2020-04-08T20:13:16Z",
+                "updatedAt": "2020-04-08T20:13:16Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "A1hYYgqz8Evw9PQp_jDPQ67QnZs",
+                "id": "UgxqaRy-1BnKmg2TiGx4AaABAg.97CPia16rpp9C367OtMYH2",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yap",
+                    "textOriginal": "Yap",
+                    "parentId": "UgxqaRy-1BnKmg2TiGx4AaABAg",
+                    "authorDisplayName": "@mlnamerayyanadha1258",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ciKi3DYuFOGtWGDny9WHkM2S5P2Qvu0ZTy37RfxtOMXxLzh41CYbIylfy3o8X7sNyI-eVIhDAtc=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@mlnamerayyanadha1258",
+                    "authorChannelId": {
+                        "value": "UCEsEM8hKtYlkSf54fjYJufA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2020-08-07T12:05:50Z",
+                    "updatedAt": "2020-08-07T12:05:50Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "gK3MRoAfNsToH9jHRWoy1gxEdLk",
+    "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "ncnEhze0UeBBdhrRpzmPHUZGlNY",
+            "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "OOGA BOOGA just checking in \ud83e\udd8d\ud83d\ude80\ud83c\udf19",
+                "textOriginal": "OOGA BOOGA just checking in \ud83e\udd8d\ud83d\ude80\ud83c\udf19",
+                "authorDisplayName": "@theloniousmonkiv5982",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mvEzxu3lQeL2B3qJNupDhv2HuQRwnachymA0WjXYY=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@theloniousmonkiv5982",
+                "authorChannelId": {
+                    "value": "UC8SbZ86LaylT12491KsIUnQ"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 12,
+                "publishedAt": "2021-07-22T23:21:24Z",
+                "updatedAt": "2021-07-22T23:21:24Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "6ZKvpk9xz2W_vYoYzfui6vp2a0E",
+                "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg.9Q6xrhwGdSm9Q6zSzHK6w2",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Reddit down?",
+                    "textOriginal": "Reddit down?",
+                    "parentId": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+                    "authorDisplayName": "@PirateErik2",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nmbxVLfh6br55EUsecmsI1rWvL7gmjQvvN2Er90hM=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@PirateErik2",
+                    "authorChannelId": {
+                        "value": "UC-eO4CFo_tNeg-LZhQKmPtA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 4,
+                    "publishedAt": "2021-07-22T23:35:22Z",
+                    "updatedAt": "2021-07-22T23:35:22Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "sUjXNSWZbvobw5mFfjl3GHecMOQ",
+                "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg.9Q6xrhwGdSm9Q6zWDGa5lf",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Seems to be\u2026",
+                    "textOriginal": "Seems to be\u2026",
+                    "parentId": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+                    "authorDisplayName": "@hl9029",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lPXxUWlFGwlSIud7PhqWTP6Y6f5CulfPjWtA0aIrHUig=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@hl9029",
+                    "authorChannelId": {
+                        "value": "UCIDP6wrOeGR4aPRYhNjwjfw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2021-07-22T23:35:48Z",
+                    "updatedAt": "2021-07-22T23:35:48Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "njXYuJiqncEUi6iXIuyI9Or6TgU",
+                "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg.9Q6xrhwGdSm9Q7-2Grm7r_",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Still down for me",
+                    "textOriginal": "Still down for me",
+                    "parentId": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+                    "authorDisplayName": "@KillaToysUnboxing",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ssaZ0URYO4RgyaneLWGwb9EzI25cW9dU9O9gxGVCBsD7t0IZL2e5xgYVE59WachI6K_JtLxqhdM=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@KillaToysUnboxing",
+                    "authorChannelId": {
+                        "value": "UCs0uw_ESARVSdkQC3TQGJsA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2021-07-22T23:40:27Z",
+                    "updatedAt": "2021-07-22T23:40:27Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "LMHmqQhQtDk4fpkibTojhmlqAek",
+                "id": "UgyM_cIHKLUWEPt7RNJ4AaABAg.9Q6xrhwGdSm9Q7-Ea1O3eo",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Still down here as well!",
+                    "textOriginal": "Still down here as well!",
+                    "parentId": "UgyM_cIHKLUWEPt7RNJ4AaABAg",
+                    "authorDisplayName": "@hl9029",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lPXxUWlFGwlSIud7PhqWTP6Y6f5CulfPjWtA0aIrHUig=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@hl9029",
+                    "authorChannelId": {
+                        "value": "UCIDP6wrOeGR4aPRYhNjwjfw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2021-07-22T23:42:08Z",
+                    "updatedAt": "2021-07-22T23:42:08Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "mAcPas9aYHTbUUv-YsHx_13xa5c",
+    "id": "UgwO2IFjgVELBxisWAh4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "DtWzmGeisH2pzBqgewwVy7-j7rc",
+            "id": "UgwO2IFjgVELBxisWAh4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "To all people who only know english,\nWEVE BEEN VIBING TO A SONG WE DONT EVEN KNOW THE LYRICS TO",
+                "textOriginal": "To all people who only know english,\nWEVE BEEN VIBING TO A SONG WE DONT EVEN KNOW THE LYRICS TO",
+                "authorDisplayName": "@jamz122",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/yWDu5fMUqmY5guhgPsB-IDcCf5mEFETDQ_67yZHciFXGzqTEYlChk0B7VJEqM8XmCopTkFHA1A=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@jamz122",
+                "authorChannelId": {
+                    "value": "UCx1yOlRwfyGmBuWXxZVEdRw"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 823,
+                "publishedAt": "2020-09-29T15:46:53Z",
+                "updatedAt": "2020-09-29T15:46:53Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 31,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "m-NYV9LIoS2buPtVKnNpui0MOhg",
+                "id": "UgwO2IFjgVELBxisWAh4AaABAg.9EByYgKycqD9EZ0IG2FZvP",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Fr this could be a murder confession song and we\u2019ve just been jammin for 7 years\ud83d\ude2d",
+                    "textOriginal": "Fr this could be a murder confession song and we\u2019ve just been jammin for 7 years\ud83d\ude2d",
+                    "parentId": "UgwO2IFjgVELBxisWAh4AaABAg",
+                    "authorDisplayName": "@unculturedswine1871",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n6gIzca4I1Go3XOdKWhYygocGoQ3dA_CnvnRxyNwfNHj8=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@unculturedswine1871",
+                    "authorChannelId": {
+                        "value": "UCuVSoHrlv1DWD6El9B3RvuQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 72,
+                    "publishedAt": "2020-10-08T14:33:23Z",
+                    "updatedAt": "2020-10-08T14:33:23Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "_QaPaanDc19gm0gg9qDcDxi_xys",
+                "id": "UgwO2IFjgVELBxisWAh4AaABAg.9EByYgKycqD9EbDxi0XKtA",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@unculturedswine1871 for real thou..when i was little o always thought that the guy who was singing couldn't talk correctly.\ud83d\ude02\ud83d\ude02 the. My mom explained that this song was in a different language..and now i think back on how dumb i was\ud83d\udc80\ud83d\udc4d\ud83d\ude00\ud83d\ude02",
+                    "textOriginal": "@@unculturedswine1871 for real thou..when i was little o always thought that the guy who was singing couldn't talk correctly.\ud83d\ude02\ud83d\ude02 the. My mom explained that this song was in a different language..and now i think back on how dumb i was\ud83d\udc80\ud83d\udc4d\ud83d\ude00\ud83d\ude02",
+                    "parentId": "UgwO2IFjgVELBxisWAh4AaABAg",
+                    "authorDisplayName": "@danielabonilla5265",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mmpFx1USahERtWCJtXN0F9d6890x4zE84qPH5QU84=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@danielabonilla5265",
+                    "authorChannelId": {
+                        "value": "UCfvrI6jCVXiHH5rdKKsW4qw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 24,
+                    "publishedAt": "2020-10-09T20:30:29Z",
+                    "updatedAt": "2020-10-09T20:30:29Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "YeN9jOHsFMfv1PwU644wYUdb1jQ",
+                "id": "UgwO2IFjgVELBxisWAh4AaABAg.9EByYgKycqD9Egu0kRDHSM",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Is that bad?",
+                    "textOriginal": "Is that bad?",
+                    "parentId": "UgwO2IFjgVELBxisWAh4AaABAg",
+                    "authorDisplayName": "@Jequetepeq",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/D2g8TjsRWk2xbk5lIOsj2wQpcHRFRoJwhCLZ59BNNIBXDjSsyXsWd-qQSeAaH41YVmuKWxrS=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@Jequetepeq",
+                    "authorChannelId": {
+                        "value": "UCpn7SrcbxCtqAqmUaLatOYA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-10-12T01:22:59Z",
+                    "updatedAt": "2020-10-12T01:22:59Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Z9LaNJP3JQvw8bDoFf3dSOa5PDg",
+                "id": "UgwO2IFjgVELBxisWAh4AaABAg.9EByYgKycqD9Elo1QwoLPK",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "FR",
+                    "textOriginal": "FR",
+                    "parentId": "UgwO2IFjgVELBxisWAh4AaABAg",
+                    "authorDisplayName": "@hannagonzalez82",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mcf3DxikVIg_24cxFiw4k4fsEEEO-XWdrFLaQorIg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@hannagonzalez82",
+                    "authorChannelId": {
+                        "value": "UCvm2zrYGSRjIwgI0d7Miveg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2020-10-13T23:06:51Z",
+                    "updatedAt": "2020-10-13T23:06:51Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "X81YPwzieDAeSYfBSeGQaS3t_44",
+                "id": "UgwO2IFjgVELBxisWAh4AaABAg.9EByYgKycqD9Ess2h-zl2D",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "hahaha, i know not only english, i also know russian cuz i'm Russian))) But yeah, the problem is that i don't know korean lol",
+                    "textOriginal": "hahaha, i know not only english, i also know russian cuz i'm Russian))) But yeah, the problem is that i don't know korean lol",
+                    "parentId": "UgwO2IFjgVELBxisWAh4AaABAg",
+                    "authorDisplayName": "@\u041d\u0430\u0442\u0430\u0448\u0430-\u04479\u04362\u0442",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nkMk3E9hkgLFhrcYl3JJkt_lV3TvwAhZ2C2NsLXm0Ta_0AqFxwGBZIY6QhjOr2upopOxk=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0-%D1%879%D0%B62%D1%82",
+                    "authorChannelId": {
+                        "value": "UCTv8semSHuoflwK-1ibkxxg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2020-10-16T16:56:40Z",
+                    "updatedAt": "2020-10-16T16:56:40Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "vwWz_fkXHev7sK5zl6Qx8F6_U3c",
+    "id": "UgwPu53Rllx8h5SuJgN4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "_ueMRvXh0ycgZyso7vLZtGABNGg",
+            "id": "UgwPu53Rllx8h5SuJgN4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "9 years ago. Real legends remember dancing to this when it came out.",
+                "textOriginal": "9 years ago. Real legends remember dancing to this when it came out.",
+                "authorDisplayName": "@darth_odysseus2179",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lpV1MLIf0wQpo6UxmQwCUjXty93oLtyN6HP2D6umNuP_Q=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@darth_odysseus2179",
+                "authorChannelId": {
+                    "value": "UCdigAoXoKIGkbu75JnI66GQ"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 863,
+                "publishedAt": "2021-03-10T04:33:50Z",
+                "updatedAt": "2021-03-10T04:33:50Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 34,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "z0PJuo6x-pbptmTqZI148pIrqO4",
+                "id": "UgwPu53Rllx8h5SuJgN4AaABAg.9KguIvpt3Qd9Kz3o29rJgU",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "8 not 9",
+                    "textOriginal": "8 not 9",
+                    "parentId": "UgwPu53Rllx8h5SuJgN4AaABAg",
+                    "authorDisplayName": "@constyyy",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/AijP1sol2uR2eGGvNwyox-GUnBszzrYk-38nPrZZ_u--sAdq8qDwxLvoqB-8-0hoOGjglQurzQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@constyyy",
+                    "authorChannelId": {
+                        "value": "UCmGQcMp6vxgsHUFAPlFJg5g"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 7,
+                    "publishedAt": "2021-03-17T05:51:56Z",
+                    "updatedAt": "2021-03-17T05:51:56Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "cZ8xW6FvNTCnWCLr2FbEF0MwuLY",
+                "id": "UgwPu53Rllx8h5SuJgN4AaABAg.9KguIvpt3Qd9LKdkGn2odq",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@constyyy yes",
+                    "textOriginal": "@@constyyy yes",
+                    "parentId": "UgwPu53Rllx8h5SuJgN4AaABAg",
+                    "authorDisplayName": "@clx_sw78",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/kUqXmt9XobZToD8MtF36yHzu9qiVuNzv0TkRupnVeNdtjgZo5QAg0RawgmyrUUvjfNx2Hn2e=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@clx_sw78",
+                    "authorChannelId": {
+                        "value": "UCjAdVwJ2ZPpUH113TLOUrOg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 2,
+                    "publishedAt": "2021-03-26T00:18:01Z",
+                    "updatedAt": "2021-03-26T00:18:01Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "69nKrSnKC5808xyUJ0KtgUw8bts",
+                "id": "UgwPu53Rllx8h5SuJgN4AaABAg.9KguIvpt3Qd9LNJsgYtNLm",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Lol its 9 2012 + 9 = 2021",
+                    "textOriginal": "Lol its 9 2012 + 9 = 2021",
+                    "parentId": "UgwPu53Rllx8h5SuJgN4AaABAg",
+                    "authorDisplayName": "@foxenthefoxfnaf",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lRZwlnIEnvN_JGXaub1M4iPPsiB-p2idLjXLK2eqXTIwg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@foxenthefoxfnaf",
+                    "authorChannelId": {
+                        "value": "UC1OKCuwTbgMWgkTCDHDC82w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2021-03-27T01:13:23Z",
+                    "updatedAt": "2021-03-27T01:15:20Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "jHcPvjmlNup-26CVT8b9-ZRGAXM",
+                "id": "UgwPu53Rllx8h5SuJgN4AaABAg.9KguIvpt3Qd9LPtG9LqQFC",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "No its 8 cause this year hasent reached month october",
+                    "textOriginal": "No its 8 cause this year hasent reached month october",
+                    "parentId": "UgwPu53Rllx8h5SuJgN4AaABAg",
+                    "authorDisplayName": "@potaetochipz",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/3qVNsg7vp7F2rPR55V-SXOGWnSgY9kAfDdfyTtEsRpraM6JZzOdfpeKgGWKXqwldNXqPcabM=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@potaetochipz",
+                    "authorChannelId": {
+                        "value": "UCBylQd8r-IrueSxETobwvGQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2021-03-28T01:09:47Z",
+                    "updatedAt": "2021-03-28T01:09:47Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "cKftyx_Pj1Ick7ZPdOPhKzqMUnk",
+                "id": "UgwPu53Rllx8h5SuJgN4AaABAg.9KguIvpt3Qd9LR2Z7CvcGo",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@constyyy 9",
+                    "textOriginal": "@@constyyy 9",
+                    "parentId": "UgwPu53Rllx8h5SuJgN4AaABAg",
+                    "authorDisplayName": "@gabrysiamalesa2077",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k677mSp99eQLr7FsOn8SbJzT1Sa1nMUvkJX4qCvn0aPNaZ3xuiM4eKIIzArYaFWYy_8g=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@gabrysiamalesa2077",
+                    "authorChannelId": {
+                        "value": "UC11zKCpx6bRh2cMUSSfICmQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2021-03-28T11:58:59Z",
+                    "updatedAt": "2021-03-28T11:58:59Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "dSYmg3n8PJOHvpcQkPSj4HoFrX0",
+    "id": "UgzM1O5LHM0zieMQKo54AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "QPxKo0XA8IV07Ly_wy6on0j4t20",
+            "id": "UgzM1O5LHM0zieMQKo54AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "2009: THIS IS EPIC\n\n2020: THIS IS EPIC",
+                "textOriginal": "2009: THIS IS EPIC\n\n2020: THIS IS EPIC",
+                "authorDisplayName": "@pushpamkumar2136",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lg7B17VSRoiCnO-3mIaoS7sDmNvs3GG479459cUrnM4OvV=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@pushpamkumar2136",
+                "authorChannelId": {
+                    "value": "UCH7KVBXR9INeGwZCmMJQ-7w"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 595,
+                "publishedAt": "2020-08-23T14:26:29Z",
+                "updatedAt": "2020-08-23T14:26:29Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 13,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "Ssh8T4ZLXu36wRB42pwnkOBGsLs",
+                "id": "UgzM1O5LHM0zieMQKo54AaABAg.9ChYwXVIocl9DBsKNmaOuH",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yeah ... yeah the good old days",
+                    "textOriginal": "Yeah ... yeah the good old days",
+                    "parentId": "UgzM1O5LHM0zieMQKo54AaABAg",
+                    "authorDisplayName": "@ca-bendy8605",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/tJxdkz54XT38l9UY4bq-vkpkP40e5i_WDyFHnTVWusVl-3orM-NsQhu2qbZO4jhKIUDGamH8-fs=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@ca-bendy8605",
+                    "authorChannelId": {
+                        "value": "UCr-VWvfA2dYKxOSjDOsS2Ug"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 6,
+                    "publishedAt": "2020-09-04T18:21:06Z",
+                    "updatedAt": "2020-09-04T18:21:06Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "xaZjN6Xbr_fO1HKi6nlLJaImnbM",
+                "id": "UgzM1O5LHM0zieMQKo54AaABAg.9ChYwXVIocl9DCYKB8fvfj",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "DUDENICE yessir",
+                    "textOriginal": "DUDENICE yessir",
+                    "parentId": "UgzM1O5LHM0zieMQKo54AaABAg",
+                    "authorDisplayName": "@makenzieblevins230",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nC5jVLn_Q2HmQd6gLCN4QkaD1em1pkqhICwDI4xAw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@makenzieblevins230",
+                    "authorChannelId": {
+                        "value": "UCT3Q93MsvrG73npnOFANhMQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2020-09-05T00:36:49Z",
+                    "updatedAt": "2020-09-05T00:36:49Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "KSmwfNT4i306B0FcTKaCnvLm4Aw",
+                "id": "UgzM1O5LHM0zieMQKo54AaABAg.9ChYwXVIocl9DCduGnDe-D",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "No cap",
+                    "textOriginal": "No cap",
+                    "parentId": "UgzM1O5LHM0zieMQKo54AaABAg",
+                    "authorDisplayName": "@ghoul2950",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/xEDT_2YWGD_ufiYmFse7drwuiTrxkpNdCcXdgTkxdzrvml-QCvpF0d1pzlhrxCdziD8QMgPKrCA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@ghoul2950",
+                    "authorChannelId": {
+                        "value": "UCwf_7QcLD02YU7OoI3WbebA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2020-09-05T01:34:18Z",
+                    "updatedAt": "2020-09-05T01:34:18Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "uqarq-ZMZDmqv_8yUMPYpgQH2oQ",
+                "id": "UgzM1O5LHM0zieMQKo54AaABAg.9ChYwXVIocl9DMmUBmba7g",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "unironic to ironic",
+                    "textOriginal": "unironic to ironic",
+                    "parentId": "UgzM1O5LHM0zieMQKo54AaABAg",
+                    "authorDisplayName": "@strangedogthatisslightlyan7860",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kX8TBNQazKsctUz-4nX_urOGc_R75qaqWrxpVLQ73ssA=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@strangedogthatisslightlyan7860",
+                    "authorChannelId": {
+                        "value": "UC-p_qccmUa13IKmvNUlC4yA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2020-09-09T00:01:39Z",
+                    "updatedAt": "2020-09-09T00:01:39Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "-J9k3iNatmKtFYiJKeSgZUGNUTM",
+                "id": "UgzM1O5LHM0zieMQKo54AaABAg.9ChYwXVIocl9E-xQEIirt-",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "2011*",
+                    "textOriginal": "2011*",
+                    "parentId": "UgzM1O5LHM0zieMQKo54AaABAg",
+                    "authorDisplayName": "@J10prods",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/3Y3xkIri-qji0IYj6R1gKboegAbv63ariSbjexjym5PPrULPdLNhZ_95d_u89JU3GjHWG1g5pg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@J10prods",
+                    "authorChannelId": {
+                        "value": "UCy-JROjIh5fWDnjoTrFOj-w"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 1,
+                    "publishedAt": "2020-09-24T23:46:06Z",
+                    "updatedAt": "2020-09-24T23:46:06Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "r84YIL7PnTBE10EaIodrs8QM8uo",
+    "id": "UgwOLTm0L2eWfzgGDGt4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "yTRrYkhy0-dJOwHH8EXBVsdpOrs",
+            "id": "UgwOLTm0L2eWfzgGDGt4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "just checking this is still the place to come when down...",
+                "textOriginal": "just checking this is still the place to come when down...",
+                "authorDisplayName": "@turbonutzzv5903",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mOGjY41uXTOiYIyAZErHPxmChNxMUtNdxu-VmWKVKS1bQ=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@turbonutzzv5903",
+                "authorChannelId": {
+                    "value": "UCjrfS5WvTO22NytoIo5x8sw"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 56,
+                "publishedAt": "2023-03-14T19:33:45Z",
+                "updatedAt": "2023-03-14T19:33:45Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "gWafE7ErCy2Kud7BLgPG8NDK6ac",
+    "id": "UgziGxZELCVUtqKc3-p4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "a6kJwCGk_LKtcnxMRcTjb-L0hWQ",
+            "id": "UgziGxZELCVUtqKc3-p4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "LOVE THIS VIDEO; but not as much as I love GME",
+                "textOriginal": "LOVE THIS VIDEO; but not as much as I love GME",
+                "authorDisplayName": "@Kdg86",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k0DJ6hub1aLGAe3QQfuTOEDzjImNc_KRpGOE0SEhiVDco_=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@Kdg86",
+                "authorChannelId": {
+                    "value": "UC8z4pM6fQJPnRBLB9BPNxUg"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 180,
+                "publishedAt": "2021-05-26T21:34:38Z",
+                "updatedAt": "2021-05-26T21:34:38Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 8,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "EN-0uzUIi0-bUt-GxtrqyhDn08w",
+                "id": "UgziGxZELCVUtqKc3-p4AaABAg.9Np-KuOSWvI9OK_XQFbKcM",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "AMC ape here!!! \ud83c\udf4c",
+                    "textOriginal": "AMC ape here!!! \ud83c\udf4c",
+                    "parentId": "UgziGxZELCVUtqKc3-p4AaABAg",
+                    "authorDisplayName": "@yeti-live1429",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m9vnpvLDuCjN3benUeTYbdwWWXR-SG2Q9WZSq15GVI1DuDYBub2lf4hmef0g1yidFIrw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@yeti-live1429",
+                    "authorChannelId": {
+                        "value": "UC_KnJJ4GQv8PqxN8qaUKegw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 8,
+                    "publishedAt": "2021-06-08T13:15:21Z",
+                    "updatedAt": "2021-06-08T13:15:21Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "7cQAWBugtZ9LGJR_ipizbksO_O8",
+                "id": "UgziGxZELCVUtqKc3-p4AaABAg.9Np-KuOSWvI9OKkQ0ROexl",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "GME gang!",
+                    "textOriginal": "GME gang!",
+                    "parentId": "UgziGxZELCVUtqKc3-p4AaABAg",
+                    "authorDisplayName": "@gerardoreyes9888",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n-bE6_qvCrrwh0WY3qSNrwNIWRog7d8JlJiFNtAEbXsw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@gerardoreyes9888",
+                    "authorChannelId": {
+                        "value": "UC8fJ05hTydI6JJeQA8PL7Lw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 7,
+                    "publishedAt": "2021-06-08T14:50:28Z",
+                    "updatedAt": "2021-06-08T14:50:28Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "uQXGgzYzGP3kuIwX8j-Uj5QGE0Y",
+                "id": "UgziGxZELCVUtqKc3-p4AaABAg.9Np-KuOSWvI9OLI5fE-cGN",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "This is the way Amc and Gme",
+                    "textOriginal": "This is the way Amc and Gme",
+                    "parentId": "UgziGxZELCVUtqKc3-p4AaABAg",
+                    "authorDisplayName": "@rome2845",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ZpAXFxJhoCMXr32xdXd7TVXXumztmJMZSWny1j030t9WDS_b2yQ9XT0yry9DGiytbhgakNkf9A=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@rome2845",
+                    "authorChannelId": {
+                        "value": "UCSP_09ufXz9chbtWWf9jWXg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 4,
+                    "publishedAt": "2021-06-08T19:53:31Z",
+                    "updatedAt": "2021-06-08T19:53:31Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "7lfVuigY6mpg8FtJBZdwZwuD94o",
+                "id": "UgziGxZELCVUtqKc3-p4AaABAg.9Np-KuOSWvI9OLhS6WH607",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Just checking where to go if they block Reddit or Stocktwits",
+                    "textOriginal": "Just checking where to go if they block Reddit or Stocktwits",
+                    "parentId": "UgziGxZELCVUtqKc3-p4AaABAg",
+                    "authorDisplayName": "@kimberlybythesea",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mxd3Qels4-xHG3jli3CCXRdd38xpNrGdrKkcMeYrs_ytayMuPl1b50TqCPD-gw609mTw=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@kimberlybythesea",
+                    "authorChannelId": {
+                        "value": "UC9HAQXMpQk8cJe95XffqqKg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 4,
+                    "publishedAt": "2021-06-08T23:43:46Z",
+                    "updatedAt": "2021-06-08T23:43:46Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "Xcip1lfZR1643wh8oP3lP1si-v0",
+                "id": "UgziGxZELCVUtqKc3-p4AaABAg.9Np-KuOSWvI9OLkpFC-UJe",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\udc8e\ud83e\udd32",
+                    "textOriginal": "\ud83d\ude80\ud83d\ude80\ud83d\ude80\ud83d\udc8e\ud83e\udd32",
+                    "parentId": "UgziGxZELCVUtqKc3-p4AaABAg",
+                    "authorDisplayName": "@jmango5370",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/9uZ83uM-oHVsLjpzM6b4DN45vlBTa2KirEOUDm4aWToYw_llwmFPpHWuIHyB0IPiy3B12bqz2Qg=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@jmango5370",
+                    "authorChannelId": {
+                        "value": "UCvq0RK9S5Kz7sJpAJOtYEsA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 0,
+                    "publishedAt": "2021-06-09T00:13:17Z",
+                    "updatedAt": "2021-06-09T00:13:17Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "dHLO_xM2i3N-q_RvGyKlcAXwnfw",
+    "id": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "k48G2l2LdpkBwwjbbcsbZqusTNk",
+            "id": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "Has anyone else heard this song when you were a child?  \ud83d\ude17",
+                "textOriginal": "Has anyone else heard this song when you were a child?  \ud83d\ude17",
+                "authorDisplayName": "@monbyulswife1426",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/Dwv7jnwVRWAVTuyXqw6--mMd8tlVlQOKiLu-SsDZs3B6Mcc-AuaYCjPv6mxSbOJq9OEMAmxj8w=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@monbyulswife1426",
+                "authorChannelId": {
+                    "value": "UCskifBnSFs6ky4L55y8_d6Q"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 214,
+                "publishedAt": "2020-08-02T01:51:58Z",
+                "updatedAt": "2020-08-02T01:51:58Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 22,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "0Qu5WuO1_hXLcerGXD0F8d0gq_c",
+                "id": "UgxJfqPaMzQiBdh88HJ4AaABAg.9Bq7tov4X6U9Bw9JF6Plzo",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yup I was just 5-6 years old",
+                    "textOriginal": "Yup I was just 5-6 years old",
+                    "parentId": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+                    "authorDisplayName": "@randomguy2033",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lsCEQLT40EsSKaBhz4vlOSLSpKMyVSDuM0MRtNeJY=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@randomguy2033",
+                    "authorChannelId": {
+                        "value": "UCex2ZjhdpeSYtf4yeL9vzdA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 10,
+                    "publishedAt": "2020-08-04T09:59:45Z",
+                    "updatedAt": "2020-08-04T09:59:45Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "MEbdM8z-YgNqgtrbbj5pC93AKDc",
+                "id": "UgxJfqPaMzQiBdh88HJ4AaABAg.9Bq7tov4X6U9C-poiLzbXy",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@randomguy2033 I was 7 years and don't know this song was Korean",
+                    "textOriginal": "@@randomguy2033 I was 7 years and don't know this song was Korean",
+                    "parentId": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+                    "authorDisplayName": "@siddhikanade1607",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/kdhH3i5-AgXCe6dOeyBz-PXjpTQbF920RlGToCephSagE93kz0hSyaSr7YSz6KDUJV0rEXynPjM=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@siddhikanade1607",
+                    "authorChannelId": {
+                        "value": "UCVbL2ENKohBIZpGHVaOK2Sg"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 6,
+                    "publishedAt": "2020-08-06T05:36:53Z",
+                    "updatedAt": "2020-08-06T05:36:53Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "NRpYEKI9NDz4D0-BxCpD-JSuEoc",
+                "id": "UgxJfqPaMzQiBdh88HJ4AaABAg.9Bq7tov4X6U9C-rodWn-i2",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "@@siddhikanade1607 same",
+                    "textOriginal": "@@siddhikanade1607 same",
+                    "parentId": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+                    "authorDisplayName": "@randomguy2033",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lsCEQLT40EsSKaBhz4vlOSLSpKMyVSDuM0MRtNeJY=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@randomguy2033",
+                    "authorChannelId": {
+                        "value": "UCex2ZjhdpeSYtf4yeL9vzdA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 4,
+                    "publishedAt": "2020-08-06T05:54:21Z",
+                    "updatedAt": "2020-08-06T05:54:21Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "PAcvUfe36wNERphg51ImjwkLl4c",
+                "id": "UgxJfqPaMzQiBdh88HJ4AaABAg.9Bq7tov4X6U9CXRM1SbAFV",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Me when my aunt screamed loudly so I had to join \ud83d\ude43",
+                    "textOriginal": "Me when my aunt screamed loudly so I had to join \ud83d\ude43",
+                    "parentId": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+                    "authorDisplayName": "@Atecas1ga",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/4SY0psLwOz1V3DSLdsxiYPxxRPrXX4z_bjcljJ83HymwnNEYGsLQkenVZTHMQY_2V_kK4AKtWNo=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@Atecas1ga",
+                    "authorChannelId": {
+                        "value": "UCLiUkq5nXO8YY0ih-B8cUaw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-08-19T06:48:33Z",
+                    "updatedAt": "2020-08-19T06:48:33Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "kHuLB68jcQMKyujDddfQB6YAtPg",
+                "id": "UgxJfqPaMzQiBdh88HJ4AaABAg.9Bq7tov4X6U9DEEjaL2I3i",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yup i was like 6-8",
+                    "textOriginal": "Yup i was like 6-8",
+                    "parentId": "UgxJfqPaMzQiBdh88HJ4AaABAg",
+                    "authorDisplayName": "@tranhuyhuy5472",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mayi6dXdxZQXqW8bTVMLtq8uuVbET2icTZDsqntN05eQ=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@tranhuyhuy5472",
+                    "authorChannelId": {
+                        "value": "UCGmJt5zrSQOWzwILaQ_WYnw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-09-05T16:24:08Z",
+                    "updatedAt": "2020-09-05T16:24:08Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT
+{
+    "kind": "youtube#commentThread",
+    "etag": "TveU7K9LbdLQ2ezl1Or7dVLMQAQ",
+    "id": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+    "snippet": {
+        "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+        "videoId": "CH1XGdu-hzQ",
+        "topLevelComment": {
+            "kind": "youtube#comment",
+            "etag": "9WJEFr0UpaVz04dYHX4wK6btFDk",
+            "id": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+            "snippet": {
+                "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                "videoId": "CH1XGdu-hzQ",
+                "textDisplay": "the things we remember when on lockdown",
+                "textOriginal": "the things we remember when on lockdown",
+                "authorDisplayName": "@TheMwash18",
+                "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kn417sHdbzpzzDnF3bN3kNJPpmlvprP_qQuGwgM2TJSHGZ=s48-c-k-c0x00ffffff-no-rj",
+                "authorChannelUrl": "http://www.youtube.com/@TheMwash18",
+                "authorChannelId": {
+                    "value": "UC3keTQG5xOj8xwkGfALEWWA"
+                },
+                "canRate": true,
+                "viewerRating": "none",
+                "likeCount": 1813,
+                "publishedAt": "2020-04-10T05:35:45Z",
+                "updatedAt": "2020-04-10T05:35:45Z"
+            }
+        },
+        "canReply": true,
+        "totalReplyCount": 60,
+        "isPublic": true
+    },
+    "replies": {
+        "comments": [
+            {
+                "kind": "youtube#comment",
+                "etag": "ShVzXowFnZHxNO1QsGujfNHKZK0",
+                "id": "UgyxEwXzC7hEu8v0r0V4AaABAg.97Fzt8tYYHP98vk8o8tTNj",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "\ud83d\ude02",
+                    "textOriginal": "\ud83d\ude02",
+                    "parentId": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+                    "authorDisplayName": "@julieanu6283",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kvvT4Ep37Kw4EYVs8PbJEeuUzf2CEdLsAk-9xQD4E=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@julieanu6283",
+                    "authorChannelId": {
+                        "value": "UCBjqPmeSl9hUX5YSKFvcmFQ"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 12,
+                    "publishedAt": "2020-05-21T16:36:57Z",
+                    "updatedAt": "2020-05-21T16:36:57Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "fC-PjYPvL87N5TQI40YQIZioy0Q",
+                "id": "UgyxEwXzC7hEu8v0r0V4AaABAg.97Fzt8tYYHP99-7lCluD14",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "ITS CORORNA TIME",
+                    "textOriginal": "ITS CORORNA TIME",
+                    "parentId": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+                    "authorDisplayName": "@erikchios1812",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nUhQWE4TNxHKq7xPHrilsZ-9qq0Ecz-N3mO0C45ngo-w=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@erikchios1812",
+                    "authorChannelId": {
+                        "value": "UC-jP59LhZoivPlx-WcFXHEA"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 16,
+                    "publishedAt": "2020-05-23T09:29:00Z",
+                    "updatedAt": "2020-05-23T09:29:00Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "foWrPpVsRum_7fCOzlO_pZlM-yI",
+                "id": "UgyxEwXzC7hEu8v0r0V4AaABAg.97Fzt8tYYHP99ML-YWsXbg",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "Yes its true",
+                    "textOriginal": "Yes its true",
+                    "parentId": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+                    "authorDisplayName": "@rahulnarang4720",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nUWjewotqyF470eRRKYkorzRiGH6lCHJ0gX4abIbc=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@rahulnarang4720",
+                    "authorChannelId": {
+                        "value": "UCQs2lisA8lBFtq6FkNNcPqw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-06-01T09:47:13Z",
+                    "updatedAt": "2020-06-01T09:47:13Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "edeAzcqf5om96O5vLMMxGviNpy8",
+                "id": "UgyxEwXzC7hEu8v0r0V4AaABAg.97Fzt8tYYHP99QKp8qpC1t",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "PPAP",
+                    "textOriginal": "PPAP",
+                    "parentId": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+                    "authorDisplayName": "@jennawittich8993",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ljCV3fthw4XHfBrVi9cjF8LbfGF6YeHPLcjfx-em-RcV8=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@jennawittich8993",
+                    "authorChannelId": {
+                        "value": "UCVOcs1E2EIIikXdRqo65kFw"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 3,
+                    "publishedAt": "2020-06-02T23:02:38Z",
+                    "updatedAt": "2020-06-02T23:02:38Z"
+                }
+            },
+            {
+                "kind": "youtube#comment",
+                "etag": "V_S8CM5Rhmx6VKfS5Z2b7c_4F3A",
+                "id": "UgyxEwXzC7hEu8v0r0V4AaABAg.97Fzt8tYYHP99VKgPcEwTz",
+                "snippet": {
+                    "channelId": "UCL_KDAcWKxMaoQPaly-hpjg",
+                    "videoId": "CH1XGdu-hzQ",
+                    "textDisplay": "I want to go back to good times of my childhood",
+                    "textOriginal": "I want to go back to good times of my childhood",
+                    "parentId": "UgyxEwXzC7hEu8v0r0V4AaABAg",
+                    "authorDisplayName": "@SpaceFH",
+                    "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mzaeC8a0t9-169KVaghWxUP2aDo93DkfoionMGf2F42g=s48-c-k-c0x00ffffff-no-rj",
+                    "authorChannelUrl": "http://www.youtube.com/@SpaceFH",
+                    "authorChannelId": {
+                        "value": "UCwfxbSOUHk3y1aG8kdrMp8Q"
+                    },
+                    "canRate": true,
+                    "viewerRating": "none",
+                    "likeCount": 5,
+                    "publishedAt": "2020-06-04T21:37:38Z",
+                    "updatedAt": "2020-06-04T21:37:38Z"
+                }
+            }
+        ]
+    }
+}
+
+
+NEW COMMENT

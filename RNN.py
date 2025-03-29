@@ -1,14 +1,14 @@
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from torch.utils.data import Dataset, DataLoader
+from torch.utils.data import Dataset, DataLoader, random_split
 import pandas as pd
 import numpy as np
 import re
 from collections import Counter
 
 # Load the dataset
-df = pd.read_csv('data/Youtube Spam Dataset\Youtube-Spam-Dataset.csv')
+df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
 
 # Define a function to clean the text
 def clean_text(text):
@@ -60,8 +60,22 @@ class CommentDataset(Dataset):
 
 # Create dataset and data loader
 dataset = CommentDataset(df, vocab, max_len=100)
+# batch_size = 32
+# data_loader = DataLoader(dataset, batch_size=batch_size, shuffle=True)
+
+# Create dataset and data loader
+dataset = CommentDataset(df, vocab, max_len=100)
 batch_size = 32
-data_loader = DataLoader(dataset, batch_size=batch_size, shuffle=True)
+
+# Split datasets
+dataset_len = len(dataset)
+train_size = int(0.8 * dataset_len)
+test_size = dataset_len - train_size
+train_dataset, test_dataset = random_split(dataset, [train_size, test_size])
+
+# Create data loader
+train_data_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
+test_data_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=True, drop_last=True)
 
 # Define the RNN model
 class BotCommentClassifier(nn.Module):
@@ -85,7 +99,14 @@ optimizer = optim.Adam(model.parameters(), lr=0.001)
 criterion = nn.CrossEntropyLoss()
 
 # Train the model
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+# Set device
+if torch.backends.mps.is_available():
+    device = torch.device("mps")    # Mac GPU
+elif torch.cuda.is_available():
+    device = torch.device("cuda")   # NVIDIA GPU
+else:
+    device = torch.device("cpu")    # CPU fallback
+print(f"Using device: {device}")
 model.to(device)
 
 for epoch in range(5):  # Train for 5 epochs
@@ -94,7 +115,7 @@ for epoch in range(5):  # Train for 5 epochs
     correct = 0
     total = 0
 
-    for batch in data_loader:
+    for batch in train_data_loader:
         text = batch['text'].to(device)
         labels = batch['label'].to(device)
 
@@ -112,7 +133,7 @@ for epoch in range(5):  # Train for 5 epochs
         total += labels.size(0)
 
     accuracy = correct / total
-    print(f'Epoch {epoch+1}, Loss: {total_loss / len(data_loader)}, Accuracy: {accuracy:.4f}')
+    print(f'Epoch {epoch+1}, Loss: {total_loss / len(train_data_loader)}, Accuracy: {accuracy:.4f}')
 
 # Evaluate the model
 model.eval()
@@ -120,7 +141,7 @@ test_correct = 0
 test_total = 0
 
 with torch.no_grad():
-    for batch in data_loader:
+    for batch in test_data_loader:
         text = batch['text'].to(device)
         labels = batch['label'].to(device)
 
