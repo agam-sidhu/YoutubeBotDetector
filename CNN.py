@@ -1,5 +1,3 @@
-import math
-
 import torch
 import torch.nn as nn
 import torch.optim as optim
@@ -8,6 +6,7 @@ import re
 import pandas as pd
 from collections import Counter
 import torch.nn.functional as F
+import matplotlib.pyplot as plt
 
 # Load the dataset
 df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
@@ -119,19 +118,22 @@ class CNN(torch.nn.Module):
         super(CNN, self).__init__()
         self.embedding = nn.Embedding(16, embedding_dim)
         self.conv1 = nn.Conv1d(embedding_dim, batch_size, 5)
-        self.pool = nn.MaxPool2d(2, 2)
-        self.conv2 = nn.Conv1d(16, 4, 5)
-        self.fc1 = nn.Linear(176, 256)
-        self.fc2 = nn.Linear(256, output_dim)
+        # self.pool = nn.MaxPool2d(2, 2)
+        self.conv2 = nn.Conv1d(batch_size, 4, 5)
+        self.fc1 = nn.Linear(368, 256)
+        self.fc2 = nn.Linear(256, 128)
+        self.fc3 = nn.Linear(128, output_dim)
 
     def forward(self, x):
         embedded = self.embedding(x)
         output = F.relu(self.conv1(embedded))
-        output = self.pool(output)
-        output = F.relu(self.conv2(output))
+        # output = F.relu(self.pool(output))
+        output = F.sigmoid(self.conv2(output))
+        # output = F.sigmoid(self.pool(output))
         output = output.view(32, -1)
         output = self.fc1(output)
         output = self.fc2(output)
+        output = self.fc3(output)
 
         return output
 
@@ -156,7 +158,7 @@ if __name__ == "__main__":
 
     # Train the model
     model.to(device)
-
+    accuracy_per_epoch = []
     for epoch in range(25):  # Train for 5 epochs
         model.train()
         total_loss = 0
@@ -185,6 +187,7 @@ if __name__ == "__main__":
             total += labels.size(0)
 
         accuracy = correct / total
+        accuracy_per_epoch.append(100 * accuracy)
         print(f'Epoch {epoch+1}, Loss: {total_loss / len(train_data_loader)}, Accuracy: {accuracy:.4f}')
 
     # Evaluate the model
@@ -221,7 +224,7 @@ if __name__ == "__main__":
 
             _, predicted = torch.max(outputs, dim=1)
             predicted_labels = predicted_labels + predicted.tolist()
-            print(predicted)
+            # print(predicted)
             real_correct += sum(predicted)
             real_total += len(predicted)
 
@@ -232,4 +235,11 @@ if __name__ == "__main__":
         for label in predicted_labels:
             file.write(f"{label}\n")
 
-     
+    # Create plot
+    plt.title("Accuracy per Epoch")
+    plt.xlabel("Epoch")
+    plt.ylabel("Accuracy (%)")
+    plt.ylim((0, 100))
+    plt.xlim((0,25))
+    plt.plot([i for i in range(len(accuracy_per_epoch))], accuracy_per_epoch)
+    plt.show()

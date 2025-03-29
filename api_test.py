@@ -22,25 +22,34 @@ def main():
 
     comments_request = youtube.commentThreads().list(
         part="snippet, replies",
-        videoId ="9bZkp7q19f0",         # gangdam style
+        videoId ="uE-1RPDqJAY",         # gangdam style
         textFormat="plainText",         # You can also use 'html' if you prefer
         maxResults=1000,               # Adjust as needed; note that responses are paginated
         order="relevance"  # This will fetch the top (most relevant) comments
     )
 
-    response = comments_request.execute()
-    next_page = youtube.commentThreads().list_next(comments_request, response).execute()
+    video_request = youtube.videos().list(part = "snippet", id = "uE-1RPDqJAY", maxResults = 1)
 
-    items = response["items"]
+    video_response = video_request.execute()
+    comments_response = comments_request.execute()
+    next_page = youtube.commentThreads().list_next(comments_request, comments_response).execute()
+
+    def replace_non_ascii(s):
+        return ''.join([i if ord(i) < 128 else '?' for i in s])
+
+    video_items = video_response['items']
+    video_title = video_items[0]['snippet']['title']
+    video_title = replace_non_ascii(video_title)
+    items = comments_response["items"]
     items = items + next_page["items"]
 
     # Print the response to the console (optional)
     # print(response)
 
-    print(type(response))
+    print(type(comments_response))
     # obj = json.loads(response)
 
-    print(len(response["items"]))
+    print(len(comments_response["items"]))
     with open("validation_data.csv", "w", encoding="utf-8") as file:
         # writer = csv.writer(csvfile)
         file.write("COMMENT_ID,AUTHOR,DATE,CONTENT,VIDEO_NAME,CLASS\n")
@@ -49,12 +58,13 @@ def main():
             author = comment["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"]
             date = comment["snippet"]["topLevelComment"]["snippet"]["publishedAt"]
             content = comment["snippet"]["topLevelComment"]["snippet"]["textDisplay"]
-            video_name = comment["snippet"]["topLevelComment"]["snippet"]["videoId"]
+            # video_name = comment["snippet"]["topLevelComment"]["snippet"]["videoId"]
 
             author = author.replace("@", "")
             content = content.replace(",", "")
             content = content.replace("\n", " ")
-            line = f'{comment_id},{author},{date},{content},{video_name},2\n'
+            date = date.replace("Z", "")
+            line = f'{comment_id},{author},{date},{content},{video_title},2\n'
             file.write(line)
             # csvfile.write(comment_id + "," + author + "," + date + "," + content + "," + video_name + "\n")
             # print(f'{comment_id}, {author}, {date}, {content}, {video_name}')
