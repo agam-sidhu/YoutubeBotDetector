@@ -25,7 +25,27 @@ class BERTWithMetadata(nn.Module):
         bert_out = self.bert(input_ids=input_ids, attention_mask=attention_mask)
         cls_token = bert_out.last_hidden_state[:, 0]  # [CLS] token
         
+         # Debug
+        if torch.isnan(cls_token).any():
+            print("NaN in cls_token")
+        
         metadata_out = self.metadata_net(metadata)
+        
+        # Debug
+        if torch.isnan(metadata_out).any():
+            print("NaN in metadata_out")
+            
+            
         combined = torch.cat((cls_token, metadata_out), dim=1)
+        
+        # Debug
+        if torch.isnan(combined).any():
+            print("NaN in combined")
+            
         output = self.classifier(combined)
+        
+        # Debug
+        if torch.isnan(output).any():
+            print("NaN in output")
+            
         return output
