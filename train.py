@@ -7,7 +7,7 @@ import torch
 import torch.nn as nn
 from torch.utils.data import Dataset, DataLoader
 from transformers import DistilBertTokenizer
-from transformers import AdamW
+import torch.optim as optim
 from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
 from bert import BERTWithMetadata
@@ -34,9 +34,9 @@ def heuristic_label(comment_dict):
       - The text contains spam-related keywords.
       - The comment includes a link (detected via regex) and has zero likes.
     """
+    print(comment_dict.keys())
     text = comment_dict["text"].lower()
-    # List of keywords that might indicate spam or bot activity.
-        
+
     score = 0
     spam_patterns = {
         r'\b(?:click|subscribe|free|giveaway|bot)\b': 2,
@@ -74,15 +74,9 @@ def heuristic_label(comment_dict):
         score -= 2
         
     # late night
-    if 2 <= comment_dict["hour"] <= 5: 
+    if 2 <= comment_dict["published_at"] <= 5: 
         score += 1
       
-    # excessive emojis
-    if comment_dict["emoji_count"] > 3:  
-        score += 1
-    # # repeated emojis
-    # if re.search(r"(\p{Emoji})\1{3}", text):  
-    #     score += 2
    
     if len(text) > 150:  # long comments
         score += 1
@@ -98,7 +92,13 @@ def heuristic_label(comment_dict):
     if comment_dict["viewer_rating"] < 2 and "great" in text:
         score += 1 
         
-    print(score)
+    # new channel
+    if comment_dict["new_channel"] == 1:
+        score += 1
+        
+    # early comment
+    if comment_dict["early_comment"] == 1:
+        score += 1
     
     return 1 if score >= partition_value else 0
 
