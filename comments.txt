@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
     "text": "Superstonkers.  Reddit is down.  LFG!  BTFD.  +1130 shares of GME today!  March 27th, 2025!",
     "like_count": 0,
     "hour": 0,
@@ -74,363 +75,275 @@
     "text": "XD \n2025",
     "like_count": 0,
     "hour": 0,
+=======
+    "text": "Seeing bodil40 in the friends list was a blast from the past i havent seen that name in like 10 years or somethin 0:59",
+    "like_count": 237,
+    "published_at": 1743031951.0,
+>>>>>>> f4c79b26c7653305f945a32d2a69590f469b6c7c
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
-    "like_count": 0,
-    "hour": 0,
+    "text": "Keep up the great vids man you bring me joy everyday",
+    "like_count": 26,
+    "published_at": 1743030694.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Who else is watching this in 2025\ud83d\udc40",
+    "text": "Your new songs are amazing, and they complement your outros well.",
+    "like_count": 198,
+    "published_at": 1743081980.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "seeing vanoss be friends with bodil40 is like opening an old wound 0:57",
+    "like_count": 468,
+    "published_at": 1743030419.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Honestly I think that\u2019s my favorite outro",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743199081.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Why this feel like a fever dream \ud83d\udc80",
-    "like_count": 1,
-    "hour": 0,
+    "text": "1:21 and just like that, Wildcat became the new Moo Snuckel.",
+    "like_count": 336,
+    "published_at": 1743032617.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "2025",
-    "like_count": 1,
-    "hour": 0,
+    "text": "0:38 the instant response I'm dead",
+    "like_count": 87,
+    "published_at": 1743030682.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "\u0627\u062d\u0633\u0646 \u0627\u063a\u0646\u064a\u0629",
-    "like_count": 0,
-    "hour": 0,
+    "text": "21:29 worlds quietest pet store",
+    "like_count": 136,
+    "published_at": 1743033674.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "X is on one today!!\ud83d\ude02",
-    "like_count": 2,
-    "hour": 0,
+    "text": "16:53 this hits hard! \ud83d\ude06",
+    "like_count": 9,
+    "published_at": 1743093841.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "I'm here because X is down",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Did he do anything after this?",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who's watching in 2025\u2764",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Doing stonky things! \ud83e\uddd1\u200d\ud83d\ude80\ud83d\ude80",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Reddit down?",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "\"You have better style than I do, Gangnam Din\"  (Rudyard K-popling)",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "To The Moon! \ud83d\ude80",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "holy shait 2025... song 2013",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "hope you're all having a nice night yo",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Are we still meeting on this video when Reddit goes down?",
-    "like_count": 2,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "What a boogie!!!\u00a1\ud83d\ude2e",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "0:23 oppa Gangnam style",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "POV my brain when he dancing\nR u doing the Fortnite emote?",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2025 & still slapping this throwback joint.",
-    "like_count": 2,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Didn't Elon Musk look more like this 10 years ago. Add a tan?",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Gangnam style, Dr. Pal\u2019s version is Gutman Style\ud83d\ude05",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Quien en 2025",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "nice song\nlove from india",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "This is not the official music video, though",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "I hate this song, I had to request it not played at my wedding. Just my opinion",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2025.",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who else is watching in 2025 ?",
+    "text": "\"Gentlemen\" - Spynoss, Spycat, Basically just add spies in everyone 's name!\nSPYGLA",
     "like_count": 3,
-    "hour": 0,
+    "published_at": 1743165535.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "2025\ud83c\udf89",
+    "text": "16:53 David, i'm 34 \ud83d\ude02",
+    "like_count": 27,
+    "published_at": 1743050511.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "8:50 lived as Igor, died as golden freeman in boxers",
+    "like_count": 51,
+    "published_at": 1743030752.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "6:14 god that activated my fight or flight",
+    "like_count": 61,
+    "published_at": 1743030982.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nice to see Vanoss still upload since 2012",
+    "like_count": 10,
+    "published_at": 1743030190.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "20:38 i always wondered if this was a real song",
+    "like_count": 16,
+    "published_at": 1743031479.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "12:27 \"Don't make me shoot you I'll feel bad!\" \ud83e\udd23",
+    "like_count": 12,
+    "published_at": 1743038842.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Vanoss back at it again where the vanoss crew upload a new video while vanoss himself upload a week later session, love it.",
+    "like_count": 6,
+    "published_at": 1743043878.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u201cMISS MELANCHOLY WHAT DOES IT ALL MEAN\u201d",
+    "like_count": 11,
+    "published_at": 1743033823.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "That transition to the outro was amazing",
     "like_count": 3,
-    "hour": 0,
+    "published_at": 1743108611.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
+<<<<<<< HEAD
     "text": "Who watch in 2025",
     "like_count": 38,
     "hour": 0,
@@ -648,541 +561,1138 @@
 
 {
     "text": "Is this not the place to come anymore when reddit is down?",
+=======
+    "text": "That's crazy that he shot him 14:22 xD",
+>>>>>>> f4c79b26c7653305f945a32d2a69590f469b6c7c
     "like_count": 13,
-    "hour": 0,
+    "published_at": 1743039749.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Zofjooo",
+    "text": "this video is a instant classic \ud83d\udc4d",
+    "like_count": 17,
+    "published_at": 1743030756.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This video made me smile from all of the chaos and funniest things happening",
     "like_count": 3,
-    "hour": 0,
+    "published_at": 1743031237.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Zpycjhi",
-    "like_count": 1,
-    "hour": 0,
+    "text": "Did Brian just instinctively say \"Brock\" at 16:40",
+    "like_count": 31,
+    "published_at": 1743040361.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "this aged like grandmas bussy",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "this aged like fish",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "this aged like milk",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Johnny Somali getting wrecked in Gangnam brings me back here.",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "HENRY BLAKE DIED FOR THIS !!?",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "who is watching this on 2024?",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Bring back Gangnam Style!!! \u2764\u2764",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Wasabi is a dopamine reuptake inhibitor. Doan need no rhino horn",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Wa-SAB-i \ud83d\ude02",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "We need MORE!!\ud83c\udf89\ud83d\ude02\u2764",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "God I love this \ud83d\ude02",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Back when I was in primary school they made us dance to this",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "OPAN GANGNAM STYLE  \\(^p^)/",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "fraud video",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "still the most classic song",
+    "text": "16:54 not the David \ud83d\ude2d",
     "like_count": 2,
-    "hour": 0,
+    "published_at": 1743102617.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Superstonkers is Reddit down?  LFG!!!! GME TO THE MOON!~",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Js came back to this video only to realize this song is 11 years old...",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "TO THE MOON!!!! \ud83d\ude80\ud83c\udf15",
-    "like_count": 2,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "yooo",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "reddit down. GME UP",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "current k-pop is nothing against psy. He's the og",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "O my got .It was an incredible Clio.\u2764\ud83d\ude02\ud83d\ude0a\ud83d\ude2e",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "2024. Anyone?",
-    "like_count": 1,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "GME 4 Lyf",
+    "text": "I am loving Miss Melancholy at the end of videos.",
     "like_count": 3,
-    "hour": 0,
+    "published_at": 1743041047.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Me",
-    "like_count": 1,
-    "hour": 0,
+    "text": "6:14 Akira \ud83d\udde3\ud83d\udd25",
+    "like_count": 24,
+    "published_at": 1743040104.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "One of my favorite songs",
-    "like_count": 1,
-    "hour": 0,
+    "text": "We love your videos man\u2764",
+    "like_count": 13,
+    "published_at": 1743030165.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "\u0627\u0646\u0627 \u0639\u0631\u0628\u064a\u0629 \u0648 \u0628\u0627\u0644\u062a\u062d\u062f\u064a\u062f \u0641\u064a \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u062c\u0632\u0627\u0626\u0631 \u0648 \u0645\u0639 \u0634\u0647\u0631\u0629 \u0627\u0644\u0627\u063a\u0646\u0629 \u0635\u0631\u0646\u0649 \u0646\u0636\u0639\u0647\u0649 \u062d\u062a\u0649 \u0641\u064a  \u0628\u0639\u0636 \u0645\u0646 \u0627\u0639\u0631\u0627\u0633\u0646\u0649 \ud83d\ude02\ud83e\udd40",
-    "like_count": 0,
-    "hour": 0,
+    "text": "Best videos to watch while relaxing in bed",
+    "like_count": 5,
+    "published_at": 1743030275.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Hi guys,  Reddit broke again ?",
+    "text": "It\u2019s just fun to see the crew breaking the game\u2019s rules and be just entertaining by doing whatever they want.",
+    "like_count": 3,
+    "published_at": 1743030977.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "00:03 weetod newsss\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 13,
+    "published_at": 1743030437.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Was just watching vanoss videos and BOOM upload",
     "like_count": 2,
-    "hour": 0,
+    "published_at": 1743034742.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "August 2024 and it's the end of week pick me up I didn't know I wanted \ud83d\ude02\ud83d\ude02\ud83d\ude02",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "\u2764\u2764\u2764\u2764\u2764",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Achei um m\u00e1ximo  essa dan\u00e7a, e esse Jap\u00e3o,\u00e9  muito extrovertido",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "reddit down ? gme up? \ud83e\udd28",
+    "text": "damn, this video schedule is something, hell yeah",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743047511.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Holy crap already 12 years like bruh I remember this from like 2013",
-    "like_count": 0,
-    "hour": 0,
+    "text": "14:32 \"I TURNED BROWN, AND HE SHOT ME!\"",
+    "like_count": 2,
+    "published_at": 1743052607.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "if your watching this in 2024 ur still a true legend",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Hallo",
+    "text": "11:27 tyler went full pennywise lol",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743136989.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Brings back way too many memories \ud83d\ude02\ud83d\ude02",
-    "like_count": 0,
-    "hour": 0,
-    "viewer_rating": 0,
-    "emoji_count": 0,
-    "has_link": 0,
-    "label": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "HI GME",
+    "text": "more wildcat and pasta crossover frick yes!",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743059544.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Reddit's down lads! Todays the day!",
+    "text": "OG Vanoss People -->",
+    "like_count": 10,
+    "published_at": 1743030093.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "been watching vanoss for 10 years fr",
+    "like_count": 3,
+    "published_at": 1743030092.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "ABSOLUTE PEAK",
+    "like_count": 6,
+    "published_at": 1743030581.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u201cI\u2019m never gonna see my kids again\u201d \u201chave you tried parole?\u201d",
+    "like_count": 3,
+    "published_at": 1743034580.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Vanoss would be a perfect spy.",
+    "like_count": 2,
+    "published_at": 1743031393.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "My favorite scared straight was the BIKES. episode.",
+    "like_count": 2,
+    "published_at": 1743032473.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You raised me, I\u2019ve been watching you my entire childhood \u2764",
+    "like_count": 3,
+    "published_at": 1743030349.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I wanna see this group play tf2",
+    "like_count": 6,
+    "published_at": 1743038387.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Probably the soonest I\u2019ve been for a upload lol",
+    "like_count": 3,
+    "published_at": 1743030214.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Daily fun fact crabs have teeth in their stomachs",
+    "like_count": 23,
+    "published_at": 1743030300.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Music is fire af\ud83d\udd25",
+    "like_count": 3,
+    "published_at": 1743042891.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "0:02 Assailant feeds off potatoes \ud83d\ude02",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743051639.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "\u0434\u0432\u043a \ud83d\ude05\u0438\u04af\u04af\u04af. \u0437\u0431\u0444",
-    "like_count": 0,
-    "hour": 0,
+    "text": "Let's go finally!!",
+    "like_count": 2,
+    "published_at": 1743034526.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "Reddit is dow for me :(",
+    "text": "I cant wait for the uncut",
     "like_count": 1,
-    "hour": 0,
+    "published_at": 1743116905.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "2024",
+    "text": "46 minutes. Smells fresh",
+    "like_count": 2,
+    "published_at": 1743032821.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I cant wait for these dudes to hop on gta6",
+    "like_count": 2,
+    "published_at": 1743031968.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+<<<<<<< HEAD
+=======
+{
+    "text": "Under an hour first time let\u2019s goo",
+    "like_count": 2,
+    "published_at": 1743032651.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Freaking car alarms in the last clip of the video \ud83d\ude02",
+    "like_count": 1,
+    "published_at": 1743053381.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I get to watch this twice!",
+    "like_count": 3,
+    "published_at": 1743030176.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "0:59 Bodil40 and ChilledChaos",
+    "like_count": 3,
+    "published_at": 1743087469.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Class as always. \ud83d\ude02",
+    "like_count": 2,
+    "published_at": 1743031692.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Your song as your outro is so fitting",
+    "like_count": 7,
+    "published_at": 1743039279.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "We want a delirious come backkk",
+    "like_count": 1,
+    "published_at": 1743116594.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I\u2019m loving the new music you\u2019re making, they go great with your outros too",
+    "like_count": 14,
+    "published_at": 1743035957.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "MISS MELON CALL E",
+    "like_count": 1,
+    "published_at": 1743171253.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Amazing video!!!!",
+    "like_count": 3,
+    "published_at": 1743031590.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Noglaism shines on this game\ud83d\ude05",
+    "like_count": 2,
+    "published_at": 1743036923.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "29 MINS LET'S GO",
+    "like_count": 3,
+    "published_at": 1743031824.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "MY GOAT",
+    "like_count": 3,
+    "published_at": 1743030565.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "love you vanoss",
+    "like_count": 3,
+    "published_at": 1743030130.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "ALRIGHT!!!!",
+    "like_count": 3,
+    "published_at": 1743033017.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love your video Vanoss",
+    "like_count": 3,
+    "published_at": 1743030188.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Anyone notice how vanoss doesn\u2019t even make a noise until 1:45",
     "like_count": 0,
-    "hour": 0,
+    "published_at": 1743104726.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "2024 anybody?",
-    "like_count": 4,
-    "hour": 0,
+    "text": "Love you vamoss",
+    "like_count": 3,
+    "published_at": 1743030191.0,
     "viewer_rating": 0,
     "emoji_count": 0,
     "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
     "label": 0
 }
 
 --- NEW COMMENT ---
 
+{
+    "text": "The beginning almost got me excited for i though it was another dude I'm not scared video",
+    "like_count": 3,
+    "published_at": 1743030733.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "he farted before attacking its in the lore guys!",
+    "like_count": 3,
+    "published_at": 1743030199.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Anyone miss delirious in his videos :(",
+    "like_count": 10,
+    "published_at": 1743030153.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "amazing",
+    "like_count": 3,
+    "published_at": 1743030069.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "fire",
+    "like_count": 3,
+    "published_at": 1743030125.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\"You were the gay?!\" \ud83d\ude06",
+    "like_count": 2,
+    "published_at": 1743032043.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "A yes ... A normal day i- (2:42)",
+    "like_count": 2,
+    "published_at": 1743032627.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Already finished this vid Vanoss feed me more",
+    "like_count": 3,
+    "published_at": 1743030164.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Didn't think I'd hear beyond scared straight mentioned in a vanoss video, lol!",
+    "like_count": 3,
+    "published_at": 1743030168.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I remember i showed my sister one of ur videos and she said is terroriser irish? i said yes how did u know? she said he sounds like jacksepticeye. and i bursted out laughing",
+    "like_count": 6,
+    "published_at": 1743030342.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "nice",
+    "like_count": 5,
+    "published_at": 1743030047.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This was great! Lmao",
+    "like_count": 0,
+    "published_at": 1743055538.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Sweet dood",
+    "like_count": 1,
+    "published_at": 1743038581.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Where\u2019s Resident Evil 7 Part 4",
+    "like_count": 1,
+    "published_at": 1743185488.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should play Schedule I - Love the vids",
+    "like_count": 0,
+    "published_at": 1743197182.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Play with Delirious, man.",
+    "like_count": 1,
+    "published_at": 1743036453.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The Akira sound never gets old\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1743041178.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "YEAHHHH",
+    "like_count": 3,
+    "published_at": 1743030099.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u201c21:05\u201d *listen to the sounds.*",
+    "like_count": 1,
+    "published_at": 1743043732.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Spyfall game \u2764",
+    "like_count": 3,
+    "published_at": 1743030033.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What? Spyfall? Haven't heard that 8 years ago...",
+    "like_count": 2,
+    "published_at": 1743030594.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "MISS MELANCHOLY!!",
+    "like_count": 0,
+    "published_at": 1743125151.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "16:17 Is there a compilation of moments where this music starts up?",
+    "like_count": 0,
+    "published_at": 1743180140.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d 0:12",
+    "like_count": 2,
+    "published_at": 1743032468.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I like this video \u2764 vanoss",
+    "like_count": 2,
+    "published_at": 1743030196.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Yes \u2764",
+    "like_count": 2,
+    "published_at": 1743030074.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Under 10 mins gang \ud83d\ude0c\ud83d\udcaa\ud83c\udffd",
+    "like_count": 3,
+    "published_at": 1743030550.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "engineer is a spy -heavy",
+    "like_count": 1,
+    "published_at": 1743039270.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Man, this was like Gmod Guess Who and West Hunt but in modern time + spy and i'm all for it!!!!!!!!!",
+    "like_count": 5,
+    "published_at": 1743050180.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "20:20 Terroriser doing his gassed out running sound is perfect\ud83d\ude06",
+    "like_count": 19,
+    "published_at": 1743030231.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Very good",
+    "like_count": 1,
+    "published_at": 1743034672.0,
+    "viewer_rating": 0,
+    "emoji_count": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+>>>>>>> f4c79b26c7653305f945a32d2a69590f469b6c7c
