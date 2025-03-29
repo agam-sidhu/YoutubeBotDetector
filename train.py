@@ -292,6 +292,7 @@ class YouTubeCommentDataset(Dataset):
 dataset = YouTubeCommentDataset(encodings, meta_tensor, labels)
 loader = DataLoader(dataset, batch_size=2, shuffle=True)
 
+
 # Initialize your BERT-based model.
 model = BERTWithMetadata(metadata_dim=meta_tensor.shape[1])
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
