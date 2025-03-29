@@ -47,6 +47,15 @@ def heuristic_label(comment_dict):
     
     return 0
 
+def parse_timestamp(timestamp_str):
+    """Try parsing timestamp with microseconds; if that fails, try without."""
+    for fmt in ("%Y-%m-%dT%H:%M:%S.%fZ", "%Y-%m-%dT%H:%M:%SZ"):
+        try:
+            return datetime.strptime(timestamp_str, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    raise ValueError(f"Timestamp '{timestamp_str}' does not match expected formats.")
+
 def fetch_youtube_comments(video_id, max_results):
     """
     Fetch comments from a specified YouTube video and return a DataFrame.
@@ -89,7 +98,11 @@ def fetch_youtube_comments(video_id, max_results):
     excluded_file = open("excluded_comments.txt", "w", encoding="utf-8")
     
     # Cache to avoid duplicate API calls for the same channel.
+        # Cache to avoid duplicate API calls for the same channel.
     channel_cache = {}
+    comments_data = []
+    total_fetched = 0
+    next_page_token = None
 
     def is_new_channel(channel_id):
         """
@@ -108,9 +121,9 @@ def fetch_youtube_comments(video_id, max_results):
                 result = False
             else:
                 publishedAt = channel_response["items"][0]["snippet"]["publishedAt"]
-                published_date = datetime.strptime(publishedAt, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                published_date = parse_timestamp(publishedAt)
                 now = datetime.now(timezone.utc)
-                result = (now - published_date) < timedelta(days=30)
+                result = (now - published_date) < timedelta(days=180)
             channel_cache[channel_id] = result
             return result
         except Exception as e:
@@ -118,66 +131,84 @@ def fetch_youtube_comments(video_id, max_results):
             channel_cache[channel_id] = False
             return False
 
-    comments_data = []
-    
-    for item in tqdm(response.get("items", []), desc="Parsing Comments"):
-        snippet = item['snippet']['topLevelComment']['snippet']
-        text = snippet.get("textDisplay", "")
-        like_count = snippet.get("likeCount", 0)
+    while total_fetched < max_results:
+        # Set maxResults per request to the minimum of 100 or remaining comments to fetch.
+        request = youtube.commentThreads().list(
+            part="snippet",
+            videoId=video_id,
+            textFormat="plainText",
+            maxResults=min(100, max_results - total_fetched),
+            order="relevance",
+            pageToken=next_page_token
+        )
+        response = request.execute()
+        items = response.get("items", [])
+        if not items:
+            break  # No more comments available.
         
-        # Exclude comments with empty text.
-        if not text.strip():
-            excluded_file.write(json.dumps({"reason": "empty text", "data": snippet}, indent=4))
-            excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
-            continue
+        for item in tqdm(items, desc="Parsing Comments", leave=False):
+            snippet = item['snippet']['topLevelComment']['snippet']
+            text = snippet.get("textDisplay", "")
+            like_count = snippet.get("likeCount", 0)
+            
+            # Exclude comments with empty text.
+            if not text.strip():
+                excluded_file.write(json.dumps({"reason": "empty text", "data": snippet}, indent=4))
+                excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+                continue
+            
+            # Extract comment published time as a string and as a datetime.
+            comment_published_str = snippet.get("publishedAt", "")
+            try:
+                comment_published_dt = datetime.strptime(comment_published_str, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                # Convert to numeric feature (seconds since epoch).
+                published_at_numeric = comment_published_dt.timestamp()
+            except Exception as e:
+                excluded_file.write(json.dumps({"reason": f"timestamp parse error: {e}", "data": snippet}, indent=4))
+                excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+                continue
+            
+            # Use regex to detect if the comment contains a link.
+            has_link = 1 if re.search(r'https?://\S+', text) else 0
+            
+            # Optional additional metadata.
+            viewer_rating = 0     # Placeholder; add logic if available.
+            
+            # Extract the author's channel ID.
+            channel_info = snippet.get("authorChannelId", {})
+            channel_id = channel_info.get("value")
+            
+            # Build the comment dictionary.
+            comment_dict = {
+                'text': text,
+                'like_count': like_count,
+                'published_at': published_at_numeric,  # Numeric timestamp feature
+                'viewer_rating': viewer_rating,
+                'has_link': has_link,
+            }
+            
+            # Determine label:
+            # 1. Early comment check: if posted within 60 seconds of video publish time.
+            if comment_published_dt and (comment_published_dt - video_published_dt) < timedelta(seconds=60):
+                comment_dict['early_comment'] = 1
+                comment_dict['label'] = 1
+            # 2. New channel check: if author's channel is new (< 6 months old).
+            elif channel_id and is_new_channel(channel_id):
+                comment_dict['new_channel'] = 1
+                comment_dict['label'] = 1
+            else:
+                comment_dict['early_comment'] = 0
+                comment_dict['new_channel'] = 0
+                comment_dict['label'] = heuristic_label(comment_dict)
+            
+            comments_data.append(comment_dict)
+            comments_file.write(json.dumps(comment_dict, indent=4))
+            comments_file.write("\n\n--- NEW COMMENT ---\n\n")
+            total_fetched += 1
         
-        # Extract comment published time as a string and as a datetime.
-        comment_published_str = snippet.get("publishedAt", "")
-        try:
-            comment_published_dt = datetime.strptime(comment_published_str, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            # Convert to numeric feature (seconds since epoch).
-            published_at_numeric = comment_published_dt.timestamp()
-        except Exception as e:
-            excluded_file.write(json.dumps({"reason": f"timestamp parse error: {e}", "data": snippet}, indent=4))
-            excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
-            continue
-        
-        # Use regex to detect if the comment contains a link.
-        has_link = 1 if re.search(r'https?://\S+', text) else 0
-        
-        # Optional additional metadata.
-        viewer_rating = 0     # Placeholder; add logic if available.
-        
-        # Extract the author's channel ID.
-        channel_info = snippet.get("authorChannelId", {})
-        channel_id = channel_info.get("value")
-        
-        # Build the comment dictionary.
-        comment_dict = {
-            'text': text,
-            'like_count': like_count,
-            'published_at': published_at_numeric,  # Numeric timestamp feature
-            'viewer_rating': viewer_rating,
-            'has_link': has_link,
-        }
-        
-        # Determine label:
-        # 1. Early comment check: if posted within 60 seconds of video publish time.
-        if comment_published_dt and (comment_published_dt - video_published_dt) < timedelta(seconds=60):
-            comment_dict['early_comment'] = 1
-            comment_dict['label'] = 1
-        # 2. New channel check: if author's channel is new (< 30 days old).
-        elif channel_id and is_new_channel(channel_id):
-            comment_dict['new_channel'] = 1
-            comment_dict['label'] = 1
-        else:
-            comment_dict['early_comment'] = 0
-            comment_dict['new_channel'] = 0
-            comment_dict['label'] = heuristic_label(comment_dict)
-        
-        comments_data.append(comment_dict)
-        comments_file.write(json.dumps(comment_dict, indent=4))
-        comments_file.write("\n\n--- NEW COMMENT ---\n\n")
+        next_page_token = response.get("nextPageToken")
+        if not next_page_token:
+            break  # No more pages.
     
     comments_file.close()
     excluded_file.close()
@@ -192,8 +223,8 @@ def fetch_youtube_comments(video_id, max_results):
     return df
 
 # Fetch data from YouTube for a specific video.
-video_id = "EM8K7cyJ2Is"  # Spyfall Funny Moments - A Game of Flatulent Murderous Rampage
-data = fetch_youtube_comments(video_id, max_results=1000)
+video_id = "aKq8bkY5eTU"  # I Survived The 5 Deadliest Places On Earth
+data = fetch_youtube_comments(video_id, max_results=5000)
 
 # DataFrame Check: Exit if no valid comments.
 if data.empty:
@@ -204,7 +235,7 @@ print(data.head())
 
 # Preprocess metadata features.
 # Now we include 'published_at' (numeric timestamp) as a training feature.
-meta_features = ['like_count', 'published_at', 'viewer_rating', 'emoji_count', 'has_link']
+meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
 scaler = StandardScaler()
 meta_scaled = scaler.fit_transform(data[meta_features])
 meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)

@@ -1,0 +1,293 @@
+import os
+import json
+import re
+import pandas as pd
+import numpy as np
+import torch
+import torch.nn as nn
+from torch.utils.data import Dataset, DataLoader
+from transformers import DistilBertTokenizer, AdamW
+from sklearn.preprocessing import StandardScaler
+from dotenv import load_dotenv
+from bert import BERTWithMetadata
+from tqdm import tqdm
+from datetime import datetime, timezone, timedelta
+from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score
+
+# Load environment variables if needed.
+load_dotenv()
+
+##############################
+# Helper Functions (same as API version)
+##############################
+
+def parse_timestamp(timestamp_str):
+    """Try multiple formats to parse a timestamp string into a datetime."""
+    formats = [
+        "%Y-%m-%dT%H:%M:%S.%fZ",
+        "%Y-%m-%dT%H:%M:%SZ",
+        "%Y-%m-%dT%H:%M:%S.%f",
+        "%Y-%m-%dT%H:%M:%S"
+    ]
+    for fmt in formats:
+        try:
+            return datetime.strptime(timestamp_str, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    raise ValueError(f"Timestamp '{timestamp_str}' does not match expected formats.")
+
+def heuristic_label(comment_dict):
+    """
+    Determine a bot label for a comment based on its text and engagement.
+    Returns 1 if the comment is likely from a bot, 0 otherwise.
+    
+    Criteria:
+      - The text contains spam-related keywords.
+      - The comment includes a link (detected via regex) and has zero likes.
+    """
+    text = comment_dict["text"].lower()
+    spam_keywords = ["click", "subscribe", "free", "crypto", "giveaway", "bot"]
+    
+    if any(keyword in text for keyword in spam_keywords):
+        return 1
+    if comment_dict["has_link"] == 1 and comment_dict["like_count"] == 0:
+        return 1
+    return 0
+
+##############################
+# CSV Processing Function
+##############################
+
+def fetch_csv_comments(csv_file):
+    # Read CSV and remove extra whitespace from column names.
+    df = pd.read_csv(csv_file)
+    df.columns = df.columns.str.strip()
+    print("Original CSV rows:", len(df))
+    
+    # Rename columns for consistency.
+    df = df.rename(columns={'CONTENT': 'text', 'DATE': 'date', 'CLASS': 'label'})
+    
+    # Drop rows with missing text or label.
+    df = df.dropna(subset=['text', 'label'])
+    print("Rows after dropna:", len(df))
+    
+    # Determine video publish time as the earliest valid date in the CSV.
+    valid_dates = df['date'].dropna().unique()
+    parsed_dates = []
+    for d in valid_dates:
+        if pd.isna(d) or not isinstance(d, str) or d.strip() == "":
+            continue
+        try:
+            parsed_dates.append(parse_timestamp(d))
+        except Exception as e:
+            print(f"Date parse error for {d}: {e}")
+    if parsed_dates:
+        video_published_timestamp = min([dt.timestamp() for dt in parsed_dates])
+        video_published_dt = datetime.fromtimestamp(video_published_timestamp, tz=timezone.utc)
+        print("Assumed video publish time:", video_published_dt)
+    else:
+        video_published_dt = None
+
+    # Rotate log files if they already exist.
+    # timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    # if os.path.exists("commentsFor2.txt"):
+    #     os.rename("commentsFor2.txt", f"commentsFor2_{timestamp}.txt")
+    # if os.path.exists("excluded_commentsFor2.txt"):
+    #     os.rename("excluded_commentsFor2.txt", f"excluded_commentsFor2_{timestamp}.txt")
+    comments_file = open("commentsFor2.txt", "w", encoding="utf-8")
+    excluded_file = open("excluded_commentsFor2.txt", "w", encoding="utf-8")
+    
+    comments_data = []
+    for _, row in df.iterrows():
+        text = row['text']
+        if not text.strip():
+            excluded_file.write(json.dumps({"reason": "empty text", "data": row.to_dict()}, indent=4))
+            excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+            continue
+
+        date_val = row.get('date', "")
+        # Check if date_val is a valid string; if not, assign defaults.
+        if pd.isna(date_val) or not isinstance(date_val, str) or date_val.strip() == "":
+            published_at_numeric = 0.0
+            comment_dt = None
+        else:
+            try:
+                comment_dt = parse_timestamp(date_val)
+                published_at_numeric = comment_dt.timestamp()
+            except Exception as e:
+                excluded_file.write(json.dumps({"reason": f"timestamp parse error: {e}", "data": row.to_dict()}, indent=4))
+                excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+                continue
+        
+        # Detect if the comment contains a link.
+        has_link = 1 if re.search(r'https?://\S+', text) else 0
+        
+        # For CSV, we assume like_count and viewer_rating are 0.
+        like_count = 0
+        viewer_rating = 0
+
+        # Build comment dictionary.
+        comment_dict = {
+            'text': text,
+            'like_count': like_count,
+            'published_at': published_at_numeric,
+            'viewer_rating': viewer_rating,
+            'has_link': has_link,
+        }
+        
+        # Check if comment was posted within 60 seconds of video publish time.
+        if video_published_dt and comment_dt:
+            if (comment_dt - video_published_dt) < timedelta(seconds=60):
+                comment_dict['early_comment'] = 1
+            else:
+                comment_dict['early_comment'] = 0
+        else:
+            comment_dict['early_comment'] = 0
+        
+        # No channel info from CSV; set new_channel to 0.
+        comment_dict['new_channel'] = 0
+        
+        # Use the ground truth label from CSV.
+        comment_dict['label'] = int(row['label'])
+        
+        # Optionally, compute the heuristic label (for debugging/comparison).
+        comment_dict['heuristic'] = heuristic_label(comment_dict)
+        
+        comments_data.append(comment_dict)
+        comments_file.write(json.dumps(comment_dict, indent=4))
+        comments_file.write("\n\n--- NEW COMMENT ---\n\n")
+    
+    # Close log files.
+    comments_file.close()
+    excluded_file.close()
+    
+    df_processed = pd.DataFrame(comments_data)
+    print("Rows after processing:", len(df_processed))
+    
+    if df_processed.empty:
+        print("No valid comments found for training. Exiting.")
+    
+    return df_processed
+
+##############################
+# Main Training Program
+##############################
+
+# Use the CSV dataset as if it were the API response.
+data = fetch_csv_comments("Youtube04-Eminem.csv")
+
+if data.empty:
+    print("No valid comments to train on. Exiting program.")
+    exit()
+
+print("Processed DataFrame head:")
+print(data.head())
+
+# Preprocess metadata features.
+# Here we use 'like_count', 'published_at', 'viewer_rating', and 'has_link' as metadata features.
+meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
+scaler = StandardScaler()
+meta_scaled = scaler.fit_transform(data[meta_features])
+meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
+
+# Tokenize text.
+tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
+encodings = tokenizer(list(data['text']), padding=True, truncation=True, return_tensors='pt')
+
+# Prepare labels.
+labels = torch.tensor(data['label'].values).float().unsqueeze(1)
+
+# Custom Dataset.
+class YoutubeCSVCommentDataset(Dataset):
+    def __init__(self, encodings, metadata, labels):
+        self.encodings = encodings
+        self.metadata = metadata
+        self.labels = labels
+
+    def __getitem__(self, idx):
+        return {
+            'input_ids': self.encodings['input_ids'][idx],
+            'attention_mask': self.encodings['attention_mask'][idx],
+            'metadata': self.metadata[idx],
+            'label': self.labels[idx]
+        }
+
+    def __len__(self):
+        return len(self.labels)
+
+dataset = YoutubeCSVCommentDataset(encodings, meta_tensor, labels)
+loader = DataLoader(dataset, batch_size=2, shuffle=True)
+
+# Initialize the model.
+metadata_dim = meta_tensor.shape[1]
+model = BERTWithMetadata(metadata_dim=metadata_dim)
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+model.to(device)
+
+# Loss and Optimizer.
+criterion = nn.BCELoss()
+optimizer = torch.optim.Adam(model.parameters(), lr=2e-5)
+
+# Training loop.
+num_epochs = 3
+model.train()
+for epoch in range(num_epochs):
+    print(f"Epoch {epoch+1}/{num_epochs}")
+    for batch in tqdm(loader, desc="Training"):
+        input_ids = batch['input_ids'].to(device)
+        attention_mask = batch['attention_mask'].to(device)
+        metadata = batch['metadata'].to(device)
+        labels_batch = batch['label'].to(device)
+
+        optimizer.zero_grad()
+        outputs = model(input_ids, attention_mask, metadata)
+        loss = criterion(outputs, labels_batch)
+        loss.backward()
+        optimizer.step()
+        print(f"Batch Loss: {loss.item():.4f}")
+    print("----- End of Epoch -----\n")
+
+# Evaluation.
+model.eval()
+all_preds = []
+all_labels = []
+
+with torch.no_grad():
+    for batch in loader:
+        input_ids = batch['input_ids'].to(device)
+        attention_mask = batch['attention_mask'].to(device)
+        metadata = batch['metadata'].to(device)
+        labels_batch = batch['label'].to(device)
+
+        outputs = model(input_ids, attention_mask, metadata)
+        preds = (outputs > 0.5).float()
+        all_preds.extend(preds.cpu().numpy())
+        all_labels.extend(labels_batch.cpu().numpy())
+
+all_preds = np.array(all_preds).reshape(-1)
+all_labels = np.array(all_labels).reshape(-1)
+
+# Overall Metrics.
+overall_accuracy = accuracy_score(all_labels, all_preds)
+overall_precision = precision_score(all_labels, all_preds, zero_division=0)
+overall_recall = recall_score(all_labels, all_preds, zero_division=0)
+overall_f1 = f1_score(all_labels, all_preds, zero_division=0)
+
+print("Overall Accuracy:", overall_accuracy)
+print("Overall Precision:", overall_precision)
+print("Overall Recall:", overall_recall)
+print("Overall F1 Score:", overall_f1)
+
+# Detailed Classification Report.
+report = classification_report(all_labels, all_preds, zero_division=0)
+print("\nClassification Report:\n", report)
+
+# Extract metrics for the bot class (label 1).
+bot_precision = precision_score(all_labels, all_preds, pos_label=1, zero_division=0)
+bot_recall = recall_score(all_labels, all_preds, pos_label=1, zero_division=0)
+bot_f1 = f1_score(all_labels, all_preds, pos_label=1, zero_division=0)
+
+print("\nBot Class Metrics:")
+print("Bot Precision (when predicted as bot, correct %):", bot_precision)
+print("Bot Recall (coverage of actual bots):", bot_recall)
+print("Bot F1 Score:", bot_f1)
