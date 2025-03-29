@@ -22,7 +22,7 @@ def main():
 
     comments_request = youtube.commentThreads().list(
         part="snippet, replies",
-        videoId ="uE-1RPDqJAY",         # gangdam style
+        videoId ="9bZkp7q19f0",         # gangdam style
         textFormat="plainText",         # You can also use 'html' if you prefer
         maxResults=1000,               # Adjust as needed; note that responses are paginated
         order="relevance"  # This will fetch the top (most relevant) comments
