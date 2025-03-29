@@ -49,7 +49,7 @@ def main():
 
             author = author.replace("@", "")
             content = content.replace(",", "")
-            content = content.replace("\n", "")
+            content = content.replace("\n", " ")
             line = f'{comment_id},{author},{date},{content},{video_name},2\n'
             file.write(line)
             # csvfile.write(comment_id + "," + author + "," + date + "," + content + "," + video_name + "\n")
