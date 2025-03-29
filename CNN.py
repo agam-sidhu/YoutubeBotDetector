@@ -15,7 +15,7 @@ real_comments_df = pd.read_csv('validation_data.csv')
 
 # Define a function to clean the text
 def clean_text(text):
-    text = re.sub(r'http\S+', '', str(text))  # Remove URLs
+    # text = re.sub(r'http\S+', '', text)  # Remove URLs
     text = re.sub(r'\W', ' ', text)  # Remove non-word characters
     text = text.strip()
     return text
@@ -211,6 +211,7 @@ if __name__ == "__main__":
     # Try the real comments dataset.
     real_correct = 0
     real_total = 0
+    predicted_labels = []
     with torch.no_grad():
         for batch in real_comments_data_loader:
             text = batch['text'].to(device)
@@ -219,10 +220,16 @@ if __name__ == "__main__":
             outputs = model(text)
 
             _, predicted = torch.max(outputs, dim=1)
+            predicted_labels = predicted_labels + predicted.tolist()
             print(predicted)
             real_correct += sum(predicted)
             real_total += len(predicted)
 
     bot_percent = real_correct / real_total
     print(f'Bot Percent: {bot_percent:.4f}')
+
+    with open("predicted_labels.csv", "w", encoding="utf-8") as file:
+        for label in predicted_labels:
+            file.write(f"{label}\n")
+
      

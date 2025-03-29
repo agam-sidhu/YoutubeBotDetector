@@ -22,13 +22,17 @@ def main():
 
     comments_request = youtube.commentThreads().list(
         part="snippet, replies",
-        videoId ="9LCrKqG3D9g",         #Gangum style vid
+        videoId ="uE-1RPDqJAY",         # gangdam style
         textFormat="plainText",         # You can also use 'html' if you prefer
         maxResults=1000,               # Adjust as needed; note that responses are paginated
         order="relevance"  # This will fetch the top (most relevant) comments
     )
 
     response = comments_request.execute()
+    next_page = youtube.commentThreads().list_next(comments_request, response).execute()
+
+    items = response["items"]
+    items = items + next_page["items"]
 
     # Print the response to the console (optional)
     # print(response)
@@ -40,7 +44,7 @@ def main():
     with open("validation_data.csv", "w", encoding="utf-8") as file:
         # writer = csv.writer(csvfile)
         file.write("COMMENT_ID,AUTHOR,DATE,CONTENT,VIDEO_NAME,CLASS\n")
-        for comment in response["items"]:
+        for comment in items:
             comment_id = comment["snippet"]["topLevelComment"]["id"]
             author = comment["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"]
             date = comment["snippet"]["topLevelComment"]["snippet"]["publishedAt"]
