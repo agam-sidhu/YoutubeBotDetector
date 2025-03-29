@@ -39,7 +39,7 @@ def main():
     print(len(response["items"]))
     with open("validation_data.csv", "w", encoding="utf-8") as file:
         # writer = csv.writer(csvfile)
-        file.write("COMMENT_ID,AUTHOR,DATE,CONTENT,VIDEO_NAME,CLASS")
+        file.write("COMMENT_ID,AUTHOR,DATE,CONTENT,VIDEO_NAME,CLASS\n")
         for comment in response["items"]:
             comment_id = comment["snippet"]["topLevelComment"]["id"]
             author = comment["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"]
@@ -49,6 +49,7 @@ def main():
 
             author = author.replace("@", "")
             content = content.replace(",", "")
+            content = content.replace("\n", "")
             line = f'{comment_id},{author},{date},{content},{video_name},2\n'
             file.write(line)
             # csvfile.write(comment_id + "," + author + "," + date + "," + content + "," + video_name + "\n")
