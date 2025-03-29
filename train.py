@@ -7,7 +7,7 @@ import torch
 import torch.nn as nn
 from torch.utils.data import Dataset, DataLoader
 from transformers import DistilBertTokenizer
-from transformers import AdamW
+import torch.optim as optim
 from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
 from bert import BERTWithMetadata
@@ -34,18 +34,73 @@ def heuristic_label(comment_dict):
       - The text contains spam-related keywords.
       - The comment includes a link (detected via regex) and has zero likes.
     """
+    print(comment_dict.keys())
     text = comment_dict["text"].lower()
-    spam_keywords = ["click", "subscribe", "free", "crypto", "giveaway", "bot"]
+
+    score = 0
+    spam_patterns = {
+        r'\b(?:click|subscribe|free|giveaway|bot)\b': 2,
+        r'\b(?:crypto|bitcoin|ethereum|nft|blockchain|dogecoin|altcoin|solana|shiba inu|meme)\b': 3,
+        r'(?:check out|visit) (?:my|our) (?:channel|site|website)': 3,
+        r'\b(?:win|winner|limited offer|discount|promo)\b': 2
+    }
+    partition_value = 3
     
-    # Check for spam keywords in the text.
-    if any(keyword in text for keyword in spam_keywords):
-        return 1
+    has_link = comment_dict["has_link"] == 1
+    has_likes = comment_dict["like_count"] > 0
+    has_crypto_address = re.search(r"(0x[a-fA-F0-9]{40}|bc1[a-zA-Z0-9]{39}|[13][a-km-zA-HJ-NP-Z1-9]{25,34})", text)
     
-    # Check if the comment includes a link and has no likes.
-    if comment_dict["has_link"] == 1 and comment_dict["like_count"] == 0:
-        return 1
+    for pattern, weight in spam_patterns.items():
+        if re.search(pattern, text):
+            score += weight
+            
+    if has_crypto_address:
+        score += 5
+        
+    if has_link:
+        score += 2
+        if not has_likes:
+            score += 3
+        # shortened links
+        if re.search(r"(bit\.ly|goo\.gl|tinyurl|t\.co|ow\.ly)", text):
+            score += 2
+        # multiple links
+        if len(re.findall(r"http[s]?://", text)) > 1:
+            score += 1
     
-    return 0
+    if comment_dict["like_count"] == 0:
+        score += 1
+    elif comment_dict["like_count"] > 10:  # Highly liked comments less likely to be spam
+        score -= 2
+        
+    # late night
+    if 2 <= comment_dict["published_at"] <= 5: 
+        score += 1
+      
+   
+    if len(text) > 150:  # long comments
+        score += 1
+    if len(text) < 15:   # short comments
+        score += 1
+    if len(re.findall(r"\!{2,}", text)) > 2:  # multiple exclamation marks
+        score += 1
+        
+    if re.search(r"\b(\w+)\b.*\b\1\b", text):  # rpeated words
+        score += 1
+    
+    # users detected it's bot and gave it a low rating
+    if comment_dict["viewer_rating"] < 2 and "great" in text:
+        score += 1 
+        
+    # new channel
+    if comment_dict["new_channel"] == 1:
+        score += 1
+        
+    # early comment
+    if comment_dict["early_comment"] == 1:
+        score += 1
+    
+    return 1 if score >= partition_value else 0
 
 def parse_timestamp(timestamp_str):
     """Try parsing timestamp with microseconds; if that fails, try without."""
@@ -267,6 +322,7 @@ class YouTubeCommentDataset(Dataset):
 
 dataset = YouTubeCommentDataset(encodings, meta_tensor, labels)
 loader = DataLoader(dataset, batch_size=2, shuffle=True)
+
 
 # Initialize your BERT-based model.
 model = BERTWithMetadata(metadata_dim=meta_tensor.shape[1])

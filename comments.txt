@@ -1,7 +1,7 @@
 {
-    "text": "I always end up coming back to this song<br />\ufeff",
-    "like_count": 0,
-    "published_at": 1432866370.652,
+    "text": "Seeing bodil40 in the friends list was a blast from the past i havent seen that name in like 10 years or somethin 0:59",
+    "like_count": 237,
+    "published_at": 1743031951.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -13,9 +13,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Cool\ufeff",
-    "like_count": 0,
-    "published_at": 1432865587.81,
+    "text": "Keep up the great vids man you bring me joy everyday",
+    "like_count": 26,
+    "published_at": 1743030694.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -27,9 +27,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Wow this video almost has a billion views! Didn&#39;t know it was so popular \ufeff",
-    "like_count": 0,
-    "published_at": 1432862850.36,
+    "text": "Your new songs are amazing, and they complement your outros well.",
+    "like_count": 198,
+    "published_at": 1743081980.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -41,9 +41,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Almost 1 billion\ufeff",
-    "like_count": 0,
-    "published_at": 1432860082.426,
+    "text": "seeing vanoss be friends with bodil40 is like opening an old wound 0:57",
+    "like_count": 468,
+    "published_at": 1743030419.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -55,9 +55,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Eminem is idol for very people in Espa\u00f1a and Mexico or Latinoamerica\ufeff",
-    "like_count": 0,
-    "published_at": 1432855421.231,
+    "text": "Honestly I think that\u2019s my favorite outro",
+    "like_count": 1,
+    "published_at": 1743199081.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -69,9 +69,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "i love song :)\ufeff",
-    "like_count": 0,
-    "published_at": 1432854637.7,
+    "text": "1:21 and just like that, Wildcat became the new Moo Snuckel.",
+    "like_count": 336,
+    "published_at": 1743032617.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -83,9 +83,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "The perfect example of abuse from husbands and the thing is I&#39;m a feminist so I definitely agree with this song and well...if I see this someone&#39;s going to die! Just sayin.\ufeff",
-    "like_count": 0,
-    "published_at": 1432852939.185,
+    "text": "0:38 the instant response I'm dead",
+    "like_count": 87,
+    "published_at": 1743030682.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -97,9 +97,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "The boyfriend was Charlie from the TV show LOST \ufeff",
-    "like_count": 0,
-    "published_at": 1432851686.037,
+    "text": "21:29 worlds quietest pet store",
+    "like_count": 136,
+    "published_at": 1743033674.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -125,9 +125,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "This song is about Rape and Cheating \u00a0 \u00a0\u00a0<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />Basically.....\ufeff",
-    "like_count": 0,
-    "published_at": 1432848728.714,
+    "text": "\"Gentlemen\" - Spynoss, Spycat, Basically just add spies in everyone 's name!\nSPYGLA",
+    "like_count": 3,
+    "published_at": 1743165535.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -139,9 +139,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "I love this song, can&#39;t believe it was 5 years ago, it doesn&#39;t get old though\ufeff",
-    "like_count": 0,
-    "published_at": 1432845976.348,
+    "text": "16:53 David, i'm 34 \ud83d\ude02",
+    "like_count": 27,
+    "published_at": 1743050511.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -153,23 +153,22 @@
 --- NEW COMMENT ---
 
 {
-    "text": "OMG that looks just like a piece of the mirror of harry potter and the deathly hallows.<br />Either that house. (sirius black)\ufeff",
-    "like_count": 0,
-    "published_at": 1432844661.778,
+    "text": "8:50 lived as Igor, died as golden freeman in boxers",
+    "like_count": 51,
+    "published_at": 1743030752.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
     "new_channel": 0,
-    "label": 0,
-    "heuristic": 0
+    "label": 1
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "You exactly who u want to be,watching your favourite rappers on tv\ufeff",
-    "like_count": 0,
-    "published_at": 1432843912.781,
+    "text": "6:14 god that activated my fight or flight",
+    "like_count": 61,
+    "published_at": 1743030982.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -447,9 +446,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "I love music\ufeff",
-    "like_count": 0,
-    "published_at": 1432760511.708,
+    "text": "14:32 \"I TURNED BROWN, AND HE SHOT ME!\"",
+    "like_count": 2,
+    "published_at": 1743052607.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -461,9 +460,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "\u2764\u2764\u2764\u2764\u2764\u2764\u2764\ufeff",
-    "like_count": 0,
-    "published_at": 1432759999.614,
+    "text": "11:27 tyler went full pennywise lol",
+    "like_count": 1,
+    "published_at": 1743136989.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -503,9 +502,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "no where near one of eminems actual best songs, real fans know what im talking about: Untitled, cold wind blows, welcome 2 hell, elevator, business, wtp, almost famous, 25 to life, rock bottom, no apologies, same song and dance, without me, way i am, toy soldiers, mosh and insane &lt; songs off the top of my head that&#39;s better\ufeff",
-    "like_count": 0,
-    "published_at": 1432753745.21,
+    "text": "been watching vanoss for 10 years fr",
+    "like_count": 3,
+    "published_at": 1743030092.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -517,9 +516,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Still listening,still same pleasure\ufeff",
-    "like_count": 0,
-    "published_at": 1432751590.607,
+    "text": "ABSOLUTE PEAK",
+    "like_count": 6,
+    "published_at": 1743030581.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -643,9 +642,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "MEGAN FOX AND EMINEM TOGETHER IN A VIDEO \u00a0DOESNT GET BETTER THAN THAT\ufeff",
-    "like_count": 0,
-    "published_at": 1432712664.226,
+    "text": "0:02 Assailant feeds off potatoes \ud83d\ude02",
+    "like_count": 1,
+    "published_at": 1743051639.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -657,9 +656,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "best song\ufeff",
-    "like_count": 0,
-    "published_at": 1432700922.896,
+    "text": "Let's go finally!!",
+    "like_count": 2,
+    "published_at": 1743034526.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -671,9 +670,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Is that Charlie from lost?\ufeff",
-    "like_count": 0,
-    "published_at": 1432691245.865,
+    "text": "I cant wait for the uncut",
+    "like_count": 1,
+    "published_at": 1743116905.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -685,9 +684,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Anyone else notice that Megan Fox is in this video?\ufeff",
-    "like_count": 0,
-    "published_at": 1432684720.132,
+    "text": "46 minutes. Smells fresh",
+    "like_count": 2,
+    "published_at": 1743032821.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -783,9 +782,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Sick Music for sick females\ufeff",
-    "like_count": 0,
-    "published_at": 1432660149.703,
+    "text": "Your song as your outro is so fitting",
+    "like_count": 7,
+    "published_at": 1743039279.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -797,9 +796,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "LOVE TROP FORT VOTRE  clip\ufeff",
-    "like_count": 0,
-    "published_at": 1432659229.753,
+    "text": "We want a delirious come backkk",
+    "like_count": 1,
+    "published_at": 1743116594.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -811,9 +810,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Eminem et Rihana trop belle chanson\ufeff",
-    "like_count": 0,
-    "published_at": 1432656849.434,
+    "text": "I\u2019m loving the new music you\u2019re making, they go great with your outros too",
+    "like_count": 14,
+    "published_at": 1743035957.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -839,9 +838,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "He is good boy!!!<br />I am krean I like to eminem~!~\ufeff",
-    "like_count": 0,
-    "published_at": 1432642769.771,
+    "text": "Amazing video!!!!",
+    "like_count": 3,
+    "published_at": 1743031590.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -853,9 +852,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "it is wonderful\ufeff",
-    "like_count": 0,
-    "published_at": 1432639432.048,
+    "text": "Noglaism shines on this game\ud83d\ude05",
+    "like_count": 2,
+    "published_at": 1743036923.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -867,9 +866,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "awesome song ever\ufeff",
-    "like_count": 0,
-    "published_at": 1432636510.23,
+    "text": "29 MINS LET'S GO",
+    "like_count": 3,
+    "published_at": 1743031824.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -951,9 +950,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "5 years and i still dont get the music video help someone?\ufeff",
-    "like_count": 0,
-    "published_at": 1432610080.856,
+    "text": "Love you vamoss",
+    "like_count": 3,
+    "published_at": 1743030191.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -965,9 +964,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "This video is kinda close to 1 million  views <br />\ufeff",
-    "like_count": 0,
-    "published_at": 1432608934.984,
+    "text": "The beginning almost got me excited for i though it was another dude I'm not scared video",
+    "like_count": 3,
+    "published_at": 1743030733.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -983,20 +982,21 @@
     "like_count": 0,
     "published_at": 1432607509.765,
     "viewer_rating": 0,
+    "emoji_count": 0,
     "has_link": 0,
     "early_comment": 0,
     "new_channel": 0,
-    "label": 0,
-    "heuristic": 0
+    "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "2008-2010 were the years for pop\ufeff",
-    "like_count": 0,
-    "published_at": 1432607499.111,
+    "text": "Anyone miss delirious in his videos :(",
+    "like_count": 10,
+    "published_at": 1743030153.0,
     "viewer_rating": 0,
+    "emoji_count": 0,
     "has_link": 0,
     "early_comment": 0,
     "new_channel": 0,
@@ -1021,9 +1021,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "so spousal abusue cool that&#39;s great\ufeff",
-    "like_count": 0,
-    "published_at": 1432606991.364,
+    "text": "fire",
+    "like_count": 3,
+    "published_at": 1743030125.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1035,9 +1035,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "she is megan fox?because she is very similar\ufeff",
-    "like_count": 0,
-    "published_at": 1432604834.557,
+    "text": "\"You were the gay?!\" \ud83d\ude06",
+    "like_count": 2,
+    "published_at": 1743032043.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1091,9 +1091,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "What nicei\u26fa\u2665\u2665\u2665\u2665\ufeff",
-    "like_count": 0,
-    "published_at": 1432584645.656,
+    "text": "I remember i showed my sister one of ur videos and she said is terroriser irish? i said yes how did u know? she said he sounds like jacksepticeye. and i bursted out laughing",
+    "like_count": 6,
+    "published_at": 1743030342.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1105,9 +1105,21 @@
 --- NEW COMMENT ---
 
 {
-    "text": "I like this song very much\ufeff",
+    "text": "nice",
+    "like_count": 5,
+    "published_at": 1743030047.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This was great! Lmao",
     "like_count": 0,
-    "published_at": 1432566538.329,
+    "published_at": 1743055538.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1119,23 +1131,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "I love it and my mom to\ufeff",
-    "like_count": 0,
-    "published_at": 1432564399.596,
-    "viewer_rating": 0,
-    "has_link": 0,
-    "early_comment": 0,
-    "new_channel": 0,
-    "label": 0,
-    "heuristic": 0
-}
-
---- NEW COMMENT ---
-
-{
-    "text": "Who is watching in 2015 like\ufeff",
-    "like_count": 0,
-    "published_at": 1432551856.985,
+    "text": "Sweet dood",
+    "like_count": 1,
+    "published_at": 1743038581.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1217,6 +1215,18 @@
 --- NEW COMMENT ---
 
 {
+    "text": "nice",
+    "like_count": 5,
+    "published_at": 1743030047.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "label": 1
+}
+
+--- NEW COMMENT ---
+
+{
     "text": "good music\ufeff",
     "like_count": 0,
     "published_at": 1432514032.34,
@@ -1245,6 +1255,19 @@
 --- NEW COMMENT ---
 
 {
+    "text": "MISS MELANCHOLY!!",
+    "like_count": 0,
+    "published_at": 1743125151.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0
+}
+
+--- NEW COMMENT ---
+
+{
     "text": "This video deserves <b>1B</b> views!!!\ufeff",
     "like_count": 0,
     "published_at": 1432503062.726,
@@ -1259,9 +1282,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "2015 and more....\ufeff",
+    "text": "MISS MELANCHOLY!!",
     "like_count": 0,
-    "published_at": 1432501177.012,
+    "published_at": 1743125151.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1273,9 +1296,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "best song ever (y)\ufeff",
+    "text": "16:17 Is there a compilation of moments where this music starts up?",
     "like_count": 0,
-    "published_at": 1432477975.194,
+    "published_at": 1743180140.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1329,9 +1352,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "super rihanna\ufeff",
-    "like_count": 0,
-    "published_at": 1432471097.713,
+    "text": "Under 10 mins gang \ud83d\ude0c\ud83d\udcaa\ud83c\udffd",
+    "like_count": 3,
+    "published_at": 1743030550.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1357,9 +1380,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "fav.\ufeff",
-    "like_count": 0,
-    "published_at": 1432461470.22,
+    "text": "Man, this was like Gmod Guess Who and West Hunt but in modern time + spy and i'm all for it!!!!!!!!!",
+    "like_count": 5,
+    "published_at": 1743050180.0,
     "viewer_rating": 0,
     "has_link": 0,
     "early_comment": 0,
@@ -1371,24 +1394,25 @@
 --- NEW COMMENT ---
 
 {
-    "text": "Every single one of his songs brings me back to place I can never go back to and it hurts so bad inside\ufeff",
-    "like_count": 0,
-    "published_at": 1432460880.835,
+    "text": "20:20 Terroriser doing his gassed out running sound is perfect\ud83d\ude06",
+    "like_count": 19,
+    "published_at": 1743030231.0,
     "viewer_rating": 0,
+    "emoji_count": 0,
     "has_link": 0,
     "early_comment": 0,
     "new_channel": 0,
-    "label": 0,
-    "heuristic": 0
+    "label": 0
 }
 
 --- NEW COMMENT ---
 
 {
-    "text": "I love your songs eminem your the rap god\ufeff",
-    "like_count": 0,
-    "published_at": 1432460722.706,
+    "text": "Very good",
+    "like_count": 1,
+    "published_at": 1743034672.0,
     "viewer_rating": 0,
+    "emoji_count": 0,
     "has_link": 0,
     "early_comment": 0,
     "new_channel": 0,
