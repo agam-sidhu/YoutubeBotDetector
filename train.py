@@ -37,6 +37,7 @@ def heuristic_label(comment_dict):
         r'(?:check out|visit) (?:my|our) (?:channel|site|website)': 3,
         r'\b(?:win|winner|limited offer|discount|promo)\b': 2
     }
+    partition_value = 3
     
     has_link = comment_dict["has_link"] == 1
     has_likes = comment_dict["like_count"] > 0
@@ -60,15 +61,39 @@ def heuristic_label(comment_dict):
         if len(re.findall(r"http[s]?://", text)) > 1:
             score += 1
     
-    # If any spam keyword or has crypto address is found, assign label 1.
-    if has_crypto_address:
-        return 1
-
-    # Alternatively, if the comment has a link but no likes, that might be suspicious.
-    if has_link and not has_likes:
-        return 1
-
-    return 1 if score >= 5 else 0
+    if comment_dict["like_count"] == 0:
+        score += 1
+    elif comment_dict["like_count"] > 10:  # Highly liked comments less likely to be spam
+        score -= 2
+        
+    # late night
+    if 2 <= comment_dict["hour"] <= 5: 
+        score += 1
+      
+    # excessive emojis
+    if comment_dict["emoji_count"] > 3:  
+        score += 1
+    # # repeated emojis
+    # if re.search(r"(\p{Emoji})\1{3}", text):  
+    #     score += 2
+   
+    if len(text) > 150:  # long comments
+        score += 1
+    if len(text) < 15:   # short comments
+        score += 1
+    if len(re.findall(r"\!{2,}", text)) > 2:  # multiple exclamation marks
+        score += 1
+        
+    if re.search(r"\b(\w+)\b.*\b\1\b", text):  # rpeated words
+        score += 1
+    
+    # users detected it's bot and gave it a low rating
+    if comment_dict["viewer_rating"] < 2 and "great" in text:
+        score += 1 
+        
+    print(score)
+    
+    return 1 if score >= partition_value else 0
 
 def fetch_youtube_comments(video_id, max_results):
     """
