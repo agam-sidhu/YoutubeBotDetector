@@ -12,7 +12,9 @@ from dotenv import load_dotenv
 from bert import BERTWithMetadata
 from tqdm import tqdm
 from datetime import datetime, timezone, timedelta
-from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score
+from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
+import matplotlib.pyplot as plt
+import seaborn as sns
 
 # Load environment variables if needed.
 load_dotenv()
@@ -89,11 +91,11 @@ def fetch_csv_comments(csv_file):
         video_published_dt = None
 
     # Rotate log files if they already exist.
-    # timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-    # if os.path.exists("commentsFor2.txt"):
-    #     os.rename("commentsFor2.txt", f"commentsFor2_{timestamp}.txt")
-    # if os.path.exists("excluded_commentsFor2.txt"):
-    #     os.rename("excluded_commentsFor2.txt", f"excluded_commentsFor2_{timestamp}.txt")
+    timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    if os.path.exists("commentsFor2.txt"):
+        os.rename("commentsFor2.txt", f"commentsFor2_{timestamp}.txt")
+    if os.path.exists("excluded_commentsFor2.txt"):
+        os.rename("excluded_commentsFor2.txt", f"excluded_commentsFor2_{timestamp}.txt")
     comments_file = open("commentsFor2.txt", "w", encoding="utf-8")
     excluded_file = open("excluded_commentsFor2.txt", "w", encoding="utf-8")
     
@@ -106,7 +108,6 @@ def fetch_csv_comments(csv_file):
             continue
 
         date_val = row.get('date', "")
-        # Check if date_val is a valid string; if not, assign defaults.
         if pd.isna(date_val) or not isinstance(date_val, str) or date_val.strip() == "":
             published_at_numeric = 0.0
             comment_dt = None
@@ -230,9 +231,12 @@ optimizer = torch.optim.Adam(model.parameters(), lr=2e-5)
 
 # Training loop.
 num_epochs = 3
+epoch_losses = []  # For storing average loss per epoch.
 model.train()
 for epoch in range(num_epochs):
     print(f"Epoch {epoch+1}/{num_epochs}")
+    running_loss = 0.0
+    batch_count = 0
     for batch in tqdm(loader, desc="Training"):
         input_ids = batch['input_ids'].to(device)
         attention_mask = batch['attention_mask'].to(device)
@@ -244,8 +248,30 @@ for epoch in range(num_epochs):
         loss = criterion(outputs, labels_batch)
         loss.backward()
         optimizer.step()
+        
+        running_loss += loss.item()
+        batch_count += 1
         print(f"Batch Loss: {loss.item():.4f}")
+    epoch_avg_loss = running_loss / batch_count
+    epoch_losses.append(epoch_avg_loss)
+    print(f"Epoch {epoch+1} Average Loss: {epoch_avg_loss:.4f}")
     print("----- End of Epoch -----\n")
+
+# Save the trained model.
+torch.save(model.state_dict(), "model.pth")
+print("Model saved as model.pth.")
+
+# Plot training loss over epochs.
+plt.figure(figsize=(8, 4))
+plt.plot(range(1, num_epochs + 1), epoch_losses, marker='o', linestyle='-', color='blue')
+plt.title("Training Loss Over Epochs")
+plt.xlabel("Epoch")
+plt.ylabel("Loss")
+plt.xticks(range(1, num_epochs + 1))
+plt.grid(True)
+plt.savefig("training_loss.png")
+plt.show()
+print("Training loss plot saved as training_loss.png.")
 
 # Evaluation.
 model.eval()
@@ -281,6 +307,17 @@ print("Overall F1 Score:", overall_f1)
 # Detailed Classification Report.
 report = classification_report(all_labels, all_preds, zero_division=0)
 print("\nClassification Report:\n", report)
+
+# Plot the confusion matrix.
+cm = confusion_matrix(all_labels, all_preds)
+plt.figure(figsize=(6, 4))
+sns.heatmap(cm, annot=True, fmt="d", cmap="Blues")
+plt.xlabel("Predicted")
+plt.ylabel("True")
+plt.title("Confusion Matrix")
+plt.savefig("confusion_matrix.png")
+plt.show()
+print("Confusion matrix plot saved as confusion_matrix.png.")
 
 # Extract metrics for the bot class (label 1).
 bot_precision = precision_score(all_labels, all_preds, pos_label=1, zero_division=0)
