@@ -1,0 +1,6272 @@
+{
+    "text": "+447935454150 lovely girl talk to me xxx\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I always end up coming back to this song<br />\ufeff",
+    "like_count": 0,
+    "published_at": 1432866370.652,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "my sister just received over 6,500 new <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23active\">#active</a> youtube views Right now. The only thing she used was pimpmyviews. com\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Cool\ufeff",
+    "like_count": 0,
+    "published_at": 1432865587.81,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello I&#39;am from Palastine\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wow this video almost has a billion views! Didn&#39;t know it was so popular \ufeff",
+    "like_count": 0,
+    "published_at": 1432862850.36,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Go check out my rapping video called Four Wheels please \u2764\ufe0f\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Almost 1 billion\ufeff",
+    "like_count": 0,
+    "published_at": 1432860082.426,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Aslamu Lykum... From Pakistan\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem is idol for very people in Espa\u00f1a and Mexico or Latinoamerica\ufeff",
+    "like_count": 0,
+    "published_at": 1432855421.231,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Help me get 50 subs please \ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i love song :)\ufeff",
+    "like_count": 0,
+    "published_at": 1432854637.7,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Alright ladies, if you like this song, then check out John Rage.\u00a0 He&#39;s a smoking hot rapper coming into the game.\u00a0 He&#39;s not better than Eminem lyrically, but he&#39;s hotter. Hear some of his songs on my channel.\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The perfect example of abuse from husbands and the thing is I&#39;m a feminist so I definitely agree with this song and well...if I see this someone&#39;s going to die! Just sayin.\ufeff",
+    "like_count": 0,
+    "published_at": 1432852939.185,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The boyfriend was Charlie from the TV show LOST \ufeff",
+    "like_count": 0,
+    "published_at": 1432851686.037,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "<a href=\"https://www.facebook.com/groups/100877300245414/\">https://www.facebook.com/groups/100877300245414/</a>\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Take a look at this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out our Channel for nice Beats!!\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Rihanna and Eminem together are unstoppable.\ufeff",
+    "like_count": 0,
+    "published_at": 1432849826.114,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This song is about Rape and Cheating \u00a0 \u00a0\u00a0<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />Basically.....\ufeff",
+    "like_count": 0,
+    "published_at": 1432848728.714,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "like please\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love this song, can&#39;t believe it was 5 years ago, it doesn&#39;t get old though\ufeff",
+    "like_count": 0,
+    "published_at": 1432845976.348,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "OMG that looks just like a piece of the mirror of harry potter and the deathly hallows.<br />Either that house. (sirius black)\ufeff",
+    "like_count": 0,
+    "published_at": 1432844661.778,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I shared my first song &quot;I Want You&quot;, and I hope you&#39;ll like it. Take a listen!\u270c\ufe0f\ud83d\ude0a <a href=\"https://youtu.be/-YfUY4gKr1c\">https://youtu.be/-YfUY4gKr1c</a>\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Come and check out my music!Im spamming on loads of videos but its just to try and get my music across to new people\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "HUH HYUCK HYUCK IM SPECIAL WHO&#39;S WATCHING THIS IN 2015 IM FROM AUSTRALIA OR SOMETHING GIVE ME ATTENTION PLEASE IM JUST A RAPPER WITH A DREAM IM GONNA SHARE THIS ON GOOGLE PLUS BECAUSE IM SO COOL.\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You exactly who u want to be,watching your favourite rappers on tv\ufeff",
+    "like_count": 0,
+    "published_at": 1432843912.781,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Rihanna is absolutely gorgeous in this video.\ufeff",
+    "like_count": 0,
+    "published_at": 1432841262.212,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:<br /><br />Love this song... It&#39;s all good will never go back that but I&#39;ll always remember the passion but never want to go back to being dysfunctional insanity....... Goal is to live happy not live insane. \ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Don&#39;t love someone soo much, love the way u lie..\ufeff",
+    "like_count": 0,
+    "published_at": 1432838507.26,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "one of the BEST SONGS in music history\ufeff",
+    "like_count": 0,
+    "published_at": 1432835376.288,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "No-I hate The Way U LIe!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432834051.425,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fuck Eminem. Bieber is the best &lt;3\ufeff",
+    "like_count": 0,
+    "published_at": 1432833906.652,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube:chcfcvzfzfbvzdr\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube: \ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Im gonna share a little ryhme canibus blows eminem away a quadrillion times especially about the categories of intelligent things in his mind. That he learned and rapped about and forgot before eminem spit his first ryme.luv ya linz 4e\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube<br /><br /><br />\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT THE NEW REMIX !!!<br />CLICK CLICK !!\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this playlist on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I personally have never been in a abusive relationship. I probably never will. I don&#39;t hit women. Mom has my dad used to hit my mom before he left. I can relate I&#39;m writing about one at the moment subscribe to hear it. EVERY fan counts.\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love\ud83d\ude18\u2764\ud83d\udc96\ufeff",
+    "like_count": 0,
+    "published_at": 1432832333.855,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Haha, I can&#39;t believe how many kids listen to Eminem.  You kids know that he does drugs and ends high in jail. I wonder why he never ended OD. \ufeff",
+    "like_count": 0,
+    "published_at": 1432829353.677,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "plese subscribe to me\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Aye homies check out our remix to 50 Cent Your Life Is On The Line we just started our youtube channel and we are all ways working hard, give us some feed back on our latest song on what you guys think if you like show support.\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "this is the 2nd most best song when im gone by m&amp;m\ufeff",
+    "like_count": 0,
+    "published_at": 1432826393.599,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "WE GO FOR 1,000,000,000 FOR EMINEM\ufeff",
+    "like_count": 0,
+    "published_at": 1432813657.722,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem and Rihanna sing the song very well.\ufeff",
+    "like_count": 0,
+    "published_at": 1432797817.637,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Subscribe me Secret videos :D\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:but I&#39;m not Rhinnah\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Subscribe to me for clean Eminem!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": " Hey youtubers... {**}I really appreciate all of you who took the time, to read this, I am just a 19 year old boy who wants to be a successful musician in the           music world. {**}I dont have any money to advertise my channel, {**}If you could just visit my channel, comment on my video or subscribe, that would be great.... {**}It will only be few seconds of your life..... {**}Thank u to all the people who just gave me a chance l really appreciate it ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "LOVE THE WAY YOU LIE ..&quot;\ufeff",
+    "like_count": 0,
+    "published_at": 1432797745.813,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This guy win dollars sleeping... m m m he loves the planet its full of RETARDS",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out our cover of this song!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "goot\ufeff",
+    "like_count": 0,
+    "published_at": 1432794049.335,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "2015 but Im still listening to this!\ufeff",
+    "like_count": 0,
+    "published_at": 1432783638.079,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "How is this the most watched Eminem video, it beats not afraid? \ufeff",
+    "like_count": 0,
+    "published_at": 1432778143.908,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my channel for funny skits! Thanks!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hahahahah \u2665\u2665\u2665\u2665 :D like vines ?  Subscribe to me for daily vines",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "please read this please! i am a country singer who is trying to become someone. so if you would like my videos please. just type... boys round here by country girl (only on computer) wasting all these tears e.t. please subscribe and like",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "GUYS SHARE THIS VIDEO!!!!!  HE must have 1.000.000.000 views  Share on Facebook, groups, pages!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT Eminem - Rap God LYRIC VIDEO",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love this song\ufeff",
+    "like_count": 0,
+    "published_at": 1432777914.181,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Rihana, Love Me. :(\ufeff",
+    "like_count": 0,
+    "published_at": 1432777649.843,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "like this comment then type 1337",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Is that Charlie from lost?<br />\ufeff",
+    "like_count": 0,
+    "published_at": 1432774798.305,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "who the fuck cheats on megan fox\ufeff",
+    "like_count": 0,
+    "published_at": 1432772037.59,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "that is megan fox\ufeff",
+    "like_count": 0,
+    "published_at": 1432769712.915,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love music\ufeff",
+    "like_count": 0,
+    "published_at": 1432760511.708,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "like this comment then type 1337",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\u2764\u2764\u2764\u2764\u2764\ufeff",
+    "like_count": 0,
+    "published_at": 1432759999.614,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hot,hot\ufeff",
+    "like_count": 0,
+    "published_at": 1432759033.947,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wow justin Bieber is Better  thats why when he buys medication he always shares with his half wited money alfred but sadly enough he is an attention hog with swamp ass and an eating disorder filled with sassy mice, and flaming hot cheetos that he can eat with the power of the samurman.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "this fucking song like a&#39;n oreo the only white part is the good 1\ufeff",
+    "like_count": 0,
+    "published_at": 1432756972.297,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "no where near one of eminems actual best songs, real fans know what im talking about: Untitled, cold wind blows, welcome 2 hell, elevator, business, wtp, almost famous, 25 to life, rock bottom, no apologies, same song and dance, without me, way i am, toy soldiers, mosh and insane &lt; songs off the top of my head that&#39;s better\ufeff",
+    "like_count": 0,
+    "published_at": 1432753745.21,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Finally someone shares the same opinion as me. I&#39;ve tried really hard to like Gangnam style but I just can&#39;t, I don&#39;t even get the dance either. A song like this should be more popular than Gangnam Style, at least it makes sense.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Still listening,still same pleasure\ufeff",
+    "like_count": 0,
+    "published_at": 1432751590.607,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c FACEBOOK PASSWORD HACK 2013! facebook-pass-hack2013.blogspot.com ONLY 100% WORKING SOFTWARE FOR HACKING ANY FACEBOOK PASSWORD! It&#39;s FREE for download and breaks any password in 10-15 minutes! 100% virus free! For details and FREE DOWNLOAD please visit facebook-pass-hack2013.blogspot.com \u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c\u258c",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love you!\u2764\u2728\ufeff",
+    "like_count": 0,
+    "published_at": 1432749623.754,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "2010? The time past so fast ..\ufeff",
+    "like_count": 0,
+    "published_at": 1432748878.539,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey everyone, I&#39;m Dakoda Bigelow.  I&#39;m a 17 year old singer, rapper and producer.  I&#39;ve gained over 490,000 views so far but I really need more views, likes and subscribers in order to make it.  Check out my brand new music video for my song So Gone!  Also check out my new song called Deaf.  A few moments of your time would be greatly appreciated and you won&#39;t regret it :)  Please thumbs this up so more people can see it!  Thanks for the support.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "#2015 FUCK YEAH\ufeff",
+    "like_count": 0,
+    "published_at": 1432748329.616,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "eminem is a ginius stop!\ufeff",
+    "like_count": 0,
+    "published_at": 1432747987.626,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The rap: cool     Rihanna: STTUUPID\ufeff",
+    "like_count": 0,
+    "published_at": 1432746653.724,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Just gonna stand there and hear me cry ..\ufeff",
+    "like_count": 0,
+    "published_at": 1432741248.105,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love\ufeff",
+    "like_count": 0,
+    "published_at": 1432739819.137,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Feels and emotions in this song...God damn\ufeff",
+    "like_count": 0,
+    "published_at": 1432720772.192,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "all u should go check out j rants vi about eminem",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "MEGAN FOX AND EMINEM TOGETHER IN A VIDEO \u00a0DOESNT GET BETTER THAN THAT\ufeff",
+    "like_count": 0,
+    "published_at": 1432712664.226,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube: <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23Eminem\">#Eminem</a> <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23Lovethewayyoulie\">#Lovethewayyoulie</a> <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23RapGod\">#RapGod</a> <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23King\">#King</a> \ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "yo I know nobody will probably even read this..  But I\u2019m gonna type it any way because i hope at least one person will  i&#39;m a rapper with a dream. I know there&#39;s like 200k of those in this world  but please check out my music and subscribe? if you want.? thanks,  I would love nothing more than to have a decent following on youtube..  if anyone? reading this could press the &quot;THUMBS UP&quot; other people will see it  just a simple button press? could make my dream come true =) Thank You",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "best song\ufeff",
+    "like_count": 0,
+    "published_at": 1432700922.896,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": " subscribe to my feed",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "EVERYONE GO AND SHARE youtu  be/ARkglzjQuP0 ON FB,TWITTER,G+ TO VOTE FOR EMINEM TO BECOME ARTIST OF THE YEAR ON FIRST EVER YOUTUBE MUSIC AWARDS !!!  AND GET THIS METHOD TO CHEAT AT INTERNET ROULETTE OUT OF EMINEMS VIDEO ! SHADY ARTIST OF THE YEAR !",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out Em&#39;s dope new song monster here: /watch?v=w6gkM-XNY2M  MMLP2 FTW :)",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "  Check out my SEXY VIDEO :*",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "  Check out my SEXY VIDEO :*",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Is that Charlie from lost?\ufeff",
+    "like_count": 0,
+    "published_at": 1432691245.865,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Anyone else notice that Megan Fox is in this video?\ufeff",
+    "like_count": 0,
+    "published_at": 1432684720.132,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Do you need more instagram followers or photo likes? Check out IGBlast.com and get em in minutes!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "yo I know nobody will probably even read this..  but, Imma type it any way because i hope at least one person will  i&#39;m a rapper with a dream. I know there&#39;s like 200k of those in this world  but please check out my music and subscribe? if you want.? thanks,  I would love nothing more than to have a decent following on youtube..  if anyone? reading this could press the &quot;THUMBS UP&quot; other people will see it  just a simple button press? could make my dream come true =) Thank You",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "youtube.com/watch?v=2ASFn9ShgHk&amp;feature=youtu.be  please check out my song. looking for feedback, and supporters.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "WATCH MY VIDEOS AND SUBSCRIBE",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": ":D subscribe to me for daily vines",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "LOVE IT!!!!!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432678599.932,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hay dakota u earned a subscribee",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Listen...Check out Andrew Guasch - Crazy, Sick Flow...I&#39;m dope....that&#39;s all there is too it. If you like it Subscribe, if not, Ill be with Aftermath of TDE Soon enough.  One Love,  Peace.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I hate rap and I like this song\ufeff",
+    "like_count": 0,
+    "published_at": 1432669606.819,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love the way you lie - Driveshaft\ufeff",
+    "like_count": 0,
+    "published_at": 1432665611.037,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "2010:(\ufeff",
+    "like_count": 0,
+    "published_at": 1432661162.908,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "1,000,000 VIEWS NEAR\ufeff",
+    "like_count": 0,
+    "published_at": 1432661143.332,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called FIREPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at FIREPA.COM !   Visit FIREPA.COM and check it out!   Lake   . Chillpal . Sturdy . Astauand . Johackle . Chorenn . Ethosien . Changeable . Public . Noxu . Ploosnar . Looplab . Hoppler . Delicious . False . Scitenoa . Locobot . Heartbreaking . Thirsty . Reminiscent",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "this song is NICE\ufeff",
+    "like_count": 0,
+    "published_at": 1432660348.337,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called FIREPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at FIREPA.COM !   Visit FIREPA.COM and check it out!   Lake   . Busyglide . Sasaroo . Sore . Chillpal . Axiomatic . Naperone . Mere . Undesirable . Agreeable . Encouraging . Imperfect . Roasted . Insidious . Modgone . Quickest . Trelod . Keen . Fresh . Economic . Bocilile",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Sick Music for sick females\ufeff",
+    "like_count": 0,
+    "published_at": 1432660149.703,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!   Lake   . Victorious . Luxuriant . Alcoholic . Responsible . Unbiased . Yoffa . Ociramma . Ociramma . Handsome . Arrowgance . Mizuxe . Boaconic . Sophisticated . Ill-fated . Spourmo . Chubby . Hioffpo . Probable . Singlewave",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "LOVE TROP FORT VOTRE  clip\ufeff",
+    "like_count": 0,
+    "published_at": 1432659229.753,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!   Lake   . Waratel . Misty . Exciting . Swoquix . Acaer . Chillpal . Tupacase . Arrowgance . Lively . Hard . Idiotic . Bored . Cool . Ablaze . Crabby . Aloidia . Cheilith . Feandra . Useless . Ploosnar",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!   Lake   . Ignorant . Wavefire . Reiltas . Astauand . Skizzle . Jovaphile . Swooflia . Grynn . Excellent . Slimy . Gabby . Nalpure . Lucky . Glozzom . Depressed . Better . Deep . Sinpad . Stereotyped . Toximble",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem et Rihana trop belle chanson\ufeff",
+    "like_count": 0,
+    "published_at": 1432656849.434,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "this song is better then monster by eminem\ufeff",
+    "like_count": 0,
+    "published_at": 1432654015.753,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "He is good boy!!!<br />I am krean I like to eminem~!~\ufeff",
+    "like_count": 0,
+    "published_at": 1432642769.771,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "it is wonderful\ufeff",
+    "like_count": 0,
+    "published_at": 1432639432.048,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!   Lake   . Magnificent . Noodile . Unequaled . Moderock . Gogopo . Lulerain . Olielle . Zesty . Laughable . Accidental . Pepelexa . Delightful . Wiry . Toogit . Uncovered . Chesture . Woozy . Adhoc . Weak . Shallow",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Share Eminem&#39;s Artist of the Year video so he can win. We could see a performance and acceptance speech. Like this comment so everyone can see.  2014 =  Year of Eminem",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "watch?v=ARkglzjQuP0 Like this comment and share this video so Em can win!!! #YTMA",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:<br /><br />Eminem is amazing. \ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "awesome song ever\ufeff",
+    "like_count": 0,
+    "published_at": 1432636510.23,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "love\ufeff",
+    "like_count": 0,
+    "published_at": 1432629673.177,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "No long paragraph just check out my song called &quot;Fire&quot;.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube: <a href=\"http://www.youtube.com/user/jlimvuth\">http://www.youtube.com/user/jlimvuth</a> ... Eminem ft Rihanna - Love the way you lie\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "do you guys know, there&#39;s a part two of this song! :D\ufeff",
+    "like_count": 0,
+    "published_at": 1432625974.92,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at MONEYGQ.COM ! Visit MONEYGQ.COM and check it out! Memory Ferirama Besloor Shame Eggmode Wazzasoft Sasaroo Reiltas Moderock Plifal Shorogyt Value Scale Qerrassa Qiameth Mogotrevo Hoppler Parede Yboiveth Drirathiel",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey, it&#39;s Charlie from Lost\ufeff",
+    "like_count": 0,
+    "published_at": 1432619638.715,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at MONEYGQ.COM ! Visit MONEYGQ.COM and check it out! Wazzasoft Industry Sertave Wind Tendency Order Humor Unelind Operation Feandra Chorenn Oleald Claster Nation Industry Roll Fuffapster Competition Ociramma Quality",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I guss this song is one of my worst fears in life, to be with someone who abusive towered me and live with him.... \ufeff",
+    "like_count": 0,
+    "published_at": 1432618335.041,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "watch youtube video &quot;EMINEM -YTMA artist of the year&quot; plz share to vote!!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Made five years ago and people still don&#39;t understand the message this song is conveying. For those of you who don&#39;t, understand that domestic violence is no game, women like the fictional one in this video do exist. Living their lives with a man who abuses her, but still chooses to stay for not the love, but for the sexual feeling he gives her. This is quite sad, actually. \ufeff",
+    "like_count": 0,
+    "published_at": 1432611615.595,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "5 years and i still dont get the music video help someone?\ufeff",
+    "like_count": 0,
+    "published_at": 1432610080.856,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Please check out my New Song (Music Video) AD - Don&#39;t Play",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Tell us the title so i can like and subscribe your music fgw please",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This video is kinda close to 1 million  views <br />\ufeff",
+    "like_count": 0,
+    "published_at": 1432608934.984,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fuck you Eminem\ufeff",
+    "like_count": 0,
+    "published_at": 1432607509.765,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!  The metal drews the reflective effect. Why does the expansion intervene the hilarious bit? The sneeze witnesss the smoke.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!  Why does the innocent woman prioritize the desire? The flight searchs the sad polish. When does the tax zip the omniscient record?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "2008-2010 were the years for pop\ufeff",
+    "like_count": 0,
+    "published_at": 1432607499.111,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "sorry but eminmem is a worthless wife beating bastard\ufeff",
+    "like_count": 0,
+    "published_at": 1432607263.254,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "  Eminem is the king of rap  Micheal Jackson is the king of pop  If you also wanna go hard and wanna be the person of first class fame just check out Authenticviews*com and be famous just within days !! yO ~",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "so spousal abusue cool that&#39;s great\ufeff",
+    "like_count": 0,
+    "published_at": 1432606991.364,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "she is megan fox?because she is very similar\ufeff",
+    "like_count": 0,
+    "published_at": 1432604834.557,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Holy crap. 800,000,000 views?!\ufeff",
+    "like_count": 0,
+    "published_at": 1432602953.571,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "eminem - RIHANNA\ufeff",
+    "like_count": 0,
+    "published_at": 1432594374.552,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "LOVE THIS SONG!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432593480.654,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What nicei\u26fa\u2665\u2665\u2665\u2665\ufeff",
+    "like_count": 0,
+    "published_at": 1432584645.656,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I like this song very much\ufeff",
+    "like_count": 0,
+    "published_at": 1432566538.329,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!  When does the flimsy slip facilitate the manager? How does the noise set goals the anxious regret? How does the actually loss retrieve the smile?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love it and my mom to\ufeff",
+    "like_count": 0,
+    "published_at": 1432564399.596,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Who is watching in 2015 like\ufeff",
+    "like_count": 0,
+    "published_at": 1432551856.985,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Please check out my New Song (MUSIC VIDEO) AD - Dont Play",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "amazing song\ufeff",
+    "like_count": 0,
+    "published_at": 1432533661.05,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!  Why does the wood photograph the husky breath? When does the act retain the delightful system? The rhythm fabricates the scintillating harbor.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called MONEYGQ.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at MONEYGQ.COM !   Visit MONEYGQ.COM and check it out!  The cook officiates the tax. The walk judges the amount. Why does the ink train the valuable increase?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out my Eminem &amp; Kid Cudi M a s h up /watch?v=XYTcq5NzMuA",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I like it\ufeff",
+    "like_count": 0,
+    "published_at": 1432524630.047,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "YO GUYS SORRY IF THIS ANNOYS YOU!!! BUT CHECK OUT MY CHANNEL, AND LATEST VIDEO. A LIKE AND SUBSCRIBE WOULD BE NICE TOO!!!!!!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This past Christmas my dad passed away, to help me cope I picked up a pen and some paper and started to write. Little did I know nearly 9 months ago that it would bring me where i&#39;m at today. Over 7k subscribers and 500k video views. I just wrote and released a song yesterday about a friend of mine who has tried to commit suicide several times, I can&#39;t promise you professionally produced music, but I can promise REAL lyrics. Just click on my picture. Thanks, and thumbs up so others may see?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2022\u2022\u2022\u2022\u25ba\u25baMy name is George and let me tell u EMINEM is my idol my inspiration, I&#39;ve listen to him growing up, I never thou I would love rap this much But I thank him for helping me find my dream. So I rap now and make YouTube videos and yesterday I covered the song Mockingbird it&#39;s in my channel I worked really hard on it and it&#39;s one of my favorite songs of Him. So please go check it out and subscribe it would mean the world to me n sorry for the spam \u25c4\u25c4\u2022\u2022\u00ad\u2022\u2022 don&#39;t hate I&#39;m not Eminem",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "love the way you lie featuring rhianna, hes an awesome rapper!!! shes an awesome singer!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432518964.076,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem is my insperasen and fav\ufeff",
+    "like_count": 0,
+    "published_at": 1432517805.928,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "e.e....everyone could check out my channel.. dundundunnn",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Every collaboration between them, we know it will be number 1 \ufeff",
+    "like_count": 0,
+    "published_at": 1432515815.172,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at ZONEPA.COM !   Visit Zonepa.com and check it out!  Why does the answer rehabilitate the blushing limit? The push depreciateds the steel. How does the beautiful selection edit the range?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at ZONEPA.COM !   Visit Zonepa.com and check it out!  Why does the view disclose the macho lift? Why does the letter frame the thundering cause? Why does the talk prevent the conscious memory?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "good music\ufeff",
+    "like_count": 0,
+    "published_at": 1432514032.34,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM .   You can make money online and start working from home today as I am!   I am making over $3,000+ per month at ZONEPA.COM !   Visit Zonepa.com and check it out!  The jelly activates the reflective distribution. The normal top synthesizes the opinion. The victorious plant entertains the language.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "if you need youtube subscriber mail hermann buchmair on fb",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "is it bad that my realtionship is just like this lol\ufeff",
+    "like_count": 0,
+    "published_at": 1432511596.454,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This video deserves <b>1B</b> views!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432503062.726,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "2015 and more....\ufeff",
+    "like_count": 0,
+    "published_at": 1432501177.012,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "best song ever (y)\ufeff",
+    "like_count": 0,
+    "published_at": 1432477975.194,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I could hear this for years ;3\ufeff",
+    "like_count": 0,
+    "published_at": 1432476001.233,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Who is still watching in 2015\ufeff",
+    "like_count": 0,
+    "published_at": 1432473525.489,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I wish that guy wasn&#39;t so protective geeze\ufeff",
+    "like_count": 0,
+    "published_at": 1432473203.397,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "super rihanna\ufeff",
+    "like_count": 0,
+    "published_at": 1432471097.713,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u0b9c\u06e9\u06de\u06e9\u0b9c\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac CHECK OUT MY CHANNEL \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u0b9c\u06e9\u06de\u06e9\u0b9c\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I know that maybe no one will read this but PLEASE TYPE IN &quot;deazy99&quot; I&#39;m a rapper with a dream. I know you must see like millions of those on here everyday but please check out my music and subscribe if you&#39;d like thank you, i would love nothing more than to have a decent following on youtube from people if anyone reading this could give it a &quot;THUMBS UP&quot; because what some might see as just a simple button press could make my dream come true..thank you again for your time &amp; may god bless you",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Rihanna is so beautiful and amazing \u2665\u2665\u2665\u2665\u2665love her so much\u2665\u2665\u2665\u2665 forever RiRi fan \u2665 \u2665 \u2665 \u2665 \u2665 \u2665 \ufeff",
+    "like_count": 0,
+    "published_at": 1432463628.659,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "fav.\ufeff",
+    "like_count": 0,
+    "published_at": 1432461470.22,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "HEY GUYS!!! \u2764\u2764\u2764\u2764\u2764\u2764\u2764  BEFORE YOU IGNORE ME, PLEASE, GIVE ME A CHANCE!  My name is Yuliya, I make COVERS. I started getting serious with Youtube September of 2013 because that\u2019s Great challenge to myself. MY DREAM was to become a singer. Youtube helps me keep up! If you can please give me a chance and THUMBS THIS COMMENT UP so more people can see it. I swear I&#39;ll appreciate it. SUBSCRIBE PLEASE!!!  \u2764\u2764\u2764 LOVE YOU!!! \u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764 XOXO \u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764\u2764 ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Every single one of his songs brings me back to place I can never go back to and it hurts so bad inside\ufeff",
+    "like_count": 0,
+    "published_at": 1432460880.835,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love your songs eminem your the rap god\ufeff",
+    "like_count": 0,
+    "published_at": 1432460722.706,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "SnEakiESTG Good Music. Hood Muzik Subscribe 2 My Channel. Thanks For The Support. SnEakiESTG   SnEakiESTG Good Music. Hood Muzik Subscribe 2 My Channel. Thanks For The Support. SnEakiESTG",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I cried this song bringing back some hard memories\ufeff",
+    "like_count": 0,
+    "published_at": 1432460684.694,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "subcribe to us an we will subscribe back",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "song is bad\ufeff",
+    "like_count": 0,
+    "published_at": 1432452913.754,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT MY COVER OF LOVE THE WAY YOU LIE PLEASE!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out fantasy music    right here -------&gt; the1fantasy  good music man.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! How does the war illustrate the exclusive space? The mountain refers the helpless death. The tax reviews the special music.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! The loud authority improves the canvas. When does the mother repair the uppity learning? The substantial cook derives the harbor.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! How does the burst render the symptomatic bite? The knowledge briefs the narrow thought. How does the eager sky transmit the crush?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You guys should check out this EXTRAORDINARY website called ZONEPA.COM . You can make money online and start working from home today as I am! I am making over $3,000+ per month at ZONEPA.COM ! Visit Zonepa.com and check it out! How does the mammoth waste achieve the shock? How does the limit reduce the delicate minute? How does the meaty scale adapt the oil?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Charlie from LOST?\ufeff",
+    "like_count": 0,
+    "published_at": 1432451069.844,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What the hell this song is already five years old?? I remember when it first came out, this was my jam\ufeff",
+    "like_count": 0,
+    "published_at": 1432449177.969,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my channel im 15 year old rapper!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "is that Megan fox\ufeff",
+    "like_count": 0,
+    "published_at": 1432448453.534,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "wtf. subscribe my channel thanx ;)",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey check out my channel!!!! Please",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "So he&#39;s admitting he killed his girlfriend???\ufeff",
+    "like_count": 0,
+    "published_at": 1432444140.545,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out you tube keithlinscotts one word keithlinscotts you tube .com",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my mummy chanel!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i want to smack this year boy in to forever\ufeff",
+    "like_count": 0,
+    "published_at": 1432432640.995,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Charlie, heroin will do that to you.\ufeff",
+    "like_count": 0,
+    "published_at": 1432430825.997,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fruits and vegetables give you longer lasting energy for weight loss.  Check out youtube.com/user/36loseweight.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love Song\ufeff",
+    "like_count": 0,
+    "published_at": 1432426508.291,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Megan Fox is gorg in this!! Eminem is truly the rap god :)\ufeff",
+    "like_count": 0,
+    "published_at": 1432424840.885,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX) RIHANNA - POUR IT UP (VINCENT T. REMIX)  CLICK! SUBSCRIBE!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "He gets more views but has less subscribers lol",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Go check out eminem survival.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey! I&#39;m a 16 Year old rapper from Texas I don&#39;t rap &quot;PMW&quot; but I promise my music will NOT disappoint.. Search therealchrisking1 to find me and listen to my track &quot;Memory Lane&quot; I just released my 3RD mix-tape &quot;Crown Me&quot; and so far I&#39;ve had nothing but good reviews about it. I&#39;m not asking you to like or subscribe but just 1 view will help me catch my dream. and if you could leave a comment letting me know what you think it would be MUCH appreciated also. Thank you.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "if eminem gets 1 penny per view he would have 600 million dollars",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out LEANDRUS - PLAYTIME It&#39;s awesoooome !!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I know that maybe no one will read this but PLEASE TYPE IN &quot;deazy99&quot; I&#39;m a rapper with a dream. I know you must see like millions of those on here everyday but please check out my music and subscribe if you&#39;d like thank you, i would love nothing more than to have a decent following on youtube from people if anyone reading this could give it a &quot;THUMBS UP&quot; because what some might see as just a simple button press could make my dream come true..thank you again for your time &amp; may god bless you",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Dress like Rihanna at kpopcity.net - The largest discount fashion store in the world! Check out our &quot;Hollywood Collection&quot; to dress like all your favourite stars!   Dress like Rihanna at kpopcity.net - The largest discount fashion store in the world! Check out our &quot;Hollywood Collection&quot; to dress like all your favourite stars!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere CHECK OUT THIS DOPE CHANNEL!    phenomenallyricshere",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "amazing song\ufeff",
+    "like_count": 0,
+    "published_at": 1432419295.993,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": ":)\ufeff",
+    "like_count": 0,
+    "published_at": 1432409872.24,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Charlie from LOST\ufeff",
+    "like_count": 0,
+    "published_at": 1432403518.957,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "SubScribe me pls EM\u0130NEM FANS",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "dude check out psy",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love this-the talents of eminem and Skylar,works well together\ufeff",
+    "like_count": 0,
+    "published_at": 1432399289.823,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Share this video.. This song can beat PSY - Gangnam Style!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "thumb up if you watching in 2015 and \u00a0you like it\ufeff",
+    "like_count": 0,
+    "published_at": 1432391072.712,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my remix to Tyga&#39;s - Molly ft. Whiz Khalifa Peace and love",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my channel please.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i been working so hard for the past 60 days to improve i been writing/recording/mixing/performing 16 bars everyday im doing it for a whole year(365 days) today i&#39;m on day 60 today i work so hard now i&#39;m doing 2 verses everyday to improve i&#39;m going all the way to 365 PLEASE SUBSCRIBE to my channel  help me build a fan base ,watch me improve,help me get closer to my dream i&#39;m lyrical and i keep it real i won&#39;t leave you down i promise(: PLEASE SUBSCRIBE please like this  commment so people can see",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": " I can&#39;t believe this I just now watched a brand new adult video clip with rihanna She has been screwing a black Basketball player  Check out her video right here if you wish:   crazy-celeb-news.eu.pn",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u250f\u2501\u2501\u2501\u2513\u250f\u2513\u254b\u250f\u2513\u250f\u2501\u2501\u2501\u2513\u250f\u2501\u2501\u2501\u2513\u250f\u2513\u254b\u254b\u250f\u2513  \u2503\u250f\u2501\u2513\u2503\u2503\u2503\u254b\u2503\u2503\u2503\u250f\u2501\u2513\u2503\u2517\u2513\u250f\u2513\u2503\u2503\u2517\u2513\u250f\u251b\u2503  \u2503\u2517\u2501\u2501\u2513\u2503\u2517\u2501\u251b\u2503\u2503\u2503\u254b\u2503\u2503\u254b\u2503\u2503\u2503\u2503\u2517\u2513\u2517\u251b\u250f  \u2517\u2501\u2501\u2513\u2503\u2503\u250f\u2501\u2513\u2503\u2503\u2517\u2501\u251b\u2503\u254b\u2503\u2503\u2503\u2503\u254b\u2517\u2513\u250f\u251b  \u2503\u2517\u2501\u251b\u2503\u2503\u2503\u254b\u2503\u2503\u2503\u250f\u2501\u2513\u2503\u250f\u251b\u2517\u251b\u2503\u254b\u254b\u2503\u2503  \u2517\u2501\u2501\u2501\u251b\u2517\u251b\u254b\u2517\u251b\u2517\u251b\u254b\u2517\u251b\u2517\u2501\u2501\u2501\u251b\u254b\u254b\u2517\u251b CHECK MY VIDEOS AND SUBSCRIBE AND LIKE PLZZ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Never gets old best song ever  \u2764\ufeff",
+    "like_count": 0,
+    "published_at": 1432383179.082,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "First they were fighting... Then they were making out...\ufeff",
+    "like_count": 0,
+    "published_at": 1432383136.47,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I know that maybe no one will read this but PLEASE TYPE IN &quot;deazy99&quot; I&#39;m a rapper with a dream. I know you must see like millions of those on here everyday but please check out my music and subscribe if you&#39;d like thank you, i would love nothing more than to have a decent following on youtube from people if anyone reading this could give it a &quot;THUMBS UP&quot; because what some might see as just a simple button press could make my dream come true..thank you again for your time &amp; may god bless you",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey guys please just spent one minute for me:) im a singer from srilanka and im 18 year&#39;s old! SooO I LIKE TO BE GREAT SINGER will be a one day so i hope it would be happen in really my life. Just view my videos and rate it and let me know how is my voice please help us guys closer to living my dream:)! I really know you&#39;d helped me who read this comment he/she can just understand my feeling ! Thanks guys lv u really much more! SUBSCRIBE IT MY CHANNEL AND ONECE AGAIN THANK U !",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "YO GUYS IM 14 YEAR OLD RAPPER JUST STARTED RAPPING  SO PLEASE CHECK OUT MY SITE AND LEAVE FEEDBACK AND SUBSCRIBE  ALSO LIKE THIS COMMENT SO MORE CAN SEE AND MAKE MY CHANNEL BIG ASWELL",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "*for 90&#39;s rap fans*  check out my Big Pun - &#39;Beware&#39; cover!  Likes n comments very much appreciated!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love this song up to the moon &gt;3 you are Rocks!\ufeff",
+    "like_count": 0,
+    "published_at": 1432376863.205,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello. \u0130 am from Azerbaijan<br />\ufeff",
+    "like_count": 0,
+    "published_at": 1432371342.007,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This great Warning will happen soon. ,0\r\nLneaDw26bFst76VHKJL8PxaEy6VMNlvmriUDTSFK6vY,Ali Pa\u0161a,2013-09-26T22:28:17.047000,Croatia &lt;3,0\r\nLneaDw26bFvkAHxpKEnM25FYWkyXthsUpri6JuQsZnU,G Belrus,2013-09-26T22:26:12.832000,Nice one,0\r\nLneaDw26bFtvZQt6JUEhasIEFRJG1exI_dVqdnQVPho,exode. comeback.,2013-09-26T22:23:00.710000,600m views.,0\r\nLneaDw26bFunOarAg71AwGU6TJO6aZDKFIUn_TZ1_HY,Muhammad Shaeel Abbas,2013-09-26T22:15:45.476000,Fuck off!,0\r\nLneaDw26bFt-oToUFj0z3vffLFNaxyKwZSIVQhiMx-E,Notorious Niko,2013-09-26T22:00:43.613000,\"Hey guys im a 17yr old rapper trying to get exposure... I live in belgium where NO ONE speaks english so i have to resort to this gay SPAM...  Check out my 2 latest tracks as they are probably my best.. Audio isnt the best but im gonna invest in some real equipment for my next track..  Please Thumbs this up so others can see.. or hey dont just check me out yourself and leave a response and a like :D  Thanks in advance, you guys will be part of making my dream come TRUE   -Notorious Niko ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey guys im a 17yr old rapper trying to get exposure... I live in belgium where NO ONE speaks english so i have to resort to this gay SPAM...  Check out my 2 latest tracks as they are probably my best.. Audio isnt the best but im gonna invest in some real equipment for my next track..  Please Thumbs this up so others can see.. or hey dont just check me out yourself and leave a response and a like :D  Thanks in advance, you guys will be part of making my dream come TRUE   -Notorious Niko ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "EMINEM&lt;3\u00a0<br />the best rapper ever&lt;3\ufeff",
+    "like_count": 0,
+    "published_at": 1432370200.952,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i hate rap\ufeff",
+    "like_count": 0,
+    "published_at": 1432365429.691,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my channel to see Rihanna short mix by me :)",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Every weekend a new lyric video of Eminem here VIEW LIKE SUBSCRIBE",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This song/video is such a trigger but it&#39;s just so good...\ufeff",
+    "like_count": 0,
+    "published_at": 1432358095.214,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check Out The New Hot Video By Dante B Called Riled Up",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Was that Meghan fox??\ufeff",
+    "like_count": 0,
+    "published_at": 1432356312.703,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "ayyy can u guys please check out my rap video im 16 n im juss tryna get some love please chrck it out an thank u",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "COME SUBSCRIBE TO MY CHANNEL! ;-)  PLEASE!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Awesome song!,congratulations!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432354502.178,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Come check out our music channel! go check out the song &quot;Love Me&quot; by J.E.M.INI! If you do you are a very amazing person, thank you to all who check it out, if you don&#39;t check it out you&#39;re still an amazing person just for reading this post",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "share and like this page to win a hand signed Rihanna photo!!! fb -  Fans of Rihanna",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "share and like this page to win a hand signed Rihanna photo!!! fb -  Fans of Rihanna",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out my page ADAM B BEATS 2013",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Look and shares my video please :D",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Like &amp; Subscribe /watch?v=5tu9gN1l310",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "charlieee :DDDD (Those who saw Lost only will understand)\ufeff",
+    "like_count": 0,
+    "published_at": 1432348341.664,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "LADIES!!! -----&gt;&gt; If you have a broken heart or you just want to understand guys better you should check out this underground book called The Power of the Pussy on AMAZON. Best book ever for us girls! Oh...and just a warning it&#39;s for 18 and over...lol",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "COFFEE ! LOVERS ! PLEASE ! READ ! Check out a song I wrote and sing on You Tube called COFFEE LOVA.Type COFFEE LOVA like I spell it while your already on You Tube hit enter.Then look for video titled COFFEE LOVA hit enter and BLAST ! OFF !",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey guy if you can please SUBSCRIBE to my channel im a young dedicated rapper i post videos everyday to improve  i write/perform/record/mix/edit/post everyday  i do a verse everyday (16 bars)to improve i&#39;m doing it for 365 days a whole year to improve right now i&#39;m on day 46  if you guys can please like this comment so everyone can see it and follow me on my journey/watch me improve everyday SUBSCRIBE PLEASE I&#39;m lyrical and i keep it real  help me reach my dream,help me build a fan base,THANKS(:",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "so many comments.\ufeff",
+    "like_count": 0,
+    "published_at": 1432347201.735,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Getting too 1billion views, holy moly.!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432347195.643,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Best song\ufeff",
+    "like_count": 0,
+    "published_at": 1432343671.812,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "SUBSCRIBE TO ME! I MAKE MUSIC!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "#1 song in world even in 2015\ufeff",
+    "like_count": 0,
+    "published_at": 1432337043.588,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi loving it\ufeff",
+    "like_count": 0,
+    "published_at": 1432334171.416,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "subscribe me if u love eminem",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Lol thats the guy from animal planet and lost. And the girl is megan fox i think hahah \ufeff",
+    "like_count": 0,
+    "published_at": 1432333183.707,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This song is true because it is insane because boys will do this to a girl and it is not true that people say that a guy will never do it to a girl but boys YOU LIERS NOW STOP TREATING US GIRLS THIS WAY YOU ALL SUCK!\ufeff",
+    "like_count": 0,
+    "published_at": 1432310506.636,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love the video \ufeff",
+    "like_count": 0,
+    "published_at": 1432305853.619,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello I&#39;m from Bulgaria\ufeff",
+    "like_count": 0,
+    "published_at": 1432300380.927,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "if u love rihanna subscribe me",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem rap can be easy for a boy but I can do that\ufeff",
+    "like_count": 0,
+    "published_at": 1432298279.803,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "if u love rihanna subscribe me",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT MY MUSIC VIDEO ON MY CHANEL!!!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out our bands page on youtube killtheclockhd - check out some of our original songs including &quot;your disguise&quot;",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "could you guys please check out my channel for hiphop beats?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love this song sooooooooooooooo much\ufeff",
+    "like_count": 0,
+    "published_at": 1432295195.988,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "everyone come and check out the new GTA 5 Gameplay right Here : /watch?v=6_H0m5sAYho",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey guys I&#39;m 87 cypher im 11 years old and Rap is my life I recently made my second album desire ep . please take a moment to check out my album on YouTube thank you very much for reading every like comment and subscription counts",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem - Love the way you lie \u2665 \u2665 \u2665\ufeff",
+    "like_count": 0,
+    "published_at": 1432292304.072,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey guys ready for more 87 Cyphers back check out my video on YouTube. NEW ALBUM IS OUT CHECK IT OUT. MORE MUSIC TOMORROW THANKS FOR READING",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey if you guys wouldnt mind...could you check out my boys and my music...we just made a real lyrical song...search DNA Andrew Guasch...I appreciate it. Leave some real feedback and keep Hip-Hop alive",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Is that girl is Megan fox \ufeff",
+    "like_count": 0,
+    "published_at": 1432287502.793,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "So freaking sad...\ufeff",
+    "like_count": 0,
+    "published_at": 1432248539.766,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello. I only made ONE Eminem song on my channel. Could you guys just put A LIKE on it please? Don&#39;t need to subscribe. Thanks.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey guys if you guys can please SUBSCRIBE to my channel ,i&#39;m a young rapper really dedicated i post a video everyday ,i post a verse (16 bars)(part of a song)everyday to improve i&#39;m doing this for 365 days ,right now i&#39;m on day 41  i&#39;m doing it for a whole year without missing one day if you guys can please SUBSCRIBE and follow me on my journey to my dream watch me improve, it really means a lot to me  thank you (:, i won&#39;t let you down i promise(: i&#39;m lyrical i keep it real!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey its M.E.S here I&#39;m a young up and coming rapper and i wanna get my music heard i know spam wont get me fame. but at the moment i got no way of getting a little attention so please do me a favour and check out my channel and drop a sub if you enjoy yourself. im just getting started so i really appreciate those who take time to leave constructive criticism i already got 200 subscribers and 4000 views on my first vid ive been told i have potential",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i like the lyrics but not to music video\ufeff",
+    "like_count": 0,
+    "published_at": 1432247735.753,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I hope everyone is in good spirits I&#39;m a hard working student who&#39;s also a passionate singer I look foward to the day when I can make my own music to share But for now I&#39;ve just been doing covers. Check out my channel, I&#39;ve done Covers of Miley Cyrus, Imagine Dragons, Lana Del Rey, Drake, Macklemore, Pink and countless others.  Subscribe only if you want to. My goal isn&#39;t to become famous but to  inspire FYI this isn&#39;t spamming, everyone has a right to freedom of speech. Thanks ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out my channel for rap and hip hop music",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "BR\ufeff",
+    "like_count": 0,
+    "published_at": 1432245295.768,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "adam b beats check out my page",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "<a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23Awesome\">#Awesome</a> <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23Share\">#Share</a> <a rel=\"nofollow\" class=\"ot-hashtag\" href=\"https://plus.google.com/s/%23RT\">#RT</a> Eminem - Love The Way You Lie ft. Rihanna <a href=\"http://ow.ly/2zME8f\">http://ow.ly/2zME8f</a>\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 1,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "im M.E.S an aspiring young rapper with high hopes.  i know you will not click this link and check out my channel. you just dont want to.  well its your choice. in fact you know what DONT CLICK",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Looooved \ufeff",
+    "like_count": 0,
+    "published_at": 1432244067.615,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "We need to get this to 1 Billion Views!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432240641.421,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey? Everyone Please take a moment to read this. I work my ass off hoping to make it into the music industry but its hard to? get people to hear you when you don\u2019t have money for advertisements and exposure I am a Young Artist who has dreams and goals like everybody else Please take 30 seconds and visit my channel You don\u2019t have to like? me, just give me a chance to prove my talent Also, please take just 1 second of your life and Thumb this comment up it would be Super Helpful.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Amazing\ufeff",
+    "like_count": 0,
+    "published_at": 1432238682.844,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Almost a billion\ufeff",
+    "like_count": 0,
+    "published_at": 1432238676.016,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Great song\ufeff",
+    "like_count": 0,
+    "published_at": 1432238666.473,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "PLEASE CHECK OUT MY VIDEO CALLED &quot;WE LOVE MIND MASTER IT&quot; THANKS",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Okay trust me I&#39;m doing a favor. You NEED to check out this guy named Columbus Nelson on YouTube.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I agree they are just damn spammers. They suck. Im trying to do the same and get known. I know the feeling. I will help you out and leave likes and comments on your page. I hope you could do the same and maybe subscribe to me that would be awesome thanks",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "adam b beats check out my page 2013",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT THESE LYRICS /watch?v=yUTTX04oyqQ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I don&#39;t understand this song, I have had the passion for women feel like im losing my mind but i don&#39;t understand the ideas of loving the the way someone lies.....\ufeff",
+    "like_count": 0,
+    "published_at": 1432238237.18,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "*****PLEASE READ*****  Hey everyone! I&#39;m a 19 year old student  who loves to sing.  I record and upload covers on my channel. I would love if you could check them out.  Just give me a chance. You don&#39;t have to thumbs up or subscribe (But you can if you like what your hear)  Just listen. I&#39;d really appreciate.  ~THANK YOU for your time. ~",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Anybody else here in 2015?\ufeff",
+    "like_count": 0,
+    "published_at": 1432234337.472,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi I&#39;m lil m !!! Check out love the way you lie!!!! My live performance and many others,,, videos and my own lyrics!!!!! Thanks",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I&#39;m subscribing to you just because your comment was that great.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I like the Mmph version better\ufeff",
+    "like_count": 0,
+    "published_at": 1432233878.982,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Terrance. .thank you for serving our country. How do i &quot;like you&quot; or &quot;subscribe&quot;?",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Thumbs up if you listen this in 2015.\ufeff",
+    "like_count": 0,
+    "published_at": 1432233279.389,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey everyone check out my channel leave a like and subscribe please and if there is a song you want me to do post the name in the comments and I will get on to it(: Thanks",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "do you want to make some easy money? check out my page tvcmcadavid.weebly . com dont miss out on this opportunity",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi everyone. We are a duo and we are starting to record freestyles and put them on youtube. If any of you could check it out and like/comment it would mean so much to us because we love doing this. We may not have the best recording equipment but if you listen to our lyrics and rhymes I think you&#39;ll like it. If you do then please subscribe and share because we love making these videos and we want you to like them as much as possible so feel free to comment and give us pointers! Thank you!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "For all you ladies out there......  Check out this link!  You&#39;ll find the hottest hairstyles and the latest trends for women!  Go to this site and you&#39;ll upgrade your hairstyles and fashion senses to a higher level!  Don&#39;t get left behind!     ---&gt;   goo.gl\\BxrOSR",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi I am from bangladesh \ud83d\udc9c\ufeff",
+    "like_count": 0,
+    "published_at": 1432232659.018,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Is that Megan Fox?\ufeff",
+    "like_count": 0,
+    "published_at": 1432231206.674,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fire..\ufeff",
+    "like_count": 0,
+    "published_at": 1432230108.433,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "EMINEM FANS!!!  - Check Out The New Song &quot;FEELIN&#39; GOOD&quot; By J-D-P  Just Click The &quot;GHOSTPOET100&quot; Link Above This Post  Thank You All...",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi Guys im an Upcoming Rapper if you could check out my channel and tell me what you think maybe subscribe or like i would really appreciate it all HATERS are welcome to :) thanks",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT THIS NEW VIDEO I MADE CALLED &quot;WE LOVE MIND MASTER IT&quot;, THANK U SO MUCH ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love the way you lie\ufeff",
+    "like_count": 0,
+    "published_at": 1432227239.328,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey its M.E.S here I&#39;m a young up and coming rapper and i wanna get my music heard i know spam wont get me fame. but at the moment i got no way of getting a little attention so please do me a favour and check out my channel and drop a sub if you enjoy yourself. im just getting started so i really appreciate those who take time to leave constructive criticism i already got 200 subscribers and 4000 views on my first vid ive been told i have potential",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love the way you lie II is nicer in my opinion. :D\ufeff",
+    "like_count": 0,
+    "published_at": 1432223745.911,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Almost to a billion :)\ufeff",
+    "like_count": 0,
+    "published_at": 1432220602.787,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "If you are a person that loves real music you should listen to &quot;Cruz Supat&quot;<br />He is awesome as fuck!!! Just as eminem used to be.\ufeff",
+    "like_count": 0,
+    "published_at": 1432218994.512,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Also check out D.j.j where do i go now and road to recovery",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Charlie got off the island and dated Megan Fox? b-but what about claire?\ufeff",
+    "like_count": 0,
+    "published_at": 1432212115.505,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi guys ! !  Check Out My Remixes ! !  Thanx You&#39;re Great ! ! SWAG ! !",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Please check out my youtube channel! Just uploaded my first youtube video please check it out, you will not regret it!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem best rapper all the time\ufeff",
+    "like_count": 0,
+    "published_at": 1432208787.413,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Omg! This guy sounds like an american professor green\ufeff",
+    "like_count": 0,
+    "published_at": 1432206742.066,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "thumbs up if you think this should have 1 billion views\ufeff",
+    "like_count": 0,
+    "published_at": 1432201686.926,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Lemme Top Comments Please!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432199976.091,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i love this song\ufeff",
+    "like_count": 0,
+    "published_at": 1432185163.987,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "My favorite song \ud83d\udc97\ud83d\udc97\ud83d\udc97\ud83d\udc97\ufeff",
+    "like_count": 0,
+    "published_at": 1432183565.79,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "tryna work with some rappers check out the ones i already have on my channel",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out Berzerk video on my channel ! :D",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "super\ufeff",
+    "like_count": 0,
+    "published_at": 1432174314.71,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "eminem new song check out my videos",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out this video on YouTube:\ufeff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "My friends wife earns 4000DOLLARS a month ,you can do it do if you want to be a wwhore ,you can not get these type of wages for working from home on a PC taking surveys ...dont believe that shit,just because yahoo and other are taking their money does not mean they are LEGIT ..Please like this so the MSG gets thru to vulnerable  people Like eminem used to be ",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Subscribe To M\u00ea Please Guys",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "this is the 4th most watched video on youtube. and hes the 21 most subscribed channel on youtube, just recentley surpassing justing bieber and is less then 1,00 subs away from beating taylor swift",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey its M.E.S here I&#39;m a young up and coming rapper and i wanna get my music heard i know spam wont get me fame. but at the moment i got no way of getting a little attention so please do me a favour and check out my channel and drop a sub if you enjoy yourself. im just getting started so i really appreciate those who take time to leave constructive criticism i already got 200 subscribers and 4000 views on my first vid ive been told i have potential",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love you\ufeff",
+    "like_count": 0,
+    "published_at": 1432170417.289,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Lil m !!!!! Check hi out!!!!! Does live the way you lie and many more ! Check it out!!! And subscribe",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello to everyone! Please check out my video: /watch?v=2b4WyWpHi8c It takes just 2 minutes, hope I don&#39;t ask too much. If you can&#39;t help me just Like &amp; Share the video please, so more people will see it. Thumbs UP, it would mean so much to me, maybe will make my dream come true. Thanks to everyone, GOD BLESS YOU ALL!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "/watch?v=aImbWbfQbzg watch and subscrible",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I\u00a0 love you Eminem\ufeff",
+    "like_count": 0,
+    "published_at": 1432170343.761,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "love the you lie the good\ufeff",
+    "like_count": 0,
+    "published_at": 1432165465.92,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "still listening in 2015\ufeff",
+    "like_count": 0,
+    "published_at": 1432162726.199,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey its M.E.S here I&#39;m a young up and coming rapper and i wanna get my music heard i know spam wont get me fame. but at the moment i got no way of getting a little attention so please do me a favour and check out my channel and drop a sub if you enjoy yourself. im just getting started so i really appreciate those who take time to leave constructive criticism i already got 200 subscribers and 4000 views on my first vid ive been told i have potential",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem rocks!\ufeff",
+    "like_count": 0,
+    "published_at": 1432162334.89,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT MY YOUTUBE VIDEOS FOR FUNNY AND COOL RAP",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hay my is honesty wright i am 12year old  i love your song thank you for makeing this song i love this song so much sometime harts can get breaken  people kill  they self or go cazzy i  love you so much thanks \ud83d\ude31\ud83d\udc4fkeep on go  make  sure you doing your   dream is comeing rule  good luck\ufeff",
+    "like_count": 0,
+    "published_at": 1432151886.997,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "awesome\ufeff",
+    "like_count": 0,
+    "published_at": 1432151881.44,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I lovet\ufeff",
+    "like_count": 0,
+    "published_at": 1432148015.943,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": " Subscribe and like my video please",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "subscribed :) btw you have a good style keep it up brother :))",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I KNOW YOU MAY NOT WANT TO READ THIS BUT please do  I&#39;m 87 Cypher an 11 year old rapper I have skill people said .my stuff isn&#39;t as good as my new stuff but its good please check out my current songs comment and like thank you for reading rap is my life",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Charlie from Lost!\ufeff",
+    "like_count": 0,
+    "published_at": 1432143690.002,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem THE BEST !\ufeff",
+    "like_count": 0,
+    "published_at": 1432139576.261,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Usually guys I would vote people like this down but actually check out his channel, it reminds me of a smaller version of 8 mile. Give this guy a chance since everyone has to start somewhere!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f\ufeff",
+    "like_count": 0,
+    "published_at": 1432136087.099,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hello friends. i am a young 15 year old rapper trying to make something out of nothing..Please can you take a second of your life and check out my videos and help me reach my Dreams! GoD Bless YOU",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "beautiful song!\ufeff",
+    "like_count": 0,
+    "published_at": 1432113044.658,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "CHECK OUT MY CHANNEL BOYS AND GIRLS ;)",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey guys i know its annoying getting spammed sorry bout that but please take a moment to check out my channel  IM A RAPPER with DECENT skills. i want to share my music with more people so take a listen   THUMBS UP SO MORE CAN SEE THIS",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "best rap ever\ufeff",
+    "like_count": 0,
+    "published_at": 1432093651.476,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I lover this song",
+    "like_count": 0,
+    "published_at": 1432091739.925,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey guys i know you wanna skip over this but please take a chance and check out my music I&#39;m a young up and coming rapper with a big dream and i appreciate constructive critisism. so please have a look thank you for your time",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love your songs<br />Supper cool<br />\ufeff",
+    "like_count": 0,
+    "published_at": 1432082974.07,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I like the music...but is anyone listening to the lyrics?\ufeff",
+    "like_count": 0,
+    "published_at": 1432077810.286,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Maybe no one will probably read this. But just in case you do Can You Put A &quot;Thumbs Up &quot;So Others Can See. I Just started rapping seriously (Type in Lunden- 1990 Video) just a simple button? can help my dreams come true. people will ignore this but if you don&#39;t can you listen and subscribe Thank you all God Bless.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": ":D\ufeff",
+    "like_count": 0,
+    "published_at": 1432077587.316,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my channel for some lyricism.....",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Me and my big sister like you\ufeff",
+    "like_count": 0,
+    "published_at": 1432074944.69,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Not bad\ufeff",
+    "like_count": 0,
+    "published_at": 1432074657.239,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love eminem  &lt;3\ufeff",
+    "like_count": 0,
+    "published_at": 1432072304.586,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "She looks like Megan Fox\u00a0\ud83d\ude02 xD!!\ufeff",
+    "like_count": 0,
+    "published_at": 1432072158.833,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey Go To My Channel Check Out My Dongs Thanks YouTuber&#39;s",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "is that megan fox?\ufeff",
+    "like_count": 0,
+    "published_at": 1432068960.184,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You can not hate eminem and nirvana...trust me\ufeff",
+    "like_count": 0,
+    "published_at": 1432063858.135,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Like eminen\ufeff",
+    "like_count": 0,
+    "published_at": 1432059215.054,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out my playlist",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Media is Evil! Please see and share: W W W. THE FARRELL REPORT. NET  Top Ex UK Police Intelligence Analyst turned Whistleblower Tony Farrell exposes a horrific monstrous cover-up perpetrated by criminals operating crimes from inside Mainstream Entertainment and Media Law firms. Beware protect your children!! These devils brutally target innocent people. These are the real criminals linked to London&#39;s 7/7 attacks 2005.  MUST SEE AND MAKE VIRAL!!! Also see UK Column video on 31st January 2013.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "subscribe to my channel who can",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Simply rap god\ufeff",
+    "like_count": 0,
+    "published_at": 1432049027.68,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "is that megan fox x:D?\ufeff",
+    "like_count": 0,
+    "published_at": 1432037624.952,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I love this song\ufeff",
+    "like_count": 0,
+    "published_at": 1432033887.74,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out my new EM cover video trailer",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Really good song .<br />you know love song song.\ufeff",
+    "like_count": 0,
+    "published_at": 1432031592.247,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eminem is the greatest artist to ever touch the mic.\ufeff",
+    "like_count": 0,
+    "published_at": 1432028797.599,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i love Rihanna \ud83d\ude0d\ud83d\ude0d\ud83d\ude0d\ud83d\ude0d[\u2667from Thailand\u2667]\ufeff",
+    "like_count": 0,
+    "published_at": 1432028576.56,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "some classsic :))))\ufeff",
+    "like_count": 0,
+    "published_at": 1432028131.114,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "sorry for the spam yall I know it\u2019s annoying. But if you can spare a min please check out the new track on my channel i&#39;m a upcoming uk rapper.please come check out my songs u might like em. If not no worries I\u2019m sorry for wastin your time. Even thumbs up to get more noticed will really help. peace yall",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "This song is like an oreo, the black part is good but the white part is better\ufeff",
+    "like_count": 0,
+    "published_at": 1432016070.089,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "That guy charley of lost TV show\ufeff",
+    "like_count": 0,
+    "published_at": 1431039553.323,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "subscribe to my channel  /watch?v=NxK32i0HkDs",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": " HI IM 14 YEAR RAPPER SUPPORT ME GUY AND CHECK OUT MY CHANNEL AND CHECK OUT MY SONG YOU MIGHT LIKE IT ALSO FOLLOW ME IN TWITTER @McAshim for follow back.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hello Brazil \ud83d\ude3b\u270c\ud83d\udc93\ud83d\ude3b\ud83d\udc4f\ufeff",
+    "like_count": 0,
+    "published_at": 1431038631.22,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "EMINEM the best EVER.\ufeff",
+    "like_count": 0,
+    "published_at": 1430965692.704,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "hey guys look im aware im spamming and it pisses people off but please take a moment to check out my music.  im a young rapper and i love to do it and i just wanna share my music with more people  just click my picture and then see if you like my stuff",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "DO YOU KNOW HOW SEAN KINGSTON GOT FAMOUS WHY DON&#39;T YOU LOOK IT UP KID BEFORE YOUR SO HARD ON YOURSELF!!  IF YOU HIT ME UP WITH A MESSAGE IN MY INBOX AND SUBSCRIBE I WILL CHECK OUT YOUR CHANNEL....SOUNDS FAIR TO ME.",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Best. Song. EVER \ud83d\ude4c\ufeff",
+    "like_count": 0,
+    "published_at": 1430932761.193,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "check out eminem latest track survival if u didnt",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "SUBSCRIBE TO MY CHANNEL X PLEASE!. SPARE",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Check out my videos guy! :) Hope you guys had a good laugh :D",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "3 yrs ago I had a health scare but thankfully I\u2019m okay. I realized I wasn\u2019t living life to the fullest.  Now I\u2019m on a mission to do EVERYTHING I\u2019ve always wanted to do. If you found out you were going to die tomorrow would you be happy with what you\u2019ve accomplished or would you regret not doing certain things? Sorry for spamming I\u2019m just trying to motivate people to do the things they\u2019ve always wanted to. If you\u2019re bored come see what I\u2019ve done so far! Almost 1000 subscribers and I just started!",
+    "like_count": 0,
+    "published_at": 0.0,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 1,
+    "heuristic": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Rihanna looks so beautiful with red hair ;)\ufeff",
+    "like_count": 0,
+    "published_at": 1430912564.601,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 0,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "857.482.940 views AWESOME !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\ufeff",
+    "like_count": 0,
+    "published_at": 1430909795.972,
+    "viewer_rating": 0,
+    "has_link": 0,
+    "early_comment": 1,
+    "new_channel": 0,
+    "label": 0,
+    "heuristic": 0
+}
+
+--- NEW COMMENT ---
+
