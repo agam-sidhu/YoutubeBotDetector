@@ -1,12 +1,14 @@
 import torch
 import torch.nn as nn
 import torch.optim as optim
+from torch import Tensor
 from torch.utils.data import Dataset, DataLoader, random_split
 import re
 import pandas as pd
 from collections import Counter
 import torch.nn.functional as F
 import matplotlib.pyplot as plt
+import numpy as np
 
 # Load the dataset
 df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
