@@ -17,7 +17,7 @@ from transformers import DistilBertTokenizer
 
 import matplotlib.pyplot as plt 
 # Load the dataset
-df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
+df = pd.read_csv('data/Youtube Spam Dataset/Youtube04-Eminem.csv')
 
 # Define a function to clean the text
 def clean_text(text):
@@ -181,7 +181,7 @@ optimizer = torch.optim.AdamW(model.parameters(), lr=2e-5,
                             weight_decay=0.01)
 criterion = nn.BCEWithLogitsLoss()
 
-num_epochs = 25
+num_epochs = 3
 
 train_losses = []
 train_accuracies = []
