@@ -15,8 +15,9 @@ from datetime import datetime, timezone, timedelta
 from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 import matplotlib.pyplot as plt
 import seaborn as sns
+import pickle
 
-# Load environment variables if needed.
+# Load environment variables (e.g., API keys)
 load_dotenv()
 
 ##############################
@@ -190,6 +191,11 @@ meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
 scaler = StandardScaler()
 meta_scaled = scaler.fit_transform(data[meta_features])
 meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
+
+# Save the scaler to scaler.pkl for later use during inference.
+with open("scaler.pkl", "wb") as f:
+    pickle.dump(scaler, f)
+print("Scaler saved as scaler.pkl.")
 
 # Tokenize text.
 tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
