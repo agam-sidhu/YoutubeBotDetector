@@ -1,0 +1,47 @@
+From this confusion matrix, you can see:
+
+Rows represent the actual (true) class:
+
+Row 0: Actual non-bot (class 0)
+
+Row 1: Actual bot (class 1)
+
+Columns represent the predicted class:
+
+Column 0: Predicted as non-bot
+
+Column 1: Predicted as bot
+
+Interpreting the Numbers
+Top-left cell (196):
+
+True Negatives (TN)
+
+There are 196 comments that are actually non-bot, and the model correctly predicted them as non-bot.
+
+Top-right cell (7):
+
+False Positives (FP)
+
+There are 7 comments that are actually non-bot, but the model incorrectly predicted them as bot.
+
+Bottom-left cell (1):
+
+False Negatives (FN)
+
+There is 1 comment that is actually a bot, but the model incorrectly predicted it as non-bot.
+
+Bottom-right cell (244):
+
+True Positives (TP)
+
+There are 244 comments that are actually bots, and the model correctly predicted them as bots.
+
+What This Means
+The model does a very good job of correctly identifying both non-bot comments (196 correct vs. 7 incorrect) and bot comments (244 correct vs. 1 incorrect).
+
+False Positives (7) means it flagged 7 real (non-bot) comments as bots.
+
+False Negatives (1) means it missed only 1 actual bot and labeled it as a non-bot.
+
+Overall, the model is highly accurate, with only a small handful of mistakes across both classes. This lines up with the high accuracy, precision, and recall metrics you saw in your evaluation.
