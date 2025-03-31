@@ -28,7 +28,7 @@ youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, develop
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 metadata_dim = 4  # e.g., features: like_count, published_at, viewer_rating, has_link
 model = BERTWithMetadata(metadata_dim=metadata_dim)
-model.load_state_dict(torch.load("model.pth", map_location=device))
+model.load_state_dict(torch.load("best_model.pth", map_location=device))
 model.to(device)
 model.eval()
 
