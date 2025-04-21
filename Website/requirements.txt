@@ -1,0 +1,11 @@
+flask
+torch
+transformers
+scikit-learn
+matplotlib
+seaborn
+python-dotenv
+tqdm
+pandas
+numpy
+google-api-python-client

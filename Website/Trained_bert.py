@@ -1,0 +1,227 @@
+import os
+import json
+import re
+import pandas as pd
+import numpy as np
+import torch
+from transformers import DistilBertTokenizer
+from sklearn.preprocessing import StandardScaler
+from dotenv import load_dotenv
+from bert import BERTWithMetadata
+from datetime import datetime, timezone
+import googleapiclient.discovery
+from tqdm import tqdm
+import matplotlib.pyplot as plt
+import seaborn as sns
+import pickle
+import base64
+from io import BytesIO
+
+# Load environment variables if needed.
+load_dotenv()
+API_SERVICE_NAME = "youtube"
+API_VERSION = "v3"
+YOUTUBE_API_KEY = os.getenv("API-KEY")  # or set directly: "YOUR_YOUTUBE_API_KEY"
+
+# Build YouTube API client.
+youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey="AIzaSyAiPecVj0SD41x480zXT-nTVSVtm3RY8rs")
+
+# Load the saved model.
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+metadata_dim = 4  # e.g., features: like_count, published_at, viewer_rating, has_link
+model = BERTWithMetadata(metadata_dim=metadata_dim)
+model.load_state_dict(torch.load("best_model.pth", map_location=device))
+model.to(device)
+model.eval()
+
+# Prepare the tokenizer.
+tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
+
+# Load the scaler (from training) using pickle.
+with open("scaler.pkl", "rb") as f:
+    scaler = pickle.load(f)
+
+def process_comment(snippet, comments, valid_file, excluded_file):
+    text = snippet.get("textDisplay", "")
+    if not text.strip():
+        excluded_file.write(json.dumps({"reason": "empty text", "data": snippet}, indent=4))
+        excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+        return
+
+    like_count = snippet.get("likeCount", 0)
+    published_str = snippet.get("publishedAt", "")
+    try:
+        try:
+            published_dt = datetime.strptime(published_str, "%Y-%m-%dT%H:%M:%S.%fZ").replace(tzinfo=timezone.utc)
+        except ValueError:
+            published_dt = datetime.strptime(published_str, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        published_numeric = published_dt.timestamp()
+    except Exception as e:
+        excluded_file.write(json.dumps({"reason": f"timestamp parse error: {e}", "data": snippet}, indent=4))
+        excluded_file.write("\n\n--- NEW COMMENT ---\n\n")
+        return
+
+    viewer_rating = 0
+    has_link = 1 if re.search(r'https?://\S+', text) else 0
+
+    comment_dict = {
+        "text": text,
+        "like_count": like_count,
+        "published_at": published_numeric,
+        "viewer_rating": viewer_rating,
+        "has_link": has_link
+    }
+    comments.append(comment_dict)
+    valid_file.write(json.dumps(comment_dict, indent=4))
+    valid_file.write("\n\n--- NEW COMMENT ---\n\n")
+
+
+def fetch_api_comments(video_id, max_results=5000):
+    valid_log_filename = f"commentsForAPI.txt"
+    excluded_log_filename = f"excluded_commentsForAPI.txt"
+    valid_file = open(valid_log_filename, "w", encoding="utf-8")
+    excluded_file = open(excluded_log_filename, "w", encoding="utf-8")
+
+    comments = []
+    nextPageToken = None
+
+    while len(comments) < max_results:
+        current_max = min(100, max_results - len(comments))
+        request_params = {
+            "part": "snippet",
+            "videoId": video_id,
+            "textFormat": "plainText",
+            "maxResults": current_max,
+            "order": "relevance"
+        }
+        if nextPageToken:
+            request_params["pageToken"] = nextPageToken
+
+        request = youtube.commentThreads().list(**request_params)
+        response = request.execute()
+
+        for item in tqdm(response.get("items", []), desc="Fetching API Comments", leave=False):
+            # Top-level comment
+            top_snippet = item['snippet']['topLevelComment']['snippet']
+            process_comment(top_snippet, comments, valid_file, excluded_file)
+
+            # Replies (loop through all pages)
+            if item['snippet'].get('totalReplyCount', 0) > 0:
+                parent_id = item['snippet']['topLevelComment']['id']
+                reply_next_page_token = None
+
+                while True:
+                    reply_request = youtube.comments().list(
+                        part="snippet",
+                        parentId=parent_id,
+                        maxResults=100,
+                        pageToken=reply_next_page_token
+                    )
+                    reply_response = reply_request.execute()
+                    
+                    for reply_item in reply_response.get("items", []):
+                        reply_snippet = reply_item['snippet']
+                        process_comment(reply_snippet, comments, valid_file, excluded_file)
+
+                    reply_next_page_token = reply_response.get("nextPageToken")
+                    if not reply_next_page_token:
+                        break
+
+        valid_file.close()
+        excluded_file.close()
+        print(f"Valid comments logged to {valid_log_filename}")
+        print(f"Excluded comments logged to {excluded_log_filename}")
+        return pd.DataFrame(comments)
+
+
+def save_plot_to_base64(fig):
+    buf = BytesIO()
+    fig.savefig(buf, format='png')
+    buf.seek(0)
+    img_base64 = base64.b64encode(buf.read()).decode('utf-8')
+    buf.close()
+    return img_base64
+
+# Specify the video ID for inference.
+def run_inference_on_video(video_id, max_results= 5000):
+    # Get video title
+    video_response = youtube.videos().list(part="snippet", id=video_id).execute()
+    video_title = video_response['items'][0]['snippet']['title'] if video_response['items'] else "Unknown Title"
+
+    new_comments_df = fetch_api_comments(video_id, max_results)
+    print("Fetched new comments:", new_comments_df.shape[0])
+
+    # Metadata preprocessing
+    meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
+    meta_data = new_comments_df[meta_features]
+    meta_scaled = scaler.transform(meta_data)
+    meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
+
+    # Text tokenization
+    encodings = tokenizer(list(new_comments_df['text']), padding=True, truncation=True, return_tensors='pt')
+
+    class InferenceDataset(torch.utils.data.Dataset):
+        def __init__(self, encodings, metadata):
+            self.encodings = encodings
+            self.metadata = metadata
+
+        def __getitem__(self, idx):
+            return {
+                'input_ids': self.encodings['input_ids'][idx],
+                'attention_mask': self.encodings['attention_mask'][idx],
+                'metadata': self.metadata[idx]
+            }
+
+        def __len__(self):
+            return len(self.metadata)
+
+    # Run inference
+    dataset = InferenceDataset(encodings, meta_tensor)
+    loader = torch.utils.data.DataLoader(dataset, batch_size=8, shuffle=False)
+
+    all_preds = []
+    with torch.no_grad():
+        for batch in tqdm(loader, desc="Running inference"):
+            input_ids = batch['input_ids'].to(device)
+            attention_mask = batch['attention_mask'].to(device)
+            metadata = batch['metadata'].to(device)
+            outputs = model(input_ids, attention_mask, metadata)
+            preds = (outputs > 0.5).float()
+            all_preds.extend(preds.cpu().numpy())
+
+    all_preds = np.array(all_preds).reshape(-1)
+    new_comments_df['predicted_label'] = all_preds.astype(int)
+
+    # Plot label distribution
+    label_counts = new_comments_df['predicted_label'].value_counts().sort_index()
+    fig1, ax1 = plt.subplots(figsize=(6, 4))
+    ax1.bar(label_counts.index.astype(str), label_counts.values, color=['green', 'red'])
+    ax1.set_xlabel("Predicted Label (0 = non-bot, 1 = bot)")
+    ax1.set_ylabel("Number of Comments")
+    ax1.set_title("Distribution of Predicted Labels")
+    plt.tight_layout()
+    label_dist_base64 = save_plot_to_base64(fig1)
+    plt.close(fig1)
+
+    # Confusion matrix
+    conf_matrix_base64 = None
+    if 'label' in new_comments_df.columns and new_comments_df['label'].nunique() > 1:
+        from sklearn.metrics import confusion_matrix
+        cm = confusion_matrix(new_comments_df['label'].values, all_preds)
+        fig2, ax2 = plt.subplots(figsize=(6, 4))
+        sns.heatmap(cm, annot=True, fmt="d", cmap="Blues", ax=ax2)
+        ax2.set_xlabel("Predicted")
+        ax2.set_ylabel("True")
+        ax2.set_title("Confusion Matrix")
+        plt.tight_layout()
+        conf_matrix_base64 = save_plot_to_base64(fig2)
+        plt.close(fig2)
+
+    return {
+        "video_title": video_title,
+        "total": int(len(new_comments_df)),
+        "non_bots": int(label_counts.get(0, 0)),
+        "bots": int(label_counts.get(1, 0)),
+        "label_plot": label_dist_base64,
+        "conf_matrix_plot": conf_matrix_base64
+    }
