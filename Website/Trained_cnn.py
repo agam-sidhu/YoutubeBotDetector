@@ -1,0 +1,93 @@
+import torch
+import pandas as pd
+import matplotlib.pyplot as plt
+from torch.utils.data import DataLoader, Dataset
+from collections import Counter
+import re
+from Model_CNN import CNN
+from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube
+
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+def clean_text(text):
+    text = re.sub(r'\W', ' ', text)
+    return text.strip()
+
+def tokenize_text(text):
+    return text.split()
+
+def build_vocab_from_comments(text_list, max_vocab_size=10000):
+    all_tokens = []
+    for text in text_list:
+        tokens = tokenize_text(text)
+        all_tokens.extend(tokens)
+    token_counter = Counter(all_tokens)
+    vocab = {word: idx + 1 for idx, (word, _) in enumerate(token_counter.most_common(max_vocab_size))}
+    return vocab
+
+class CommentDataset(Dataset):
+    def __init__(self, df, vocab, max_len=100):
+        self.df = df
+        self.vocab = vocab
+        self.max_len = max_len
+
+    def __len__(self):
+        return len(self.df)
+
+    def __getitem__(self, idx):
+        text = self.df.iloc[idx]["text"]
+        tokens = tokenize_text(text)
+        tokens = [self.vocab.get(token, 0) for token in tokens]
+        tokens = tokens[:self.max_len] + [0] * (self.max_len - len(tokens))
+        return torch.tensor(tokens, dtype=torch.long)
+
+
+def run_cnn_inference_on_video(video_id, max_results=5000):
+    # Get video title
+    video_response = youtube.videos().list(part="snippet", id=video_id).execute()
+    video_title = video_response["items"][0]["snippet"]["title"] if video_response["items"] else "Unknown Title"
+
+    # Fetch and clean comments
+    df = fetch_api_comments(video_id, max_results)
+    df['text'] = df['text'].apply(clean_text)
+
+    # Build vocab and dataset
+    vocab = build_vocab_from_comments(df['text'])
+    dataset = CommentDataset(df, vocab)
+    dataloader = DataLoader(dataset, batch_size=32, shuffle=False)
+
+    # Load model (adjust vocab size to fit model input)
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
+    model.load_state_dict(torch.load("cnn_model.pth", map_location=device))
+    model.to(device)
+    model.eval()
+
+    predictions = []
+    with torch.no_grad():
+        for batch in dataloader:
+            batch = batch.to(device)
+            outputs = model(batch)
+            _, predicted = torch.max(outputs, dim=1)
+            predictions.extend(predicted.cpu().numpy())
+
+    df['predicted_label'] = predictions
+    label_counts = df['predicted_label'].value_counts().sort_index()
+
+    # Bar Plot
+    fig, ax = plt.subplots(figsize=(6, 4))
+    ax.bar(label_counts.index.astype(str), label_counts.values, color=['green', 'red'])
+    ax.set_xlabel("Predicted Label (0 = non-bot, 1 = bot)")
+    ax.set_ylabel("Number of Comments")
+    ax.set_title("Distribution of Predicted Labels (CNN)")
+    plt.tight_layout()
+    label_plot_base64 = save_plot_to_base64(fig)
+    plt.close(fig)
+
+    return {
+        "video_title": video_title,
+        "total": int(len(df)),
+        "non_bots": int(label_counts.get(0, 0)),
+        "bots": int(label_counts.get(1, 0)),
+        "label_plot": label_plot_base64,
+        "conf_matrix_plot": None
+    }

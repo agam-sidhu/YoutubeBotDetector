@@ -7,7 +7,7 @@ import torch
 from transformers import DistilBertTokenizer
 from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
-from bert import BERTWithMetadata
+from Model_bert import BERTWithMetadata
 from datetime import datetime, timezone
 import googleapiclient.discovery
 from tqdm import tqdm
