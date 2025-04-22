@@ -290,7 +290,7 @@ for epoch in range(EPOCHS):
     #     best_accuracy = test_accuracy
     #     patience_counter = 0
     #     # Save the best model
-    #     torch.save(model.state_dict(), 'best_bot_detector_model.pth')
+    #     torch.save(model.state_dict(), 'best_RNN_model.pth')
     #     print("Saved best model checkpoint.")
     # else:
     #     patience_counter += 1
@@ -299,7 +299,7 @@ for epoch in range(EPOCHS):
     #         break
 
 # Load the best model
-model.load_state_dict(torch.load('best_bot_detector_model.pth'))
+model.load_state_dict(torch.load('best_RNN_model.pth'))
 
 # Dictionary to store prediction results
 prediction_results = {}
