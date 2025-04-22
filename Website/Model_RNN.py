@@ -1,14 +1,11 @@
 import torch
 import torch.nn as nn
-import torch.optim as optim
-from torch.utils.data import Dataset, DataLoader
-import pandas as pd
+from torch.utils.data import Dataset
 import numpy as np
 import re
 from collections import Counter
-from sklearn.model_selection import train_test_split
-import matplotlib.pyplot as plt
-import seaborn as sns
+
+feature_names = ['caps_ratio', 'repeated_chars', 'word_count', 'avg_word_length']
 
 # Set random seed for reproducibility
 torch.manual_seed(42)
@@ -24,10 +21,6 @@ LEARNING_RATE = 0.001
 DROPOUT_RATE = 0.3
 EARLY_STOPPING_PATIENCE = 3
 CLASS_WEIGHTS = [0.6, 1.4]  # More weight on bot class
-
-# Load the dataset
-print("Loading dataset...")
-df = pd.read_csv('/content/Youtube-Spam-Dataset.csv')
 
 # Basic text preprocessing
 def clean_text(text):
@@ -54,28 +47,6 @@ def extract_features(text):
     
     return [caps_ratio, repeated_chars, word_count, avg_word_length]
 
-# Clean and preprocess data
-print("Preprocessing data...")
-df['CONTENT'] = df['CONTENT'].apply(clean_text)
-df['label'] = df['CLASS'].astype(int)
-
-# Extract additional features
-feature_names = ['caps_ratio', 'repeated_chars', 'word_count', 'avg_word_length']
-features = df['CONTENT'].apply(extract_features)
-for i, name in enumerate(feature_names):
-    df[name] = [f[i] for f in features]
-
-# Remove empty comments
-df = df[df['CONTENT'].str.strip() != '']
-df = df.reset_index(drop=True)
-
-# Print data insights
-class_counts = df['label'].value_counts()
-print(f"Class distribution - Human: {class_counts.get(0, 0)}, Bot: {class_counts.get(1, 0)}")
-
-# Split data: 80% train, 20% test
-train_df, test_df = train_test_split(df, test_size=0.2, random_state=42, stratify=df['label'])
-
 # Build vocabulary with unigrams and bigrams
 def build_vocabulary(dataframe, max_vocab_size=8000):
     all_tokens = []
@@ -95,10 +66,6 @@ def build_vocabulary(dataframe, max_vocab_size=8000):
     
     print(f"Vocabulary size: {len(vocabulary)}")
     return vocabulary
-
-# Build vocabulary
-vocab = build_vocabulary(train_df)
-vocab_size = len(vocab)
 
 # Dataset class to handle text and features
 class CommentDataset(Dataset):
@@ -146,13 +113,6 @@ class CommentDataset(Dataset):
             'features': torch.tensor(extra_features, dtype=torch.float) if extra_features else None,
             'label': torch.tensor(label, dtype=torch.long)
         }
-
-# Create datasets and dataloaders
-train_dataset = CommentDataset(train_df, vocab, MAX_LEN, feature_names)
-test_dataset = CommentDataset(test_df, vocab, MAX_LEN, feature_names)
-
-train_loader = DataLoader(train_dataset, batch_size=BATCH_SIZE, shuffle=True)
-test_loader = DataLoader(test_dataset, batch_size=BATCH_SIZE, shuffle=False)
 
 # Define the model with attention
 class BotCommentClassifier(nn.Module):
@@ -202,221 +162,3 @@ class BotCommentClassifier(nn.Module):
         output = self.fc(combined)
         
         return output
-
-# Initialize model, optimizer, and loss function
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-model = BotCommentClassifier(
-    vocab_size, 
-    EMBEDDING_DIM, 
-    HIDDEN_DIM, 
-    num_features=len(feature_names), 
-    dropout_rate=DROPOUT_RATE
-)
-model.to(device)
-
-# Use class weights to handle imbalance
-class_weights = torch.FloatTensor(CLASS_WEIGHTS).to(device) if CLASS_WEIGHTS else None
-criterion = nn.CrossEntropyLoss(weight=class_weights)
-optimizer = optim.Adam(model.parameters(), lr=LEARNING_RATE)
-
-# Train the model
-print("Training model...")
-accuracy_history = []
-test_accuracy_history = []
-loss_history = []
-epoch_numbers = []
-best_accuracy = 0
-patience_counter = 0
-
-for epoch in range(EPOCHS):
-    model.train()
-    epoch_loss = 0
-    correct = 0
-    total = 0
-    
-    for batch in train_loader:
-        text = batch['text'].to(device)
-        features = batch['features'].to(device) if batch['features'] is not None else None
-        labels = batch['label'].to(device)
-        
-        optimizer.zero_grad()
-        outputs = model(text, features)
-        loss = criterion(outputs, labels)
-        loss.backward()
-        optimizer.step()
-        
-        epoch_loss += loss.item()
-        
-        _, predicted = torch.max(outputs, 1)
-        total += labels.size(0)
-        correct += (predicted == labels).sum().item()
-    
-    # Calculate accuracy
-    accuracy_history.append(100 * accuracy)
-    accuracy = correct / total
-    avg_loss = epoch_loss / len(train_loader)
-    
-    # Store for plotting
-    
-    loss_history.append(avg_loss)
-    epoch_numbers.append(epoch + 1)
-    
-    # print(f"Epoch {epoch+1}/{EPOCHS}, Loss: {avg_loss:.4f}, Accuracy: {100*accuracy:.2f}%")
-    print(f"Epoch {epoch+1}/{EPOCHS}, Loss: {avg_loss:.4f}%")
-    
-    # Test set evaluation
-    model.eval()
-    test_correct = 0
-    test_total = 0
-    
-    with torch.no_grad():
-        for batch in test_loader:
-            text = batch['text'].to(device)
-            features = batch['features'].to(device) if batch['features'] is not None else None
-            labels = batch['label'].to(device)
-            
-            outputs = model(text, features)
-            _, predicted = torch.max(outputs, 1)
-            
-            test_total += labels.size(0)
-            test_correct += (predicted == labels).sum().item()
-    
-    test_accuracy = test_correct / test_total
-    test_accuracy_history.append(100 * test_accuracy) 
-    print(f"Test Accuracy: {100*test_accuracy:.2f}%")
-    
-    # # Early stopping
-    # if test_accuracy > best_accuracy:
-    #     best_accuracy = test_accuracy
-    #     patience_counter = 0
-    #     # Save the best model
-    #     torch.save(model.state_dict(), 'best_bot_detector_model.pth')
-    #     print("Saved best model checkpoint.")
-    # else:
-    #     patience_counter += 1
-    #     if patience_counter >= EARLY_STOPPING_PATIENCE:
-    #         print(f"Early stopping triggered after {epoch+1} epochs")
-    #         break
-
-# Load the best model
-model.load_state_dict(torch.load('best_bot_detector_model.pth'))
-
-# Dictionary to store prediction results
-prediction_results = {}
-
-# Function to predict and calculate percentage of bot comments
-def predict_bot_comments(model, filepath, dataset_name):
-    print(f"\nPredicting on dataset: {filepath}")
-    df = pd.read_csv(filepath)
-    
-    # Preprocess
-    df['CONTENT'] = df['CONTENT'].apply(clean_text)
-    
-    # Extract features
-    features = df['CONTENT'].apply(extract_features)
-    for i, name in enumerate(feature_names):
-        df[name] = [f[i] for f in features]
-    
-    dataset = CommentDataset(df, vocab, MAX_LEN, feature_names)
-    loader = DataLoader(dataset, batch_size=BATCH_SIZE, shuffle=False)
-
-    model.eval()
-    all_preds = []
-    all_probs = []
-
-    with torch.no_grad():
-        for batch in loader:
-            text = batch['text'].to(device)
-            features = batch['features'].to(device) if batch['features'] is not None else None
-            
-            outputs = model(text, features)
-            probs = torch.softmax(outputs, dim=1)
-            _, predicted = torch.max(outputs, 1)
-            
-            all_preds.extend(predicted.cpu().numpy())
-            all_probs.extend(probs[:, 1].cpu().numpy())  # Probability of being a bot
-
-    total_comments = len(all_preds)
-    bot_comments = sum(all_preds)
-    human_comments = total_comments - bot_comments
-    
-    # Calculate confidence levels for bot predictions
-    high_confidence_bots = sum(1 for pred, prob in zip(all_preds, all_probs) if pred == 1 and prob > 0.8)
-    medium_confidence_bots = sum(1 for pred, prob in zip(all_preds, all_probs) if pred == 1 and 0.6 <= prob <= 0.8)
-    low_confidence_bots = sum(1 for pred, prob in zip(all_preds, all_probs) if pred == 1 and prob < 0.6)
-    
-    # Store results for plotting
-    prediction_results[dataset_name] = {
-        'Bot Comments': bot_comments,
-        'Human Comments': human_comments,
-        'Total': total_comments,
-        'Bot Confidence': {
-            'High': high_confidence_bots,
-            'Medium': medium_confidence_bots,
-            'Low': low_confidence_bots
-        }
-    }
-    
-    print(f"Total comments: {total_comments}")
-    print(f"Detected bot comments: {bot_comments} ({100*bot_comments/total_comments:.2f}%)")
-    print(f"Detected human comments: {human_comments} ({100*human_comments/total_comments:.2f}%)")
-    print(f"Bot confidence - High: {high_confidence_bots}, Medium: {medium_confidence_bots}, Low: {low_confidence_bots}")
-
-# Predict on the datasets
-
-hobbits_file = '/content/hobbits_to_isengard.csv'
-predict_bot_comments(model, hobbits_file, 'Hobbits To Isengard')
-
-# Create visualization
-plt.figure(figsize=(15, 10))
-
-# 1. Plot accuracy over epochs
-plt.figure(figsize=(8, 6))
-plt.plot(epoch_numbers, test_accuracy_history, marker='o', linestyle='-', color='blue')
-plt.title('Test Accuracy over Epochs', fontsize=14)
-plt.xlabel('Epoch', fontsize=12)
-plt.ylabel('Test Accuracy (%)', fontsize=12)
-plt.ylim(0, 100)
-plt.grid(True)
-plt.show()
-
-# 2-4. Pie charts for each dataset
-datasets = list(prediction_results.keys())
-positions = [2, 3, 4]  # Subplot positions
-
-for i, dataset_name in enumerate(datasets):
-    plt.subplot(2, 2, positions[i])
-    
-    data = prediction_results[dataset_name]
-    labels = ['Bot Comments', 'Human Comments']
-    sizes = [data['Bot Comments'], data['Human Comments']]
-    colors = ['#ff9999', '#66b3ff']
-    explode = (0.1, 0)
-    
-    plt.pie(sizes, explode=explode, labels=labels, colors=colors, autopct='%1.1f%%',
-            shadow=True, startangle=90)
-    plt.axis('equal')
-    plt.title(f'Comments: {dataset_name}', fontsize=14)
-    
-    # Add confidence breakdown for bots
-    bot_confidence = data['Bot Confidence']
-    confidence_text = f"Total: {data['Total']}\nBot Confidence:\n"
-    
-    # Only calculate percentages if there are bot comments
-    if data['Bot Comments'] > 0:
-        confidence_text += f"High: {bot_confidence['High']} ({100*bot_confidence['High']/data['Bot Comments']:.1f}%)\n"
-        confidence_text += f"Medium: {bot_confidence['Medium']} ({100*bot_confidence['Medium']/data['Bot Comments']:.1f}%)\n" 
-        confidence_text += f"Low: {bot_confidence['Low']} ({100*bot_confidence['Low']/data['Bot Comments']:.1f}%)"
-    else:
-        confidence_text += "No bots detected"
-    
-    plt.annotate(confidence_text, 
-                 xy=(0.5, 0.01),
-                 xycoords='axes fraction',
-                 ha='center',
-                 va='bottom',
-                 bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="gray", alpha=0.8))
-
-plt.tight_layout()
-plt.savefig('bot_detection_results.png', dpi=300)
-plt.show()

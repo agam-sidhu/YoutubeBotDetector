@@ -1,44 +1,51 @@
 import torch
-import pandas as pd
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader
 from Model_RNN import (
-    clean_text, extract_features, CommentDataset,
-    BotCommentClassifier, MAX_LEN, feature_names, vocab
+    build_vocabulary, clean_text, extract_features, CommentDataset,
+    BotCommentClassifier, MAX_LEN, feature_names
 )
 from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
-# Load model
-model = BotCommentClassifier(
-    vocab_size=len(vocab),
-    embedding_dim=200,
-    hidden_dim=256,
-    num_features=len(feature_names),
-    dropout_rate=0.3
-)
-model.load_state_dict(torch.load("best_bot_detector_model.pth", map_location=device))
-model.to(device)
-model.eval()
-
+# Inference function
 def run_rnn_inference_on_video(video_id, max_results=5000):
     # Get video title
     video_response = youtube.videos().list(part="snippet", id=video_id).execute()
     video_title = video_response['items'][0]['snippet']['title'] if video_response['items'] else "Unknown Title"
 
+    # Fetch and clean data
     df = fetch_api_comments(video_id, max_results)
     df['CONTENT'] = df['text'].apply(clean_text)
 
+    # Build vocab based on current input
+    vocab = build_vocabulary(df)
+    vocab_size = len(vocab)
+
+    # Prepare features
     features = df['CONTENT'].apply(extract_features)
     for i, name in enumerate(feature_names):
         df[name] = [f[i] for f in features]
 
+    # Initialize and load model
+    model = BotCommentClassifier(
+        vocab_size=vocab_size,
+        embedding_dim=200,
+        hidden_dim=256,
+        num_features=len(feature_names),
+        dropout_rate=0.3
+    )
+    model.load_state_dict(torch.load("best_RNN_model.pth", map_location=device))
+    model.to(device)
+    model.eval()
+
+    # Prepare dataset
     dataset = CommentDataset(df, vocab, MAX_LEN, feature_names)
     loader = DataLoader(dataset, batch_size=32, shuffle=False)
 
+    # Predict
     all_preds = []
-
     with torch.no_grad():
         for batch in loader:
             text = batch['text'].to(device)

@@ -1,5 +1,4 @@
 import torch
-import pandas as pd
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader, Dataset
 from collections import Counter
@@ -53,12 +52,14 @@ def run_cnn_inference_on_video(video_id, max_results=5000):
 
     # Build vocab and dataset
     vocab = build_vocab_from_comments(df['text'])
+    vocab_size = len(vocab) + 1
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
+
     dataset = CommentDataset(df, vocab)
     dataloader = DataLoader(dataset, batch_size=32, shuffle=False)
 
     # Load model (adjust vocab size to fit model input)
-    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
-    model.load_state_dict(torch.load("cnn_model.pth", map_location=device))
+    model.load_state_dict(torch.load("best_CNN_model.pth", map_location=device))
     model.to(device)
     model.eval()
 

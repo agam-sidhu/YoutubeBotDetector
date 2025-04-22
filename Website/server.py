@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify, render_template
+from flask import Flask, request, jsonify, send_file
 from Trained_bert import run_inference_on_video as run_bert
 from Trained_cnn import run_cnn_inference_on_video
 from Trained_rnn import run_rnn_inference_on_video
@@ -9,6 +9,10 @@ app = Flask(__name__)
 def extract_video_id(url):
     match = re.search(r"(?:v=|\/)([0-9A-Za-z_-]{11}).*", url)
     return match.group(1) if match else None
+
+@app.route("/")
+def index():
+    return send_file("frontend.html")
 
 @app.route("/analyze", methods=["POST"])
 def analyze():
