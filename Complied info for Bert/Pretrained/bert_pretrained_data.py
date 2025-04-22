@@ -15,8 +15,9 @@ from torch.optim.lr_scheduler import ReduceLROnPlateau
 from sklearn.preprocessing import StandardScaler
 from transformers import DistilBertTokenizer
 
+import matplotlib.pyplot as plt 
 # Load the dataset
-df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
+df = pd.read_csv('data/Youtube Spam Dataset/Youtube04-Eminem.csv')
 
 # Define a function to clean the text
 def clean_text(text):
@@ -182,10 +183,18 @@ criterion = nn.BCEWithLogitsLoss()
 
 num_epochs = 3
 
+train_losses = []
+train_accuracies = []
+val_losses = []
+val_accuracies = []
+
 for epoch in range(num_epochs):
     # Training
     model.train()
     total_loss = 0
+    correct_train = 0  
+    total_train = 0  
+    
     for batch in train_loader:
         optimizer.zero_grad()
         input_ids = batch['input_ids'].to(device)
@@ -198,10 +207,20 @@ for epoch in range(num_epochs):
         loss = criterion(outputs.view(-1), labels)
         loss.backward()
         optimizer.step()
+        
+        preds = (outputs > 0.5).float()
+        correct_train += (preds.view(-1) == labels).sum().item()
+        total_train += labels.size(0)
+        
         total_loss += loss.item()
     
     avg_train_loss = total_loss / len(train_loader)
     print(f'Epoch {epoch+1}, Train Loss: {avg_train_loss:.4f}')
+    
+    train_acc = correct_train / total_train
+    
+    train_losses.append(avg_train_loss)
+    train_accuracies.append(train_acc * 100)
 
     # Validation
     model.eval()
@@ -227,6 +246,9 @@ for epoch in range(num_epochs):
     val_acc = correct / total
     print(f'Validation Loss: {avg_val_loss:.4f}, Accuracy: {val_acc:.4f}\n')
     
+    val_losses.append(avg_val_loss)
+    val_accuracies.append(val_acc * 100)
+    
 
 model.eval()
 test_loss = 0
@@ -249,3 +271,40 @@ with torch.no_grad():
 avg_test_loss = test_loss / len(test_loader)
 test_acc = correct / total
 print(f'Test Loss: {avg_test_loss:.4f}, Accuracy: {test_acc:.4f}')
+
+# # Plot training and validation accuracy
+# plt.figure(figsize=(10, 5))
+# epochs_range = range(1, num_epochs + 1)
+
+# plt.plot(epochs_range, train_accuracies, 'bo-', label='Training Accuracy')
+# plt.plot(epochs_range, val_accuracies, 'ro-', label='Validation Accuracy')
+# plt.title('Accuracy per Epoch')
+# plt.xlabel('Epoch')
+# plt.ylabel('Accuracy')
+# plt.xticks(epochs_range)
+# plt.legend()
+# plt.grid(linestyle='--')
+# plt.show()
+
+plt.figure(figsize=(10, 5))
+epochs_range = range(1, num_epochs + 1)
+
+# Simple line graph
+plt.plot(epochs_range, train_accuracies, 
+         color='blue',  
+         linewidth=2,   
+         linestyle='-', 
+         label='Training Accuracy')
+
+plt.title('Training Accuracy per Epoch', fontsize=14)
+plt.xlabel('Epoch', fontsize=12)
+plt.ylabel('Accuracy', fontsize=12)
+plt.xticks(epochs_range)
+plt.ylim(0, 100) 
+plt.legend(loc='lower right')
+plt.grid(linestyle='--', alpha=0.6)
+plt.show()
+
+plt.savefig("training_accuracy_per_epoch.png")
+print("Training accuracy plot saved as training_accuracy_per_epoch.png.")
+

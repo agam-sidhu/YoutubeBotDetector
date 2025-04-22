@@ -15,8 +15,9 @@ from datetime import datetime, timezone, timedelta
 from sklearn.metrics import classification_report, accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 import matplotlib.pyplot as plt
 import seaborn as sns
+import pickle
 
-# Load environment variables if needed.
+# Load environment variables (e.g., API keys)
 load_dotenv()
 
 ##############################
@@ -191,6 +192,11 @@ scaler = StandardScaler()
 meta_scaled = scaler.fit_transform(data[meta_features])
 meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
 
+# Save the scaler to scaler.pkl for later use during inference.
+with open("scaler.pkl", "wb") as f:
+    pickle.dump(scaler, f)
+print("Scaler saved as scaler.pkl.")
+
 # Tokenize text.
 tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
 encodings = tokenizer(list(data['text']), padding=True, truncation=True, return_tensors='pt')
@@ -231,12 +237,15 @@ optimizer = torch.optim.Adam(model.parameters(), lr=2e-5)
 
 # Training loop.
 num_epochs = 3
-epoch_losses = []  # For storing average loss per epoch.
+epoch_losses = []      # To store average loss per epoch.
+epoch_accuracies = []  # To store training accuracy per epoch.
 model.train()
 for epoch in range(num_epochs):
     print(f"Epoch {epoch+1}/{num_epochs}")
     running_loss = 0.0
     batch_count = 0
+    correct = 0
+    total = 0
     for batch in tqdm(loader, desc="Training"):
         input_ids = batch['input_ids'].to(device)
         attention_mask = batch['attention_mask'].to(device)
@@ -251,16 +260,55 @@ for epoch in range(num_epochs):
         
         running_loss += loss.item()
         batch_count += 1
+        
+        # Compute predictions and accumulate correct counts.
+        preds = (outputs > 0.5).float()
+        correct += (preds == labels_batch).sum().item()
+        total += labels_batch.size(0)
+        
         print(f"Batch Loss: {loss.item():.4f}")
     epoch_avg_loss = running_loss / batch_count
+    epoch_accuracy = correct / total if total > 0 else 0
     epoch_losses.append(epoch_avg_loss)
+    epoch_accuracies.append(epoch_accuracy)
     print(f"Epoch {epoch+1} Average Loss: {epoch_avg_loss:.4f}")
+    print(f"Epoch {epoch+1} Training Accuracy: {epoch_accuracy:.4f}")
     print("----- End of Epoch -----\n")
 
 # Save the trained model.
 torch.save(model.state_dict(), "model.pth")
 print("Model saved as model.pth.")
 
+# Define a function to plot the learning curve.
+def plot_learning_curve(losses, accuracies):
+    epochs = range(1, len(losses) + 1)
+    plt.figure(figsize=(12, 5))
+    
+    # Plot training loss.
+    plt.subplot(1, 2, 1)
+    plt.plot(epochs, losses, marker='o', linestyle='-', color='blue')
+    plt.title("Training Loss Over Epochs")
+    plt.xlabel("Epoch")
+    plt.ylabel("Loss")
+    plt.xticks(epochs)
+    plt.grid(True)
+    
+    # Plot training accuracy.
+    plt.subplot(1, 2, 2)
+    plt.plot(epochs, accuracies, marker='o', linestyle='-', color='green')
+    plt.title("Training Accuracy Over Epochs")
+    plt.xlabel("Epoch")
+    plt.ylabel("Accuracy")
+    plt.xticks(epochs)
+    plt.grid(True)
+    
+    plt.tight_layout()
+    plt.savefig("learning_curve.png")
+    plt.show()
+    print("Learning curve plot saved as learning_curve.png.")
+
+# Call the function to display the learning curve.
+plot_learning_curve(epoch_losses, epoch_accuracies)
 # Plot training loss over epochs.
 plt.figure(figsize=(8, 4))
 plt.plot(range(1, num_epochs + 1), epoch_losses, marker='o', linestyle='-', color='blue')
