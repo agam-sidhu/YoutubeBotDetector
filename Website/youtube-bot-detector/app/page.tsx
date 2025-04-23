@@ -1,0 +1,143 @@
+"use client"
+
+import { useState, useEffect } from "react"
+import { Card } from "@/components/ui/card"
+import { Loader2, Bot } from "lucide-react"
+import Image from "next/image"
+import Link from "next/link"
+import { useSearchParams } from "next/navigation"
+
+interface SearchResult {
+  id: {
+    videoId: string
+  }
+  snippet: {
+    title: string
+    description: string
+    thumbnails: {
+      medium: {
+        url: string
+      }
+    }
+    channelTitle: string
+  }
+}
+
+export default function Home() {
+  const [results, setResults] = useState<SearchResult[]>([])
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const searchParams = useSearchParams()
+  const query = searchParams.get("q") || ""
+
+  useEffect(() => {
+    const fetchResults = async () => {
+      if (!query) return
+
+      setLoading(true)
+      setError(null)
+
+      try {
+        const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`)
+
+        if (!response.ok) {
+          throw new Error("Failed to search videos")
+        }
+
+        const data = await response.json()
+        setResults(data.items || [])
+      } catch (err) {
+        setError("Error searching videos. Please try again.")
+        console.error(err)
+      } finally {
+        setLoading(false)
+      }
+    }
+
+    if (query) {
+      fetchResults()
+    }
+  }, [query])
+
+  return (
+    <main className="min-h-screen p-4 md:p-8 bg-gray-50">
+      <div className="max-w-7xl mx-auto space-y-8">
+        <div className="text-center space-y-2 py-6">
+          <h1 className="text-3xl md:text-4xl font-bold">YouTube Comment Bot Detector</h1>
+          <p className="text-gray-500">Analyze YouTube comments with AI models to detect bot activity</p>
+        </div>
+
+        {!query && !loading && (
+          <div className="flex flex-col items-center justify-center py-8">
+            <Bot className="h-16 w-16 text-primary mb-4" />
+            <div className="max-w-2xl text-center">
+              <h2 className="text-xl font-semibold mb-3">Detect Bot Comments with AI</h2>
+              <p className="text-gray-600 mb-6">
+                Our platform uses three AI models (CNN, RNN, and BERT) to analyze YouTube comments and identify
+                potential bot activity.
+              </p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <div className="flex items-center bg-white p-3 rounded-lg shadow-sm">
+                  <div className="h-8 w-8 rounded-full bg-green-100 flex items-center justify-center mr-3">
+                    <Bot className="h-4 w-4 text-green-600" />
+                  </div>
+                  <div className="text-left">
+                    <h3 className="font-medium">Bot Detection</h3>
+                    <p className="text-sm text-gray-500">Identify automated comments</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {loading && (
+          <div className="flex justify-center items-center py-16">
+            <Loader2 className="h-8 w-8 animate-spin text-primary mr-2" />
+            <span>Searching for videos...</span>
+          </div>
+        )}
+
+        {error && (
+          <div className="bg-red-50 border border-red-200 text-red-700 p-4 rounded-md">
+            <p>{error}</p>
+          </div>
+        )}
+
+        {results.length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {results.map((video) => (
+              <Link href={`/video/${video.id.videoId}`} key={video.id.videoId}>
+                <Card className="overflow-hidden cursor-pointer hover:shadow-md transition-all duration-300 card-hover h-full">
+                  <div className="aspect-video relative">
+                    <Image
+                      src={video.snippet.thumbnails.medium.url || "/placeholder.svg"}
+                      alt={video.snippet.title}
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end">
+                      <div className="p-4 text-white">
+                        <p className="font-medium">Analyze comments</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-semibold line-clamp-2">{video.snippet.title}</h3>
+                    <p className="text-sm text-gray-500 mt-1">{video.snippet.channelTitle}</p>
+                  </div>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        )}
+
+        {!loading && !error && query && results.length === 0 && (
+          <div className="text-center py-10 text-gray-500">
+            <p>No videos found for "{query}"</p>
+          </div>
+        )}
+      </div>
+    </main>
+  )
+}

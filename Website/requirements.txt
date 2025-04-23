@@ -1,5 +1,4 @@
 flask
-torch
 transformers
 scikit-learn
 matplotlib
@@ -8,4 +7,5 @@ python-dotenv
 tqdm
 pandas
 numpy
+torch
 google-api-python-client

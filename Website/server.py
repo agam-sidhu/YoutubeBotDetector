@@ -3,8 +3,10 @@ from Trained_bert import run_inference_on_video as run_bert
 from Trained_cnn import run_cnn_inference_on_video
 from Trained_rnn import run_rnn_inference_on_video
 import re
+from flask_cors import CORS
 
 app = Flask(__name__)
+CORS(app, origins=["http://localhost:3000"])  # Allow Next.js frontend during development
 
 def extract_video_id(url):
     match = re.search(r"(?:v=|\/)([0-9A-Za-z_-]{11}).*", url)
@@ -34,4 +36,4 @@ def analyze():
     return jsonify(result)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, port=5001)
