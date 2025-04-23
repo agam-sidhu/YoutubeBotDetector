@@ -43,7 +43,8 @@ export function SearchBar({ onVideoSelect }: SearchBarProps) {
     setError(null)
 
     try {
-      const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`)
+      const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+      const response = await fetch(`${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`)
 
       if (!response.ok) {
         throw new Error("Failed to search videos")

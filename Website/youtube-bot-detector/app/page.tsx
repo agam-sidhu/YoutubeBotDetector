@@ -38,7 +38,8 @@ export default function Home() {
       setError(null)
 
       try {
-        const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`)
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+        const response = await fetch(`${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`)
 
         if (!response.ok) {
           throw new Error("Failed to search videos")
@@ -63,8 +64,6 @@ export default function Home() {
     <main className="min-h-screen p-4 md:p-8 bg-gray-50">
       <div className="max-w-7xl mx-auto space-y-8">
         <div className="text-center space-y-2 py-6">
-          <h1 className="text-3xl md:text-4xl font-bold">YouTube Comment Bot Detector</h1>
-          <p className="text-gray-500">Analyze YouTube comments with AI models to detect bot activity</p>
         </div>
 
         {!query && !loading && (
@@ -76,17 +75,7 @@ export default function Home() {
                 Our platform uses three AI models (CNN, RNN, and BERT) to analyze YouTube comments and identify
                 potential bot activity.
               </p>
-              <div className="flex flex-wrap justify-center gap-4">
-                <div className="flex items-center bg-white p-3 rounded-lg shadow-sm">
-                  <div className="h-8 w-8 rounded-full bg-green-100 flex items-center justify-center mr-3">
-                    <Bot className="h-4 w-4 text-green-600" />
-                  </div>
-                  <div className="text-left">
-                    <h3 className="font-medium">Bot Detection</h3>
-                    <p className="text-sm text-gray-500">Identify automated comments</p>
-                  </div>
-                </div>
-              </div>
+
             </div>
           </div>
         )}

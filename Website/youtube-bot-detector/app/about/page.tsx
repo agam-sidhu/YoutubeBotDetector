@@ -30,7 +30,7 @@ export default function AboutPage() {
             bots or humans.
           </p>
 
-          <h2 className="text-xl font-semibold mt-6 mb-3">Dataset Parameters:</h2>
+          {/* <h2 className="text-xl font-semibold mt-6 mb-3">Dataset Parameters:</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>Comment ID</li>
             <li>Commenter Username</li>
@@ -38,7 +38,7 @@ export default function AboutPage() {
             <li>Date</li>
             <li>Video Name</li>
             <li>Label (Used only for validation)</li>
-          </ul>
+          </ul> */}
         </div>
       </div>
 
@@ -77,7 +77,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="bg-white rounded-lg shadow-sm p-6">
+      {/* <div className="bg-white rounded-lg shadow-sm p-6">
         <h2 className="text-xl font-semibold mb-4">Flask Integration</h2>
         <p className="mb-4">
           Our platform is designed to integrate with a Flask backend for more advanced AI processing. The Flask backend
@@ -97,7 +97,7 @@ export default function AboutPage() {
             seamless data exchange and processing.
           </p>
         </div>
-      </div>
+      </div> */}
     </div>
   )
 }

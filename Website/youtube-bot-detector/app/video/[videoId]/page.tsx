@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import React, { useState, useEffect } from "react"
 import { VideoPlayer } from "@/components/video-player"
 import { CommentsList } from "@/components/comments-list"
 import { BotAnalyticsGraph } from "@/components/bot-analytics-graph"
@@ -23,25 +23,29 @@ interface VideoDetails {
 }
 
 export default function VideoPage({ params }: VideoPageProps) {
-  const { videoId } = params
+  // Next.js 15+: params is a Promise, must unwrap with React.use
+  const { videoId } = React.use(params) as { videoId: string };
   const [videoDetails, setVideoDetails] = useState<VideoDetails | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
+  const [formattedDate, setFormattedDate] = useState<string>("");
 
   useEffect(() => {
+    setError(null); // Clear error when videoId changes or component mounts
     const fetchVideoDetails = async () => {
       setLoading(true)
       setError(null)
 
       try {
-        const response = await fetch(`/api/video?videoId=${videoId}`)
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+        const response = await fetch(`${FLASK_BASE_URL}/api/video?videoId=${videoId}`);
 
         if (!response.ok) {
-          throw new Error("Failed to fetch video details")
+          throw new Error("Failed to fetch video details");
         }
 
-        const data = await response.json()
-        setVideoDetails(data.videoDetails)
+        const data = await response.json();
+        setVideoDetails(data.videoDetails);
       } catch (err) {
         setError("Error loading video details. Please try again.")
         console.error(err)
@@ -52,6 +56,14 @@ export default function VideoPage({ params }: VideoPageProps) {
 
     fetchVideoDetails()
   }, [videoId])
+
+  useEffect(() => {
+    if (videoDetails?.publishedAt) {
+      setFormattedDate(new Date(videoDetails.publishedAt).toLocaleDateString());
+    } else {
+      setFormattedDate("");
+    }
+  }, [videoDetails?.publishedAt]);
 
   return (
     <main className="min-h-screen p-4 md:p-8 bg-gray-50">
@@ -85,7 +97,7 @@ export default function VideoPage({ params }: VideoPageProps) {
                   </div>
 
                   <div className="flex items-center gap-1 text-sm text-gray-500">
-                    <span>📅 {new Date(videoDetails?.publishedAt || "").toLocaleDateString()}</span>
+                    <span>📅 {formattedDate}</span>
                   </div>
                 </div>
               </div>

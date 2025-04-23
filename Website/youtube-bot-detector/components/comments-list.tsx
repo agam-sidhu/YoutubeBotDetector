@@ -55,19 +55,21 @@ export function CommentsList({ videoId }: CommentsListProps) {
       setError(null)
 
       try {
-        const response = await fetch(`/api/comments?videoId=${videoId}`)
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+    const response = await fetch(`${FLASK_BASE_URL}/api/comments?videoId=${videoId}`)
 
         if (!response.ok) {
           throw new Error("Failed to fetch comments")
         }
 
         const data = await response.json()
-        setComments(data.comments || [])
-        setFilteredComments(data.comments || [])
+        const commentsArr: Comment[] = Array.isArray(data.comments) ? data.comments : [];
+        setComments(commentsArr)
+        setFilteredComments(commentsArr)
 
         // Calculate stats - a comment is considered a bot if at least 2 models say so
-        const total = data.comments.length
-        const bots = data.comments.filter((c: Comment) => {
+        const total = commentsArr.length
+        const bots = commentsArr.filter((c: Comment) => {
           const botVotes = [
             c.modelResults.cnnModel.isBot,
             c.modelResults.rnnModel.isBot,

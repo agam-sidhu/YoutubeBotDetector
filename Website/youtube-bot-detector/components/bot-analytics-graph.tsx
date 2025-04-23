@@ -47,7 +47,8 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
       setError(null)
 
       try {
-        const response = await fetch(`/api/analytics?videoId=${videoId}`)
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+    const response = await fetch(`${FLASK_BASE_URL}/api/analytics?videoId=${videoId}`)
 
         if (!response.ok) {
           throw new Error("Failed to fetch analytics data")
@@ -130,7 +131,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
               </ChartContainer>
 
               <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
-                {analyticsData.map((model, index) => (
+                {(Array.isArray(analyticsData) ? analyticsData : []).map((model, index) => (
                   <div key={index} className="bg-gray-50 p-3 rounded-lg">
                     <h3 className="font-medium text-gray-800">{model.name}</h3>
                     <div className="mt-2 flex justify-between">
@@ -170,7 +171,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
                       dataKey="value"
                       label={({ name, percent }) => `${name}: ${(percent * 100).toFixed(0)}%`}
                     >
-                      {agreementData.map((entry, index) => (
+                      {(Array.isArray(agreementData) ? agreementData : []).map((entry, index) => (
                         <Cell key={`cell-${index}`} fill={entry.color} />
                       ))}
                     </Pie>
@@ -180,7 +181,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
               </div>
 
               <div className="mt-4 grid grid-cols-2 md:grid-cols-5 gap-2">
-                {agreementData.map((item, index) => (
+                {(Array.isArray(agreementData) ? agreementData : []).map((item, index) => (
                   <div key={index} className="flex items-center">
                     <div className="h-3 w-3 rounded-full mr-2" style={{ backgroundColor: item.color }}></div>
                     <span className="text-xs">{item.name}</span>
