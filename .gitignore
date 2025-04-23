@@ -7,3 +7,4 @@
 myenv
 myenv/
 myenv/*
+./Website/best_model.pth
