@@ -164,34 +164,33 @@ if __name__ == "__main__":
             total += labels.size(0)
 
         accuracy = correct / total
-        if accuracy > best_accuracy:
-            best_accuracy = accuracy
-            torch.save(model.state_dict(), 'best_CNN_model.pth')
-
         accuracy_per_epoch.append(100 * accuracy)
         print(f'Epoch {epoch + 1}, Loss: {total_loss / len(train_data_loader)}, Accuracy: {accuracy:.4f}')
+
+        # Evaluate the model
+        model.eval()
+        test_correct = 0
+        test_total = 0
+
+        with torch.no_grad():
+            for batch in test_data_loader:
+                text = batch['text'].to(device)
+                labels = batch['label'].to(device)
+
+                outputs = model(text)
+                _, predicted = torch.max(outputs, dim=1)
+                test_correct += (predicted == labels).sum().item()
+                test_total += labels.size(0)
+
+        test_accuracy = test_correct / test_total
+        if test_accuracy > best_accuracy:
+            best_accuracy = test_accuracy
+            torch.save(model.state_dict(), 'best_CNN_model.pth')
+        print(f'Test Accuracy: {test_accuracy:.4f}')
 
     # Load the best model
     print(f'Best Accuracy: {best_accuracy:.4f}')
     model.load_state_dict(torch.load('best_CNN_model.pth'))
-
-    # Evaluate the model
-    model.eval()
-    test_correct = 0
-    test_total = 0
-
-    with torch.no_grad():
-        for batch in test_data_loader:
-            text = batch['text'].to(device)
-            labels = batch['label'].to(device)
-
-            outputs = model(text)
-            _, predicted = torch.max(outputs, dim=1)
-            test_correct += (predicted == labels).sum().item()
-            test_total += labels.size(0)
-
-    test_accuracy = test_correct / test_total
-    print(f'Test Accuracy: {test_accuracy:.4f}')
 
     # Try the real comments dataset.
     real_correct = 0
