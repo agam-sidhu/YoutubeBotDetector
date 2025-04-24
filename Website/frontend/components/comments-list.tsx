@@ -210,92 +210,98 @@ export function CommentsList({ videoId }: CommentsListProps) {
       {/* Render all comments with detailed model-wise bot/human status using badges and tooltips */}
       <div className="divide-y">
         {comments.map((comment) => (
-          <div key={comment.id} className="py-4 flex flex-col md:flex-row md:items-center gap-4">
-            <div className="flex-1">
-              <div className="font-semibold">{comment.snippet?.topLevelComment?.snippet?.authorDisplayName}</div>
-              <div>{comment.snippet?.topLevelComment?.snippet?.textDisplay}</div>
-            </div>
-            <div className="flex flex-col md:flex-row md:items-center gap-2 min-w-[220px]">
-              {/* CNN */}
-              {comment.modelResults?.cnnModel && (
-                <TooltipProvider>
-                  <Tooltip>
-                    <TooltipTrigger asChild>
-                      <Badge
-                        variant={comment.modelResults.cnnModel.isBot ? "destructive" : "default"}
-                        className={`text-xs flex items-center gap-1 ${comment.modelResults.cnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
-                      >
-                        {comment.modelResults.cnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} CNN
-                      </Badge>
-                    </TooltipTrigger>
-                    <TooltipContent>
-                      {comment.modelResults.cnnModel.isBot ? (
-                        <p>
-                          <strong>Bot</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
-                          Reason: {comment.modelResults.cnnModel.reason}
-                        </p>
-                      ) : (
-                        <p>
-                          <strong>Human</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
-                          Reason: {comment.modelResults.cnnModel.reason}
-                        </p>
-                      )}
-                    </TooltipContent>
-                  </Tooltip>
-                </TooltipProvider>
-              )}
-              {/* RNN */}
-              <TooltipProvider>
-                <Tooltip>
-                  <TooltipTrigger asChild>
-                    <Badge
-                      variant={comment.modelResults.rnnModel.isBot ? "destructive" : "default"}
-                      className={`text-xs flex items-center gap-1 ${comment.modelResults.rnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
-                    >
-                      {comment.modelResults.rnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} RNN
-                    </Badge>
-                  </TooltipTrigger>
-                  <TooltipContent>
-                    {comment.modelResults.rnnModel.isBot ? (
-                      <p>
-                        <strong>Bot</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
-                        Reason: {comment.modelResults.rnnModel.reason}
-                      </p>
-                    ) : (
-                      <p>
-                        <strong>Human</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
-                        Reason: {comment.modelResults.rnnModel.reason}
-                      </p>
-                    )}
-                  </TooltipContent>
-                </Tooltip>
-              </TooltipProvider>
-              {/* BERT */}
-              <TooltipProvider>
-                <Tooltip>
-                  <TooltipTrigger asChild>
-                    <Badge
-                      variant={comment.modelResults.bertModel.isBot ? "destructive" : "default"}
-                      className={`text-xs flex items-center gap-1 ${comment.modelResults.bertModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
-                    >
-                      {comment.modelResults.bertModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} BERT
-                    </Badge>
-                  </TooltipTrigger>
-                  <TooltipContent>
-                    {comment.modelResults.bertModel.isBot ? (
-                      <p>
-                        <strong>Bot</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
-                        Reason: {comment.modelResults.bertModel.reason}
-                      </p>
-                    ) : (
-                      <p>
-                        <strong>Human</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
-                        Reason: {comment.modelResults.bertModel.reason}
-                      </p>
-                    )}
-                  </TooltipContent>
-                </Tooltip>
-              </TooltipProvider>
+          <div key={comment.id} className="py-4">
+            <div className="font-semibold">{comment.snippet?.topLevelComment?.snippet?.authorDisplayName}</div>
+            <div>{comment.snippet?.topLevelComment?.snippet?.textDisplay}</div>
+            {/* Model predictions below comment */}
+            <div className="mt-2">
+              <span className="text-xs text-gray-500">Model predictions:</span>
+              <div className="flex flex-row gap-2 mt-1">
+                {/* CNN */}
+                {comment.modelResults?.cnnModel && (
+                  <TooltipProvider>
+                    <Tooltip>
+                      <TooltipTrigger asChild>
+                        <Badge
+                          variant={comment.modelResults.cnnModel.isBot ? "destructive" : "default"}
+                          className={`text-xs flex items-center gap-1 ${comment.modelResults.cnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                        >
+                          {comment.modelResults.cnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} CNN
+                        </Badge>
+                      </TooltipTrigger>
+                      <TooltipContent>
+                        {comment.modelResults.cnnModel.isBot ? (
+                          <p>
+                            <strong>Bot</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.cnnModel.reason}
+                          </p>
+                        ) : (
+                          <p>
+                            <strong>Human</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.cnnModel.reason}
+                          </p>
+                        )}
+                      </TooltipContent>
+                    </Tooltip>
+                  </TooltipProvider>
+                )}
+                {/* RNN */}
+                {comment.modelResults?.rnnModel && (
+                  <TooltipProvider>
+                    <Tooltip>
+                      <TooltipTrigger asChild>
+                        <Badge
+                          variant={comment.modelResults.rnnModel.isBot ? "destructive" : "default"}
+                          className={`text-xs flex items-center gap-1 ${comment.modelResults.rnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                        >
+                          {comment.modelResults.rnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} RNN
+                        </Badge>
+                      </TooltipTrigger>
+                      <TooltipContent>
+                        {comment.modelResults.rnnModel.isBot ? (
+                          <p>
+                            <strong>Bot</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.rnnModel.reason}
+                          </p>
+                        ) : (
+                          <p>
+                            <strong>Human</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.rnnModel.reason}
+                          </p>
+                        )}
+                      </TooltipContent>
+                    </Tooltip>
+                  </TooltipProvider>
+                )}
+                {/* BERT */}
+                {comment.modelResults?.bertModel && (
+                  <TooltipProvider>
+                    <Tooltip>
+                      <TooltipTrigger asChild>
+                        <Badge
+                          variant={comment.modelResults.bertModel.isBot ? "destructive" : "default"}
+                          className={`text-xs flex items-center gap-1 ${comment.modelResults.bertModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                        >
+                          {comment.modelResults.bertModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} BERT
+                        </Badge>
+                      </TooltipTrigger>
+                      <TooltipContent>
+                        {comment.modelResults.bertModel.isBot ? (
+                          <p>
+                            <strong>Bot</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.bertModel.reason}
+                          </p>
+                        ) : (
+                          <p>
+                            <strong>Human</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
+                            Reason: {comment.modelResults.bertModel.reason}
+                          </p>
+                        )}
+                      </TooltipContent>
+                    </Tooltip>
+                  </TooltipProvider>
+                )}
+              </div>
             </div>
           </div>
         ))}

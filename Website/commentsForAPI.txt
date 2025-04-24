@@ -289,9 +289,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "OG talking in this one for sure \ud83d\udc8e",
-    "like_count": 1,
-    "published_at": 1744388978.0,
+    "text": "This needs to be behind a paywall \ud83d\ude02\ud83d\ude02 Women are thirsty!!! Most these guys making it way harder than it is.",
+    "like_count": 8,
+    "published_at": 1743868463.0,
     "viewer_rating": 0,
     "has_link": 0
 }
@@ -299,9 +299,9 @@
 --- NEW COMMENT ---
 
 {
-    "text": "This needs to be behind a paywall \ud83d\ude02\ud83d\ude02 Women are thirsty!!! Most these guys making it way harder than it is.",
-    "like_count": 8,
-    "published_at": 1743868463.0,
+    "text": "OG talking in this one for sure \ud83d\udc8e",
+    "like_count": 1,
+    "published_at": 1744388978.0,
     "viewer_rating": 0,
     "has_link": 0
 }
