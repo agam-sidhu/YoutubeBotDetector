@@ -124,20 +124,79 @@ def analyze():
     if cached:
         return jsonify(cached)
 
-    # Run the model if not cached
-    if model_type == "cnn":
-        result = run_cnn_inference_on_video(video_id)
-    elif model_type == "rnn":
-        result = run_rnn_inference_on_video(video_id)
+    # If 'all', run all models and aggregate per-comment predictions
+    if model_type == "all":
+        # Only aggregate RNN and BERT results (skip CNN)
+        rnn_result = run_rnn_inference_on_video(video_id)
+        bert_result = run_bert(video_id)
+
+        comments = []
+        try:
+            rnn_comments = rnn_result.get('comments', [])
+            bert_comments = bert_result.get('comments', [])
+            # Use RNN as base, fallback to BERT if empty
+            base_comments = rnn_comments if rnn_comments else bert_comments
+            for i, base_comment in enumerate(base_comments):
+                comment_obj = {
+                    'id': base_comment.get('id', str(i)),
+                    'text': base_comment.get('text', ''),
+                    'modelResults': {
+                        'rnnModel': rnn_comments[i]['modelResults']['rnnModel'] if i < len(rnn_comments) and 'modelResults' in rnn_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''},
+                        'bertModel': bert_comments[i]['modelResults']['bertModel'] if i < len(bert_comments) and 'modelResults' in bert_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''}
+                    }
+                }
+                comment_obj['snippet'] = base_comment.get('snippet', None)
+                comments.append(comment_obj)
+        except Exception as e:
+            print(f"Error aggregating model results: {e}")
+            comments = []
+        # Compose summary from both models
+        total = len(comments)
+        bots = sum([
+            1 for c in comments if sum([
+                c['modelResults']['rnnModel']['isBot'],
+                c['modelResults']['bertModel']['isBot']
+            ]) >= 1  # Mark as bot if either model says so
+        ])
+        humans = total - bots
+        result = {
+            'comments': comments,
+            'total': total,
+            'bots': bots,
+            'humans': humans,
+            'label_plot': bert_result.get('label_plot'),
+            'conf_matrix_plot': bert_result.get('conf_matrix_plot'),
+            'video_title': bert_result.get('video_title', '')
+        }
     else:
-        result = run_bert(video_id)
+        # Single model: inject per-comment predictions
+        # model_func = {'cnn': run_cnn_inference_on_video, 'rnn': run_rnn_inference_on_video, 'bert': run_bert}.get(model_type, run_bert)
+        # model_result = model_func(video_id)
+        # If CNN is requested, return error (or fallback to BERT)
+        if model_type == 'cnn':
+            return jsonify({'error': 'CNN model is temporarily unavailable due to missing vocabulary. Please use BERT or RNN.'}), 400
+        model_func = {'rnn': run_rnn_inference_on_video, 'bert': run_bert}.get(model_type, run_bert)
+        model_result = model_func(video_id)
+        comments = model_result.get('comments', [])
+        # Compose stats
+        total = len(comments)
+        bots = sum([c['modelResults'][f'{model_type}Model']['isBot'] for c in comments])
+        humans = total - bots
+        result = {
+            'comments': comments,
+            'total': total,
+            'bots': bots,
+            'humans': humans,
+            'label_plot': model_result.get('label_plot'),
+            'conf_matrix_plot': model_result.get('conf_matrix_plot'),
+            'video_title': model_result.get('video_title', '')
+        }
 
-    if isinstance(result, dict) and result.get("error"):
+    if isinstance(result, dict) and result.get('error'):
         return jsonify(result), 400
-
-    # Cache the result
     cache_result(video_id, model_type, result)
     return jsonify(result)
+
 
 if __name__ == "__main__":
     app.run(debug=True, port=5001)

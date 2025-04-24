@@ -56,24 +56,34 @@ export function CommentsList({ videoId }: CommentsListProps) {
 
       try {
         const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
-    const response = await fetch(`${FLASK_BASE_URL}/api/comments?videoId=${videoId}`)
+    const response = await fetch(`${FLASK_BASE_URL}/analyze`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: `https://www.youtube.com/watch?v=${videoId}`, model: 'all' }),
+    });
 
-        if (!response.ok) {
-          throw new Error("Failed to fetch comments")
-        }
+    if (!response.ok) {
+      throw new Error('Failed to fetch comments');
+    }
 
-        const data = await response.json()
-        console.log('API Response:', data); // Debug log
-        
-        // Check different possible structures of the response
-        let commentsArr: Comment[] = [];
-        if (Array.isArray(data)) {
-          commentsArr = data;
-        } else if (data.items && Array.isArray(data.items)) {
-          commentsArr = data.items;
-        } else if (data.comments && Array.isArray(data.comments)) {
-          commentsArr = data.comments;
-        }
+    const data = await response.json();
+    console.log('API Response:', data); // Debug log
+
+    // Check for backend error and surface it
+    if (data.error) {
+      setError(data.error);
+      setComments([]);
+      setLoading(false);
+      return;
+    }
+
+    // Parse enriched comments from the /analyze response
+    let commentsArr: Comment[] = [];
+    if (Array.isArray(data.comments)) {
+      commentsArr = data.comments;
+    } else if (Array.isArray(data)) {
+      commentsArr = data;
+    }
         
         // Process comments to ensure they have the expected structure
         commentsArr = commentsArr.map(comment => {
@@ -94,9 +104,9 @@ export function CommentsList({ videoId }: CommentsListProps) {
         const total = commentsArr.length
         const bots = commentsArr.filter((c: Comment) => {
           const botVotes = [
-            c.modelResults.cnnModel.isBot,
-            c.modelResults.rnnModel.isBot,
-            c.modelResults.bertModel.isBot,
+            c.modelResults?.cnnModel?.isBot ?? false,
+            c.modelResults?.rnnModel?.isBot ?? false,
+            c.modelResults?.bertModel?.isBot ?? false,
           ].filter(Boolean).length
           return botVotes >= 2
         }).length
@@ -124,9 +134,9 @@ export function CommentsList({ videoId }: CommentsListProps) {
       setFilteredComments(
         comments.filter((comment) => {
           const botVotes = [
-            comment.modelResults.cnnModel.isBot,
-            comment.modelResults.rnnModel.isBot,
-            comment.modelResults.bertModel.isBot,
+            comment.modelResults?.cnnModel?.isBot ?? false,
+            comment.modelResults?.rnnModel?.isBot ?? false,
+            comment.modelResults?.bertModel?.isBot ?? false,
           ].filter(Boolean).length
           return botVotes >= 2
         }),
@@ -135,19 +145,19 @@ export function CommentsList({ videoId }: CommentsListProps) {
       setFilteredComments(
         comments.filter((comment) => {
           const botVotes = [
-            comment.modelResults.cnnModel.isBot,
-            comment.modelResults.rnnModel.isBot,
-            comment.modelResults.bertModel.isBot,
+            comment.modelResults?.cnnModel?.isBot ?? false,
+            comment.modelResults?.rnnModel?.isBot ?? false,
+            comment.modelResults?.bertModel?.isBot ?? false,
           ].filter(Boolean).length
           return botVotes < 2
         }),
       )
     } else if (filter === "cnn") {
-      setFilteredComments(comments.filter((comment) => comment.modelResults.cnnModel.isBot))
+      setFilteredComments(comments.filter((comment) => comment.modelResults?.cnnModel?.isBot ?? false))
     } else if (filter === "rnn") {
-      setFilteredComments(comments.filter((comment) => comment.modelResults.rnnModel.isBot))
+      setFilteredComments(comments.filter((comment) => comment.modelResults?.rnnModel?.isBot ?? false))
     } else if (filter === "bert") {
-      setFilteredComments(comments.filter((comment) => comment.modelResults.bertModel.isBot))
+      setFilteredComments(comments.filter((comment) => comment.modelResults?.bertModel?.isBot ?? false))
     }
   }, [filter, comments])
 
@@ -170,9 +180,9 @@ export function CommentsList({ videoId }: CommentsListProps) {
 
   const getBotScore = (comment: Comment) => {
     const botVotes = [
-      comment.modelResults.cnnModel.isBot,
-      comment.modelResults.rnnModel.isBot,
-      comment.modelResults.bertModel.isBot,
+      comment.modelResults?.cnnModel?.isBot ?? false,
+      comment.modelResults?.rnnModel?.isBot ?? false,
+      comment.modelResults?.bertModel?.isBot ?? false,
     ].filter(Boolean).length
     return botVotes
   }
@@ -189,185 +199,107 @@ export function CommentsList({ videoId }: CommentsListProps) {
                 <span className="text-sm">Bots: {stats.bots}</span>
               </div>
               <div className="flex items-center">
-                <div className="h-3 w-3 rounded-full bg-red-500 mr-2"></div>
-                <span className="text-sm">Humans: {stats.humans}</span>
+                {/* Model legend */}
+                <span className="text-xs ml-4">Model legend: <span className="font-bold text-green-700">Human</span> / <span className="font-bold text-red-700">Bot</span></span>
               </div>
             </div>
           </div>
-
-          <div className="flex items-center gap-2">
-            <Filter className="h-4 w-4 text-gray-500" />
-            <Select value={filter} onValueChange={setFilter}>
-              <SelectTrigger className="w-[180px]">
-                <SelectValue placeholder="Filter comments" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="all">All Comments</SelectItem>
-                <SelectItem value="bots">Likely Bots</SelectItem>
-                <SelectItem value="humans">Likely Humans</SelectItem>
-                <SelectItem value="cnn">CNN Detected</SelectItem>
-                <SelectItem value="rnn">RNN Detected</SelectItem>
-                <SelectItem value="bert">BERT Detected</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
         </div>
       </div>
 
-      <div className="space-y-4">
-        {filteredComments.map((comment) => {
-          const botScore = getBotScore(comment)
-          const isLikelyBot = botScore >= 2
-
-          return (
-            <Card key={comment.id} className={`p-4 ${isLikelyBot ? "bot-indicator" : "human-indicator"}`}>
-              <div className="flex gap-4">
-                <Avatar className="h-10 w-10">
-                  <AvatarImage
-                    src={comment.snippet.topLevelComment.snippet.authorProfileImageUrl || "/placeholder.svg"}
-                  />
-                  <AvatarFallback>{comment.snippet.topLevelComment.snippet.authorDisplayName.charAt(0)}</AvatarFallback>
-                </Avatar>
-
-                <div className="flex-1">
-                  <div className="flex items-center gap-2">
-                    <span className="font-medium">{comment.snippet.topLevelComment.snippet.authorDisplayName}</span>
-                    <span className="text-xs text-gray-500">
-                      {new Date(comment.snippet.topLevelComment.snippet.publishedAt).toLocaleDateString()}
-                    </span>
-
-                    {isLikelyBot && (
-                      <Badge variant="outline" className="bg-green-100 text-green-800 border-green-200 ml-auto">
-                        <Bot className="h-3 w-3 mr-1" /> Likely Bot
+      {/* Render all comments with detailed model-wise bot/human status using badges and tooltips */}
+      <div className="divide-y">
+        {comments.map((comment) => (
+          <div key={comment.id} className="py-4 flex flex-col md:flex-row md:items-center gap-4">
+            <div className="flex-1">
+              <div className="font-semibold">{comment.snippet?.topLevelComment?.snippet?.authorDisplayName}</div>
+              <div>{comment.snippet?.topLevelComment?.snippet?.textDisplay}</div>
+            </div>
+            <div className="flex flex-col md:flex-row md:items-center gap-2 min-w-[220px]">
+              {/* CNN */}
+              {comment.modelResults?.cnnModel && (
+                <TooltipProvider>
+                  <Tooltip>
+                    <TooltipTrigger asChild>
+                      <Badge
+                        variant={comment.modelResults.cnnModel.isBot ? "destructive" : "default"}
+                        className={`text-xs flex items-center gap-1 ${comment.modelResults.cnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                      >
+                        {comment.modelResults.cnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} CNN
                       </Badge>
+                    </TooltipTrigger>
+                    <TooltipContent>
+                      {comment.modelResults.cnnModel.isBot ? (
+                        <p>
+                          <strong>Bot</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
+                          Reason: {comment.modelResults.cnnModel.reason}
+                        </p>
+                      ) : (
+                        <p>
+                          <strong>Human</strong> ({comment.modelResults.cnnModel.confidence.toFixed(1)}%)<br />
+                          Reason: {comment.modelResults.cnnModel.reason}
+                        </p>
+                      )}
+                    </TooltipContent>
+                  </Tooltip>
+                </TooltipProvider>
+              )}
+              {/* RNN */}
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Badge
+                      variant={comment.modelResults.rnnModel.isBot ? "destructive" : "default"}
+                      className={`text-xs flex items-center gap-1 ${comment.modelResults.rnnModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                    >
+                      {comment.modelResults.rnnModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} RNN
+                    </Badge>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    {comment.modelResults.rnnModel.isBot ? (
+                      <p>
+                        <strong>Bot</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
+                        Reason: {comment.modelResults.rnnModel.reason}
+                      </p>
+                    ) : (
+                      <p>
+                        <strong>Human</strong> ({comment.modelResults.rnnModel.confidence.toFixed(1)}%)<br />
+                        Reason: {comment.modelResults.rnnModel.reason}
+                      </p>
                     )}
-                  </div>
-
-                  <div
-                    className="mt-2 text-sm"
-                    dangerouslySetInnerHTML={{
-                      __html: comment.snippet.topLevelComment.snippet.textDisplay,
-                    }}
-                  />
-
-                  <div className="mt-2 text-xs text-gray-500">
-                    {comment.snippet.topLevelComment.snippet.likeCount > 0 && (
-                      <span>👍 {comment.snippet.topLevelComment.snippet.likeCount}</span>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+              {/* BERT */}
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Badge
+                      variant={comment.modelResults.bertModel.isBot ? "destructive" : "default"}
+                      className={`text-xs flex items-center gap-1 ${comment.modelResults.bertModel.isBot ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"}`}
+                    >
+                      {comment.modelResults.bertModel.isBot ? <Bot className="h-3 w-3" /> : <User className="h-3 w-3" />} BERT
+                    </Badge>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    {comment.modelResults.bertModel.isBot ? (
+                      <p>
+                        <strong>Bot</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
+                        Reason: {comment.modelResults.bertModel.reason}
+                      </p>
+                    ) : (
+                      <p>
+                        <strong>Human</strong> ({comment.modelResults.bertModel.confidence.toFixed(1)}%)<br />
+                        Reason: {comment.modelResults.bertModel.reason}
+                      </p>
                     )}
-                  </div>
-
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    <TooltipProvider>
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <Badge
-                            variant={comment.modelResults.cnnModel.isBot ? "default" : "destructive"}
-                            className="text-xs"
-                          >
-                            {comment.modelResults.cnnModel.isBot ? (
-                              <span className="flex items-center">
-                                <Bot className="h-3 w-3 mr-1" /> CNN
-                              </span>
-                            ) : (
-                              <span className="flex items-center">
-                                <User className="h-3 w-3 mr-1" /> CNN
-                              </span>
-                            )}
-                          </Badge>
-                        </TooltipTrigger>
-                        <TooltipContent>
-                          {comment.modelResults.cnnModel.isBot ? (
-                            <p>
-                              Bot confidence: {comment.modelResults.cnnModel.confidence.toFixed(1)}%
-                              <br />
-                              Reason: {comment.modelResults.cnnModel.reason}
-                            </p>
-                          ) : (
-                            <p>This comment appears to be from a human user.</p>
-                          )}
-                        </TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
-
-                    <TooltipProvider>
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <Badge
-                            variant={comment.modelResults.rnnModel.isBot ? "default" : "destructive"}
-                            className="text-xs"
-                          >
-                            {comment.modelResults.rnnModel.isBot ? (
-                              <span className="flex items-center">
-                                <Bot className="h-3 w-3 mr-1" /> RNN
-                              </span>
-                            ) : (
-                              <span className="flex items-center">
-                                <User className="h-3 w-3 mr-1" /> RNN
-                              </span>
-                            )}
-                          </Badge>
-                        </TooltipTrigger>
-                        <TooltipContent>
-                          {comment.modelResults.rnnModel.isBot ? (
-                            <p>
-                              Bot confidence: {comment.modelResults.rnnModel.confidence.toFixed(1)}%
-                              <br />
-                              Reason: {comment.modelResults.rnnModel.reason}
-                            </p>
-                          ) : (
-                            <p>This comment appears to be from a human user.</p>
-                          )}
-                        </TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
-
-                    <TooltipProvider>
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <Badge
-                            variant={comment.modelResults.bertModel.isBot ? "default" : "destructive"}
-                            className="text-xs"
-                          >
-                            {comment.modelResults.bertModel.isBot ? (
-                              <span className="flex items-center">
-                                <Bot className="h-3 w-3 mr-1" /> BERT
-                              </span>
-                            ) : (
-                              <span className="flex items-center">
-                                <User className="h-3 w-3 mr-1" /> BERT
-                              </span>
-                            )}
-                          </Badge>
-                        </TooltipTrigger>
-                        <TooltipContent>
-                          {comment.modelResults.bertModel.isBot ? (
-                            <p>
-                              Bot confidence: {comment.modelResults.bertModel.confidence.toFixed(1)}%
-                              <br />
-                              Reason: {comment.modelResults.bertModel.reason}
-                            </p>
-                          ) : (
-                            <p>This comment appears to be from a human user.</p>
-                          )}
-                        </TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
-                  </div>
-                </div>
-              </div>
-            </Card>
-          )
-        })}
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+            </div>
+          </div>
+        ))}
       </div>
-
-      {filteredComments.length === 0 && (
-        <div className="text-center py-10 bg-white rounded-lg shadow-sm">
-          <p className="text-gray-500">No comments match the current filter.</p>
-          <Button variant="outline" className="mt-4" onClick={() => setFilter("all")}>
-            Show all comments
-          </Button>
-        </div>
-      )}
     </div>
-  )
+  );
 }

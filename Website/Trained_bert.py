@@ -243,11 +243,29 @@ def run_inference_on_video(video_id, max_results=5000):
         conf_matrix_base64 = save_plot_to_base64(fig2)
         plt.close(fig2)
 
+    # Build enriched comments array
+    comments = []
+    for idx, row in new_comments_df.iterrows():
+        comment_obj = {
+            'id': str(idx),
+            'text': row.get('text', ''),
+            'modelResults': {
+                'bertModel': {
+                    'isBot': bool(row['predicted_label']),
+                    'confidence': 1.0,  # Placeholder, update if you have probability
+                    'reason': ''  # Optionally add explanation if available
+                }
+            },
+            'snippet': row.get('snippet', None)
+        }
+        comments.append(comment_obj)
+
     return {
         "video_title": video_title,
         "total": int(len(new_comments_df)),
         "non_bots": int(label_counts.get(0, 0)),
         "bots": int(label_counts.get(1, 0)),
         "label_plot": label_dist_base64,
-        "conf_matrix_plot": conf_matrix_base64
+        "conf_matrix_plot": conf_matrix_base64,
+        "comments": comments
     }
