@@ -163,7 +163,7 @@ def analyze():
             'comments': comments,
             'total': total,
             'bots': bots,
-            'humans': humans,
+            'non_bots': humans,
             'label_plot': bert_result.get('label_plot'),
             'conf_matrix_plot': bert_result.get('conf_matrix_plot'),
             'video_title': bert_result.get('video_title', '')
@@ -186,7 +186,7 @@ def analyze():
             'comments': comments,
             'total': total,
             'bots': bots,
-            'humans': humans,
+            'non_bots': humans,
             'label_plot': model_result.get('label_plot'),
             'conf_matrix_plot': model_result.get('conf_matrix_plot'),
             'video_title': model_result.get('video_title', '')

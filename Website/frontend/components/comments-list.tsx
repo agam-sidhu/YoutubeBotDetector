@@ -44,7 +44,7 @@ export function CommentsList({ videoId }: CommentsListProps) {
   const [filteredComments, setFilteredComments] = useState<Comment[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const [stats, setStats] = useState({ total: 0, bots: 0, humans: 0 })
+  const [stats, setStats] = useState({ total: 0, bots: 0, non_bots: 0 })
   const [filter, setFilter] = useState("all")
 
   useEffect(() => {
@@ -114,7 +114,7 @@ export function CommentsList({ videoId }: CommentsListProps) {
         setStats({
           total,
           bots,
-          humans: total - bots,
+          non_bots: total - bots,
         })
       } catch (err) {
         setError("Error loading comments. Please try again.")

@@ -27,7 +27,7 @@ interface BotAnalyticsGraphProps {
 interface AnalyticsData {
   name: string
   bots: number
-  humans: number
+  non_bots: number
 }
 
 interface AgreementData {
@@ -63,6 +63,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
           throw new Error("Failed to fetch analytics data");
         }
         const data = await response.json();
+        console.log(data)
         setVideoTitle(data.video_title || "");
         setTotal(data.total || 0);
         setBots(data.bots || 0);
@@ -115,7 +116,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
                   <div className="flex flex-wrap gap-4 mt-2">
                     <span className="bg-gray-100 rounded px-3 py-1 text-sm">Total Comments: {total}</span>
                     <span className="bg-green-100 rounded px-3 py-1 text-sm text-green-800">Bot Comments: {bots}</span>
-                    <span className="bg-blue-100 rounded px-3 py-1 text-sm text-blue-800">Non-Bot Comments: {nonBots}</span>
+                    <span className="bg-blue-100 rounded px-3 py-1 text-sm text-blue-800">Human Comments: {nonBots}</span>
                   </div>
                 </div>
               )}
