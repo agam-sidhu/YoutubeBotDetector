@@ -9,8 +9,10 @@ from sklearn.preprocessing import StandardScaler
 from dotenv import load_dotenv
 from Model_bert import BERTWithMetadata
 from datetime import datetime, timezone
-import googleapiclient.discovery
+import requests
 from tqdm import tqdm
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pickle
@@ -21,10 +23,17 @@ from io import BytesIO
 load_dotenv()
 API_SERVICE_NAME = "youtube"
 API_VERSION = "v3"
-YOUTUBE_API_KEY = os.getenv("API-KEY")  # or set directly: "YOUR_YOUTUBE_API_KEY"
+YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")  # or set directly: "YOUR_YOUTUBE_API_KEY"
+if not YOUTUBE_API_KEY:
+    print("WARNING: YOUTUBE_API_KEY is not set or is empty.")
 
-# Build YouTube API client.
-youtube = googleapiclient.discovery.build(API_SERVICE_NAME, API_VERSION, developerKey="AIzaSyAiPecVj0SD41x480zXT-nTVSVtm3RY8rs")
+# Helper for YouTube API requests
+def youtube_api_request(endpoint, params):
+    base_url = f"https://www.googleapis.com/youtube/v3/{endpoint}"
+    params["key"] = YOUTUBE_API_KEY
+    resp = requests.get(base_url, params=params)
+    resp.raise_for_status()
+    return resp.json()
 
 # Load the saved model.
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -87,7 +96,7 @@ def fetch_api_comments(video_id, max_results=5000):
 
     while len(comments) < max_results:
         current_max = min(100, max_results - len(comments))
-        request_params = {
+        params = {
             "part": "snippet",
             "videoId": video_id,
             "textFormat": "plainText",
@@ -95,10 +104,12 @@ def fetch_api_comments(video_id, max_results=5000):
             "order": "relevance"
         }
         if nextPageToken:
-            request_params["pageToken"] = nextPageToken
-
-        request = youtube.commentThreads().list(**request_params)
-        response = request.execute()
+            params["pageToken"] = nextPageToken
+        try:
+            response = youtube_api_request("commentThreads", params)
+        except Exception as e:
+            print(f"Error fetching comments: {e}")
+            break
 
         for item in tqdm(response.get("items", []), desc="Fetching API Comments", leave=False):
             # Top-level comment
@@ -109,29 +120,33 @@ def fetch_api_comments(video_id, max_results=5000):
             if item['snippet'].get('totalReplyCount', 0) > 0:
                 parent_id = item['snippet']['topLevelComment']['id']
                 reply_next_page_token = None
-
                 while True:
-                    reply_request = youtube.comments().list(
-                        part="snippet",
-                        parentId=parent_id,
-                        maxResults=100,
-                        pageToken=reply_next_page_token
-                    )
-                    reply_response = reply_request.execute()
-                    
-                    for reply_item in reply_response.get("items", []):
-                        reply_snippet = reply_item['snippet']
+                    reply_params = {
+                        "part": "snippet",
+                        "parentId": parent_id,
+                        "maxResults": 100
+                    }
+                    if reply_next_page_token:
+                        reply_params["pageToken"] = reply_next_page_token
+                    try:
+                        reply_response = youtube_api_request("comments", reply_params)
+                    except Exception as e:
+                        print(f"Error fetching replies: {e}")
+                        break
+                    for reply in reply_response.get("items", []):
+                        reply_snippet = reply['snippet']
                         process_comment(reply_snippet, comments, valid_file, excluded_file)
-
                     reply_next_page_token = reply_response.get("nextPageToken")
                     if not reply_next_page_token:
                         break
-
-        valid_file.close()
-        excluded_file.close()
-        print(f"Valid comments logged to {valid_log_filename}")
-        print(f"Excluded comments logged to {excluded_log_filename}")
-        return pd.DataFrame(comments)
+        nextPageToken = response.get("nextPageToken")
+        if not nextPageToken:
+            break
+    valid_file.close()
+    excluded_file.close()
+    print(f"Valid comments logged to {valid_log_filename}")
+    print(f"Excluded comments logged to {excluded_log_filename}")
+    return pd.DataFrame(comments)
 
 
 def save_plot_to_base64(fig):
@@ -143,16 +158,27 @@ def save_plot_to_base64(fig):
     return img_base64
 
 # Specify the video ID for inference.
-def run_inference_on_video(video_id, max_results= 5000):
+def run_inference_on_video(video_id, max_results=5000):
     # Get video title
-    video_response = youtube.videos().list(part="snippet", id=video_id).execute()
-    video_title = video_response['items'][0]['snippet']['title'] if video_response['items'] else "Unknown Title"
+    try:
+        video_response = youtube_api_request("videos", {"part": "snippet", "id": video_id})
+        items = video_response.get('items', [])
+        video_title = items[0]['snippet']['title'] if items else "Unknown Title"
+    except Exception as e:
+        print(f"Error fetching video info: {e}")
+        video_title = "Unknown Title"
 
     new_comments_df = fetch_api_comments(video_id, max_results)
     print("Fetched new comments:", new_comments_df.shape[0])
 
     # Metadata preprocessing
     meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
+    # Error handling for empty DataFrame or missing columns
+    if new_comments_df.empty or not all(col in new_comments_df.columns for col in meta_features):
+        print("No comments fetched or missing expected columns. Returning error.")
+        return {
+            "error": "No comments fetched or missing expected columns. Check YouTube API key, quota, or video availability."
+        }
     meta_data = new_comments_df[meta_features]
     meta_scaled = scaler.transform(meta_data)
     meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)

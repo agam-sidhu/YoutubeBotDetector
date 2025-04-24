@@ -1,0 +1,2740 @@
+{
+    "text": "I think this should be done respecting the privacy of the person.",
+    "like_count": 61,
+    "published_at": 1743889352.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I mean they are a third world country so I don\u2019t think they could",
+    "like_count": 3,
+    "published_at": 1744507092.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@Joshhellman24 whatever we are atleast we know our genders",
+    "like_count": 0,
+    "published_at": 1745129951.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Yes",
+    "like_count": 0,
+    "published_at": 1745265210.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "For those who are wondering he checking for inguinal hernia for those recruits. Most militaries check for this.",
+    "like_count": 215,
+    "published_at": 1736402010.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1739616463.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1739616519.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83e\udd5a\ud83e\udd0c",
+    "like_count": 0,
+    "published_at": 1739616605.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83e\udd5a\ud83e\udd0c\ud83d\ude4f",
+    "like_count": 0,
+    "published_at": 1739616752.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@AC-gu9ks oh yeh \ud83e\udd14\ud83d\ude44\ud83d\ude44",
+    "like_count": 0,
+    "published_at": 1739864712.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You don\u2019t check hernia like that man wtf",
+    "like_count": 0,
+    "published_at": 1740019756.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Y si tienen hernia, los curan, los sacan, o qu\u00e9 les hacen...?",
+    "like_count": 1,
+    "published_at": 1740071676.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude01\ud83d\ude01\ud83d\ude01\ud83e\udd2d\ud83e\udd2d\ud83e\udd2d\ud83e\udee3\ud83e\udee3\ud83d\ude01\ud83d\ude01",
+    "like_count": 1,
+    "published_at": 1740719873.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude06\ud83d\ude05\ud83d\ude01\ud83d\ude04\ud83d\ude03\ud83d\ude03\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23",
+    "like_count": 0,
+    "published_at": 1741737742.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u200b@WilliansAlexander-jmjn los hacen en manteca",
+    "like_count": 0,
+    "published_at": 1741737806.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Manteca",
+    "like_count": 1,
+    "published_at": 1741737920.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@MiguelCortez-mt6de \ud83d\ude02 jajaja, pero entonces es falso, no es hernia, no s\u00e9. Tengo dudas",
+    "like_count": 0,
+    "published_at": 1741756842.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Damn now it sounds scary",
+    "like_count": 0,
+    "published_at": 1742913664.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@GeraldiusDamascus\u00a0 Spanish please.",
+    "like_count": 0,
+    "published_at": 1742952282.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "O sino no sirven, para prestar servicio militar.",
+    "like_count": 0,
+    "published_at": 1743627334.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@luisalbertodiaz9902\u00a0aaaaaaah entiendo. Cre\u00ed que los ubicaban en otra \u00e1rea...",
+    "like_count": 0,
+    "published_at": 1743645755.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@WilliansAlexander-jm6jn No Se\u00f1or, no son aptos para la milicia.",
+    "like_count": 0,
+    "published_at": 1743647033.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@WilliansAlexander-jm6jn\u00a0 El primero Que se mueve es Gay",
+    "like_count": 2,
+    "published_at": 1743799442.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@GeraldiusDamascus\u00a0 \ud83d\ude02 jajaja. C\u00f3mo lo Sabes...?",
+    "like_count": 0,
+    "published_at": 1743822611.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05\ud83d\ude0a\ud83d\ude0a",
+    "like_count": 0,
+    "published_at": 1744641399.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The last guy had a BIG smile on his face for some reason \ud83d\ude02\ud83d\ude02",
+    "like_count": 19,
+    "published_at": 1744013261.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764sdf",
+    "like_count": 1,
+    "published_at": 1744886411.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Yep that\u2019s enough YouTube for today (deletes account, deletes YouTube, throws phone in fire, smashes phone, throws phone on highway)",
+    "like_count": 2,
+    "published_at": 1744995053.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "how did we get here",
+    "like_count": 191,
+    "published_at": 1724965678.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nobody knows",
+    "like_count": 7,
+    "published_at": 1737035833.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nah this the only time im demanding a female official infront of me",
+    "like_count": 189,
+    "published_at": 1718904254.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Lol",
+    "like_count": 9,
+    "published_at": 1734772810.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "If she is your sister then okay",
+    "like_count": 32,
+    "published_at": 1737886030.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "My favorite part \u2764\u2764\u2764",
+    "like_count": 1,
+    "published_at": 1738835099.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Khada ho jaiga bro tab toh\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1738897142.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "nice one\u200b@@Rising_india",
+    "like_count": 3,
+    "published_at": 1739622822.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I\u2019ll pass \ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1740255658.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Been in the army, can confirm this is procedure",
+    "like_count": 7,
+    "published_at": 1743544515.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\uddcd\ud83c\udffb\ud83e\udd75\ud83c\udf51<br>\ud83e\uddd6\ud83c\udffb\u200d\u2640\ufe0f\ud83e\uddcd\ud83c\udffb\u200d\u2640\ufe0f\ud83e\udd75\ud83c\udf51",
+    "like_count": 0,
+    "published_at": 1743764442.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I'm ready for the service!",
+    "like_count": 0,
+    "published_at": 1744406676.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "NAHHH BRO",
+    "like_count": 1,
+    "published_at": 1744444298.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The third guy really seemed to be enjoying it.",
+    "like_count": 0,
+    "published_at": 1744351773.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "One minute silent for dirty mind people \ud83d\udc80",
+    "like_count": 1,
+    "published_at": 1743488573.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The first one was so big lol",
+    "like_count": 4,
+    "published_at": 1743310698.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i think its for making sure these are actually men",
+    "like_count": 22,
+    "published_at": 1737646953.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "You can tell just by looking, no need for all that just to prove it \ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1744550666.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Some commonsense please. Please respect ones privacy.",
+    "like_count": 0,
+    "published_at": 1745221097.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Why is that army officer doing it?",
+    "like_count": 0,
+    "published_at": 1744732998.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Are they accepting applications",
+    "like_count": 4,
+    "published_at": 1740182224.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Can I feel \ud83d\ude0a\ud83d\ude0a",
+    "like_count": 3,
+    "published_at": 1743208820.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Sahi duty hai sabke tatte check karta hai ye bhai daily\ud83d\ude22\ud83c\udf89\ud83d\ude05",
+    "like_count": 25,
+    "published_at": 1718900801.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0924\u0947\u0930\u0947 \u092e\u0947\u0902 \u0915\u093e\u092c\u093f\u0932\u093f\u092f\u0924 \u0939\u094b \u0924\u094b \u0924\u0942 \u092d\u0940 \u091a\u0947\u0915 \u0915\u0930\u0932\u0947\u0964",
+    "like_count": 5,
+    "published_at": 1719304296.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Can someone tell me, what sickness they look for when they cough?",
+    "like_count": 11,
+    "published_at": 1738834283.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "They&#39;re not looking for a sickness they&#39;re looking for a hernia, if you&#39;re a dude just lightly  cup you&#39;re nuts in your hand, and cough, if you feel your balls move up you&#39;re good, if you don&#39;t it means you have a hernia, a hernia is basically a tear in your abdomen.",
+    "like_count": 0,
+    "published_at": 1743363453.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "The best looking lads get the longest examination \ud83e\udd14\ud83d\ude1c\ud83d\ude1c",
+    "like_count": 7,
+    "published_at": 1739480256.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Tienes raz\u00f3n, y despu\u00e9s viene el otro ex\u00e1men por la noche, \ud83d\ude02 jajaja, ya sin Ropa interior",
+    "like_count": 1,
+    "published_at": 1740071949.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd28\ud83d\ude15\ud83d\ude15\ud83d\ude15\ud83d\ude15\ud83d\ude15\ud83d\ude15\ud83d\ude15 what\u2019s the hall",
+    "like_count": 6,
+    "published_at": 1741463635.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Take the like button as the ew gross button",
+    "like_count": 1,
+    "published_at": 1742060038.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Yo quiero ese trabajo por favor \ud83d\ude0a",
+    "like_count": 18,
+    "published_at": 1719956096.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Join in army\ud83d\ude2e",
+    "like_count": 2,
+    "published_at": 1722520223.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Whaaaaaat",
+    "like_count": 2,
+    "published_at": 1725117851.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bueno, cada quien \ud83d\ude05",
+    "like_count": 1,
+    "published_at": 1727379553.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "no you do not say that on the internet there are kids watching",
+    "like_count": 0,
+    "published_at": 1733693097.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bkl \ud83d\ude05",
+    "like_count": 1,
+    "published_at": 1735295915.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0644\u062d\u0648\u0644 \u0642\u0648\u062a\u0644\u0644\u0647",
+    "like_count": 0,
+    "published_at": 1735831836.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hellfire",
+    "like_count": 0,
+    "published_at": 1737910811.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Tolong gituin dong",
+    "like_count": 1,
+    "published_at": 1743577563.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "They check alors if they are gay or not",
+    "like_count": 0,
+    "published_at": 1745152258.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\u2764\u2764\u2764Wow.wow good",
+    "like_count": 0,
+    "published_at": 1745226881.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wtf is going on no way \u2620\ufe0f",
+    "like_count": 67,
+    "published_at": 1724979998.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fr tho",
+    "like_count": 0,
+    "published_at": 1739657706.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Frrr\ud83d\udc80\ud83d\udc80\ud83d\udc80",
+    "like_count": 0,
+    "published_at": 1742978528.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\ud83d\ude0a",
+    "like_count": 0,
+    "published_at": 1745239250.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udc4d\ud83d\udc4d",
+    "like_count": 5,
+    "published_at": 1741611004.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What's the purpose and is this done in any other army?",
+    "like_count": 2,
+    "published_at": 1741454399.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "They are checking testicles",
+    "like_count": 0,
+    "published_at": 1741623877.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Indian Army",
+    "like_count": 4,
+    "published_at": 1738063586.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Man has a ball of steel",
+    "like_count": 6,
+    "published_at": 1738243601.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Any girls can be hear",
+    "like_count": 5,
+    "published_at": 1737779217.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "He will not retire from this job.\ud83d\ude05",
+    "like_count": 6,
+    "published_at": 1734686157.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "more pls",
+    "like_count": 0,
+    "published_at": 1744768753.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I want to join there",
+    "like_count": 0,
+    "published_at": 1744537973.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Kyu famous hone ke liye ye sab kr rhe oh \nBhai",
+    "like_count": 4,
+    "published_at": 1737505209.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Can you come to my house but how you going to my house is 727 Congress Street",
+    "like_count": 0,
+    "published_at": 1744836886.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Maaza aa raha hai ji bhai ji \u2764",
+    "like_count": 5,
+    "published_at": 1738638733.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Sir enjoy kar raha hai\ud83d\ude02",
+    "like_count": 5,
+    "published_at": 1738690573.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Yes sir enjoy kar rahe hain\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1739115582.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Kya matlab sir methe h \ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1741778503.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0938\u0930, \u0938\u092c \u091c\u0935\u093e\u0928 \u092c\u091a\u094d\u091a\u094b\u0902 \u0915\u093e \u091a\u0947\u0915 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948.",
+    "like_count": 0,
+    "published_at": 1741781851.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Iska bhi kaam h kya fouj m kuch?  Dhara 377 htane k side effects \ud83d\ude02",
+    "like_count": 3,
+    "published_at": 1738603831.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Thanks ex muslim sahil for saving India \ud83d\ude0a",
+    "like_count": 0,
+    "published_at": 1743682650.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "That's my job \ud83d\ude0a",
+    "like_count": 5,
+    "published_at": 1739042329.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "wtf is this\ud83d\udc80",
+    "like_count": 2,
+    "published_at": 1737953134.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83c\udff3\ufe0f\u200d\ud83c\udf08 army",
+    "like_count": 1,
+    "published_at": 1743989590.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ikr\ud83d\ude02",
+    "like_count": 1,
+    "published_at": 1744444341.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "No se para qu\u00e9 sirve eso. No tiene sentido ninguno",
+    "like_count": 0,
+    "published_at": 1744409224.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "MERA DOST PAKKA HAS DETA \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 4,
+    "published_at": 1738522484.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Kachche bhi utarwao sabke",
+    "like_count": 6,
+    "published_at": 1719527409.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Astaghfirullah Allah maaf Karen \u2620\ufe0f\ud83d\ude35",
+    "like_count": 0,
+    "published_at": 1744504208.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I bet it felt good \ud83d\ude2e\ud83d\ude2e",
+    "like_count": 7,
+    "published_at": 1738432785.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What the the heck bro",
+    "like_count": 1,
+    "published_at": 1738476037.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Vou fala para minha m\u00e3e que quero um emprego desse \ud83d\ude22",
+    "like_count": 3,
+    "published_at": 1739825081.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1740595151.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0427\u0451\u0442 \u044f\u0439\u0446\u0430 \u0437\u0430\u0431\u043e\u043b\u0435\u043b\u0438 \ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1744043278.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ye kaun sa tarika hai medical ka \nApne content ke liye",
+    "like_count": 1,
+    "published_at": 1739637029.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ye sab video kyun dal rahe ho",
+    "like_count": 0,
+    "published_at": 1739642548.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "you open the dianaral",
+    "like_count": 2,
+    "published_at": 1737998570.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "IM ON THE DARKEST WEB EVER..",
+    "like_count": 3,
+    "published_at": 1735680706.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "AYO WTF \ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\nI WILL CALL FBI",
+    "like_count": 0,
+    "published_at": 1745150417.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What is the movie name",
+    "like_count": 3,
+    "published_at": 1725149739.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@TierraMcclain-wm8fx \ud83d\udc80",
+    "like_count": 0,
+    "published_at": 1732485302.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "It&#39;s not a movie",
+    "like_count": 1,
+    "published_at": 1735453178.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Sir ji 6 caror\ud83c\udf52 se majak nhi \ud83d\ude05\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1744107388.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Vande mataram \u2764\u2764",
+    "like_count": 4,
+    "published_at": 1735835754.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Are bhai yah kya ho raha hai army ki kya hai",
+    "like_count": 0,
+    "published_at": 1743931724.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u4e09\u54e5\u771f\u68d2\uff0c\u597d\u597d\u7684\u6478\u6e05\u695a\u70b9\u8fd9\u6837\u4f60\u53ef\u4ee5\u9009\u597d\u518d\u519b\u8425\u91cc\u8c01\u6700\u9002\u5408\u548c\u4f60\u73a9\uff0c\u5370\u5ea6\u7537\u4eba\u8fde\u52a8\u7269\u90fd\u4e0d\u653e\u8fc7\u8fd8\u4f1a\u653e\u8fc7\u7537\u4eba\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1743980652.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Po lr vaid,mayawati",
+    "like_count": 0,
+    "published_at": 1744294960.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I want it",
+    "like_count": 3,
+    "published_at": 1738368808.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I am also want it.",
+    "like_count": 1,
+    "published_at": 1739115642.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Doesn't even change gloves , think of the poor bloke who is going to be the last if the litter",
+    "like_count": 1,
+    "published_at": 1740337280.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "But I mean for India, I&#39;m surprised he&#39;s even wearing gloves...",
+    "like_count": 0,
+    "published_at": 1743363509.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ye kya karate ho",
+    "like_count": 0,
+    "published_at": 1744880729.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Omg y r they doing thiss",
+    "like_count": 0,
+    "published_at": 1744563706.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Jay hind \ud83d\udc96",
+    "like_count": 0,
+    "published_at": 1742365347.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ishe kehte sahi aandh toll",
+    "like_count": 0,
+    "published_at": 1745432849.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "can i try it \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02  please",
+    "like_count": 3,
+    "published_at": 1733610569.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "4 guy facial expression \ud83d\ude05\ud83d\ude05\ud83d\ude05",
+    "like_count": 1,
+    "published_at": 1742122536.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "i want that job",
+    "like_count": 2,
+    "published_at": 1740638970.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What am i watching",
+    "like_count": 4,
+    "published_at": 1736142899.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hisar Maine yah kya chhod Diya",
+    "like_count": 0,
+    "published_at": 1743083370.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "6 karod kaa swal kahu chori naa ho gay\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1742114284.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Where we touch bad habit",
+    "like_count": 0,
+    "published_at": 1742397024.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What  your  touch  show me kerela  now  open",
+    "like_count": 0,
+    "published_at": 1743474119.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Son lindos \ud83d\udc8b\ud83d\ude3b\ud83d\ude0b\ud83d\ude0d\ud83d\ude0d",
+    "like_count": 2,
+    "published_at": 1742571402.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Itne mote Indian Army pe Q \nJay Hind \ud83c\uddee\ud83c\uddf3\ud83d\ude4f\ud83c\uddee\ud83c\uddf3",
+    "like_count": 0,
+    "published_at": 1741265506.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Why do they do that like w t heck",
+    "like_count": 2,
+    "published_at": 1732344890.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\u09ad\u09be\u0987  \u0986\u09aa\u09a8\u09be\u09b0\u09be  \u0995\u09c7\u09a8\u09cb   \u099f\u09c7\u09a8\u09cd\u09a1\u09a8  \u0995\u09b0\u09c7\u099b\u09c7\u09a8",
+    "like_count": 1,
+    "published_at": 1741505176.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I deleted the comment",
+    "like_count": 5,
+    "published_at": 1740148406.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Apko bi first entry maen esakhya ta \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1737441789.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bro that wird\ud83d\ude02\ud83d\ude05",
+    "like_count": 1,
+    "published_at": 1735533529.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I want to be this guy\u2019s",
+    "like_count": 0,
+    "published_at": 1743310954.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wtf\ud83d\uddff\ud83d\uddff",
+    "like_count": 3,
+    "published_at": 1721485498.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u098f\u0995\u099f \u099c\u09b0\u09c7 \u09a6\u09bf\u09a8 \ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00\ud83d\ude00",
+    "like_count": 0,
+    "published_at": 1742368364.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hey yo what the hell \ud83d\udc80\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\u2620\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83d\udc80",
+    "like_count": 5,
+    "published_at": 1724472338.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Can I have this job pls ?",
+    "like_count": 2,
+    "published_at": 1739336679.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Aj lowiu\u2764\u2764\u2764",
+    "like_count": 0,
+    "published_at": 1744297411.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Gegonit niya ang oten",
+    "like_count": 0,
+    "published_at": 1742549849.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Very badtamiz",
+    "like_count": 0,
+    "published_at": 1745140306.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "O soldado reaumente e lindo\ud83d\ude02",
+    "like_count": 4,
+    "published_at": 1719613385.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I want this job lol.",
+    "like_count": 2,
+    "published_at": 1739707561.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "That\u2019s way to sus bro\ud83d\udc80",
+    "like_count": 1,
+    "published_at": 1740488169.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ain&#39;t no way \ud83d\udc80",
+    "like_count": 0,
+    "published_at": 1742701276.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83c\udf89\u2764\ud83d\ude02\ud83d\ude02\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1744754590.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Pasti nanti kaget\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1743577589.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude35\u200d\ud83d\udcab\ud83e\udd79long\n\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1745292858.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude0b\ud83d\ude0b\ud83d\udd25\ud83d\udd25",
+    "like_count": 1,
+    "published_at": 1738039586.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Mere ko hsi aaai\ud83d\ude0a\ud83d\ude0a\ud83d\ude22\ud83d\ude02m to hs  dunga",
+    "like_count": 0,
+    "published_at": 1742637395.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Let's hope no evil intent...\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1738806400.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Phunni \ud83d\ude02\ud83d\ude02",
+    "like_count": 1,
+    "published_at": 1739710216.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24\ud83e\udd24",
+    "like_count": 2,
+    "published_at": 1721058514.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude22",
+    "like_count": 2,
+    "published_at": 1737795940.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What is this \u092f\u0947 \u0938\u092c \u0935\u094d\u0939\u093f\u0921\u093f\u0913 \u0915\u0930\u0928\u093e \u091c\u0930\u0941\u0930\u0940 \u0939\u0948.",
+    "like_count": 0,
+    "published_at": 1739410076.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What the",
+    "like_count": 0,
+    "published_at": 1742419101.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\u2764\ud83d\ude0a\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude2e",
+    "like_count": 1,
+    "published_at": 1739532298.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0d24\u0d3e\u0d2f\u0d4b\u0d33\u0d3f \u0d2d\u0d3e\u0d30\u0d24\u0d4d \u0d2a\u0d41\u0d31\u0d3f \u0d2e\u0d3e\u0d24\u0d3e",
+    "like_count": 0,
+    "published_at": 1739293962.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "E QO'TOQINGA",
+    "like_count": 0,
+    "published_at": 1738418622.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wow slime\ud83d\ude05\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1742298393.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wtf is happening hair\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1736288686.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05",
+    "like_count": 1,
+    "published_at": 1737888945.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Mau juga",
+    "like_count": 0,
+    "published_at": 1743577542.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd23\ud83e\udd23\ud83d\ude1d\ud83e\udd2a",
+    "like_count": 0,
+    "published_at": 1742791263.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "1 ek number wala Sabse pyara",
+    "like_count": 1,
+    "published_at": 1726040369.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02tere liye haram hai nhi pata",
+    "like_count": 0,
+    "published_at": 1741069842.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd75\ud83e\udd75\ud83e\udd75\ud83e\udd75\ud83e\udd5a\ud83e\udd5a",
+    "like_count": 1,
+    "published_at": 1722649635.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wtf?",
+    "like_count": 1,
+    "published_at": 1725151545.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "FR IM DYING I CANT",
+    "like_count": 0,
+    "published_at": 1725249839.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u200b@@CloudStrife-kf2nn medical test \ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1733493144.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "https://youtu.be/mVTLanOIm1s?si=7aYQFV1jRtc2WB8n",
+    "like_count": 1,
+    "published_at": 1739419552.0,
+    "viewer_rating": 0,
+    "has_link": 1
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Maza karo\ud83c\udf89\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1743884578.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "So I was just scrolling and..",
+    "like_count": 1,
+    "published_at": 1736368075.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What the hell\ud83d\ude43",
+    "like_count": 1,
+    "published_at": 1735030424.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Fake video",
+    "like_count": 0,
+    "published_at": 1736990523.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude22\ud83d\ude22\ud83d\ude22\ud83d\ude22\u2764\u2764\u2764\u2764\u2764\u2764\u2764",
+    "like_count": 0,
+    "published_at": 1743685741.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nice \u2764\u2764\u2764\u2764",
+    "like_count": 4,
+    "published_at": 1722234032.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hell no",
+    "like_count": 0,
+    "published_at": 1741287052.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bruh\ud83d\udc80 printdapat ngeri",
+    "like_count": 0,
+    "published_at": 1736154971.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udc4c\ud83d\ude09\ud83d\udc4c\ud83d\ude0a",
+    "like_count": 0,
+    "published_at": 1744548046.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83d\ude1d\ud83e\udd2a\ud83d\ude07",
+    "like_count": 0,
+    "published_at": 1742742951.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "WTF",
+    "like_count": 1,
+    "published_at": 1734883989.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83e\udd23\ud83e\udd23\ud83c\udde7\ud83c\udde9\ud83c\udde7\ud83c\udde9\ud83c\udde7\ud83c\udde9\ud83c\udde7\ud83c\udde9",
+    "like_count": 0,
+    "published_at": 1738673150.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "What na",
+    "like_count": 0,
+    "published_at": 1736531348.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764",
+    "like_count": 0,
+    "published_at": 1735672264.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nice try Diddy",
+    "like_count": 0,
+    "published_at": 1736726342.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1744638762.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udc80",
+    "like_count": 0,
+    "published_at": 1743785985.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1741381295.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0642\u0644\u064a\u0644 \u0627\u0644\u0642\u062f\u0628",
+    "like_count": 0,
+    "published_at": 1736422173.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83c\udf4c\ud83d\udd25\ud83e\udd23\ud83e\udd23",
+    "like_count": 0,
+    "published_at": 1741162364.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Homosexual",
+    "like_count": 0,
+    "published_at": 1737399538.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "I bet that felt good",
+    "like_count": 4,
+    "published_at": 1738368336.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nesse pega pega os bofe fica tudo tarado kkkkkkkkkkk",
+    "like_count": 0,
+    "published_at": 1739892184.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude05\ud83d\ude05",
+    "like_count": 3,
+    "published_at": 1735183213.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udc80 6/10",
+    "like_count": 0,
+    "published_at": 1740792955.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0686\u0631\u0627 \u0627\u06cc\u0646\u0627 \u0631\u0648 \u062e\u0631\u062f \u0645\u06cc \u06a9\u0646\u0646\u062f \u0645\u06af\u0647 \u0627\u06cc\u0646\u0627 \u0628\u0631\u062f\u0647 \u0647\u0633\u062a\u0646\u062f",
+    "like_count": 1,
+    "published_at": 1721597484.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ayo",
+    "like_count": 0,
+    "published_at": 1735364741.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Dpq\ud83d\ude2ees una",
+    "like_count": 0,
+    "published_at": 1735010017.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Love \u2764",
+    "like_count": 4,
+    "published_at": 1720079018.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Ayoo",
+    "like_count": 0,
+    "published_at": 1744610020.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u015amieszne to jest \ud83e\udd2d\ud83e\udd5a",
+    "like_count": 0,
+    "published_at": 1736609415.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd40\u2665\ufe0f\u2665\ufe0f\u2665\ufe0f",
+    "like_count": 0,
+    "published_at": 1743629660.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "L\u00e1 ele\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1736092913.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eww",
+    "like_count": 0,
+    "published_at": 1744365708.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\udc4c\ud83c\uddf5\ud83c\uddf0",
+    "like_count": 0,
+    "published_at": 1738084965.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "wtf",
+    "like_count": 0,
+    "published_at": 1735680832.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 1,
+    "published_at": 1718703793.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Pra que isso??",
+    "like_count": 0,
+    "published_at": 1739514520.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1736131487.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": ".",
+    "like_count": 1,
+    "published_at": 1720493138.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "1",
+    "like_count": 0,
+    "published_at": 1735904814.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02love\u2764\u2764",
+    "like_count": 0,
+    "published_at": 1735997011.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hahahahah then grios aki",
+    "like_count": 0,
+    "published_at": 1735828121.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83c\uddee\ud83c\uddf3\ud83c\uddee\ud83c\uddf3\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1740063232.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1736489787.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Why are you doing this",
+    "like_count": 0,
+    "published_at": 1735336465.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Eyo\ud83d\udc80",
+    "like_count": 0,
+    "published_at": 1729873211.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21",
+    "like_count": 0,
+    "published_at": 1736037217.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Malaysia Nama NUR BAKRIYAH\u27641",
+    "like_count": 0,
+    "published_at": 1730558051.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a\ud83e\udd5a",
+    "like_count": 0,
+    "published_at": 1733392926.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\u2764\u2764\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1735969644.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Isso nem deve doer",
+    "like_count": 0,
+    "published_at": 1734566194.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bora fazer isso Heitor?",
+    "like_count": 0,
+    "published_at": 1735172233.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd0f\ud83c\udffc\ud83e\udd5a\ud83e\udd47\ud83d\udcf8",
+    "like_count": 0,
+    "published_at": 1720718027.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83c\uddee\ud83c\uddf3\ud83c\uddee\ud83c\uddf3\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1739146818.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83e\udd28\ud83e\udd28\ud83e\udd28\ud83e\udd28\ud83e\udd28\ud83e\udd28\ud83e\udd28\ud83e\udd28",
+    "like_count": 0,
+    "published_at": 1735805434.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Chiiiii",
+    "like_count": 0,
+    "published_at": 1740459435.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1731647598.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83e\udd5a",
+    "like_count": 0,
+    "published_at": 1736259720.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Aww hell naw",
+    "like_count": 0,
+    "published_at": 1725137102.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Hi \ud83d\ude03\ud83d\udc4c",
+    "like_count": 0,
+    "published_at": 1720148157.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Bgerti",
+    "like_count": 0,
+    "published_at": 1720090831.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude1c\ud83d\ude1c\ud83e\udd2d\ud83e\udd2d",
+    "like_count": 1,
+    "published_at": 1718852605.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 1,
+    "published_at": 1719914832.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Gound",
+    "like_count": 0,
+    "published_at": 1718768764.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Jay\u2764\u2764\u2764\u2764\u2764\u2764",
+    "like_count": 0,
+    "published_at": 1739867784.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Thats how they test\ud83d\ude02\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1742686607.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\u2764\u2764\u2764",
+    "like_count": 2,
+    "published_at": 1718768719.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude22\ud83d\ude22\u2764\u2764\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1719115589.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1736781249.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Part 1\ud83d\udee9\ufe0f",
+    "like_count": 0,
+    "published_at": 1727094526.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1736079589.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Nah wtf dude \ud83d\udc80\ud83d\udc80\ud83d\udc80",
+    "like_count": 1,
+    "published_at": 1735090739.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "It\u2019s very normal",
+    "like_count": 0,
+    "published_at": 1735528636.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@BananaVr05\u00a0 what ?",
+    "like_count": 0,
+    "published_at": 1735533785.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@@Lecompatriotes it\u2019s a medical exam, my doctors have to do it to me when I want to play sports",
+    "like_count": 0,
+    "published_at": 1735536838.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "@BananaVr05 ok",
+    "like_count": 0,
+    "published_at": 1735537013.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Kkkkk\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1736039657.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1735136460.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u0e21\u0e31\u0e19\u0e04\u0e37\u0e2d\u0e2d\u0e30\u0e44\u0e23\u0e2b\u0e23\u0e2d\u0e04\u0e23\u0e31\u0e1a\u0e1c\u0e21\u0e44\u0e21\u0e48\u0e40\u0e02\u0e49\u0e32\u0e43\u0e08\u0e17\u0e33\u0e44\u0e21\u0e01\u0e25\u0e49\u0e2d\u0e07\u0e08\u0e31\u0e1a\u0e15\u0e23\u0e07\u0e19\u0e31\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1736409993.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1738487085.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1739288232.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05\ud83d\ude05",
+    "like_count": 0,
+    "published_at": 1742051806.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1743122544.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1741116429.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude21\ud83d\ude21",
+    "like_count": 0,
+    "published_at": 1742559282.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764\u2764\u2764\u2764\u2764",
+    "like_count": 0,
+    "published_at": 1719496205.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1720702746.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e\ud83d\ude2e",
+    "like_count": 0,
+    "published_at": 1740668740.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1744799776.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+    "like_count": 0,
+    "published_at": 1742312557.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\u2764",
+    "like_count": 0,
+    "published_at": 1735202018.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\ude03\ud83d\ude03\ud83d\ude03\ud83d\ude03\ud83d\ude03",
+    "like_count": 0,
+    "published_at": 1720325256.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "\ud83d\udc4d",
+    "like_count": 0,
+    "published_at": 1736769202.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Wtf is this????",
+    "like_count": 0,
+    "published_at": 1735803462.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+
+{
+    "text": "Asc\u00f3",
+    "like_count": 0,
+    "published_at": 1737935363.0,
+    "viewer_rating": 0,
+    "has_link": 0
+}
+
+--- NEW COMMENT ---
+

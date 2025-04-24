@@ -1,19 +1,26 @@
 import torch
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader
 from Model_RNN import (
     build_vocabulary, clean_text, extract_features, CommentDataset,
     BotCommentClassifier, MAX_LEN, feature_names
 )
-from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube
+from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube_api_request
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
 # Inference function
 def run_rnn_inference_on_video(video_id, max_results=5000):
     # Get video title
-    video_response = youtube.videos().list(part="snippet", id=video_id).execute()
-    video_title = video_response['items'][0]['snippet']['title'] if video_response['items'] else "Unknown Title"
+    try:
+        video_response = youtube_api_request("videos", {"part": "snippet", "id": video_id})
+        items = video_response.get('items', [])
+        video_title = items[0]['snippet']['title'] if items else "Unknown Title"
+    except Exception as e:
+        print(f"Error fetching video info: {e}")
+        video_title = "Unknown Title"
 
     # Fetch and clean data
     df = fetch_api_comments(video_id, max_results)

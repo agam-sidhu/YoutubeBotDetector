@@ -18,6 +18,7 @@ import {
 } from "recharts"
 import { ChartContainer } from "@/components/ui/chart"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
+import VideoAnalyzer from "@/components/video-analyzer"
 
 interface BotAnalyticsGraphProps {
   videoId: string
@@ -36,45 +37,47 @@ interface AgreementData {
 }
 
 export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
-  const [analyticsData, setAnalyticsData] = useState<AnalyticsData[]>([])
-  const [agreementData, setAgreementData] = useState<AgreementData[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const [model, setModel] = useState<string>("bert");
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [videoTitle, setVideoTitle] = useState<string>("");
+  const [total, setTotal] = useState<number>(0);
+  const [bots, setBots] = useState<number>(0);
+  const [nonBots, setNonBots] = useState<number>(0);
+  const [labelPlot, setLabelPlot] = useState<string | null>(null);
+  const [confMatrixPlot, setConfMatrixPlot] = useState<string | null>(null);
 
   useEffect(() => {
     const fetchAnalytics = async () => {
-      setLoading(true)
-      setError(null)
-
+      setLoading(true);
+      setError(null);
       try {
         const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
-    const response = await fetch(`${FLASK_BASE_URL}/api/analytics?videoId=${videoId}`)
-
+        const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
+        const response = await fetch(`${FLASK_BASE_URL}/analyze`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url: videoUrl, model }),
+        });
         if (!response.ok) {
-          throw new Error("Failed to fetch analytics data")
+          throw new Error("Failed to fetch analytics data");
         }
-
-        const data = await response.json()
-        setAnalyticsData(data.analytics)
-
-        // Generate mock agreement data (this would come from the backend in a real implementation)
-        setAgreementData([
-          { name: "All Models Agree (Bot)", value: 25, color: "#22c55e" },
-          { name: "All Models Agree (Human)", value: 45, color: "#ef4444" },
-          { name: "2 Models Agree (Bot)", value: 15, color: "#84cc16" },
-          { name: "2 Models Agree (Human)", value: 10, color: "#f87171" },
-          { name: "No Agreement", value: 5, color: "#f59e0b" },
-        ])
+        const data = await response.json();
+        setVideoTitle(data.video_title || "");
+        setTotal(data.total || 0);
+        setBots(data.bots || 0);
+        setNonBots(data.non_bots || 0);
+        setLabelPlot(data.label_plot || null);
+        setConfMatrixPlot(data.conf_matrix_plot || null);
       } catch (err) {
-        setError("Error loading analytics data. Please try again.")
-        console.error(err)
+        setError("Error loading analytics data. Please try again.");
+        console.error(err);
       } finally {
-        setLoading(false)
+        setLoading(false);
       }
-    }
-
-    fetchAnalytics()
-  }, [videoId])
+    };
+    fetchAnalytics();
+  }, [videoId, model]);
 
   if (loading) {
     return (
@@ -91,107 +94,45 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
 
   return (
     <div className="grid gap-6">
-      <Tabs defaultValue="bar" className="w-full">
-        <TabsList className="grid w-full grid-cols-2 mb-4">
-          <TabsTrigger value="bar">Bot Detection by Model</TabsTrigger>
-          <TabsTrigger value="agreement">Model Agreement</TabsTrigger>
-        </TabsList>
-
-        <TabsContent value="bar" className="py-4">
           <Card>
-            <CardHeader>
-              <CardTitle>Bot Detection by Model</CardTitle>
-              <CardDescription>Comparison of bot detection results across different AI models</CardDescription>
-            </CardHeader>
             <CardContent>
-              <ChartContainer
-                config={{
-                  bots: {
-                    label: "Bots",
-                    color: "hsl(var(--bot-color))",
-                  },
-                  humans: {
-                    label: "Humans",
-                    color: "hsl(var(--human-color))",
-                  },
-                }}
-                className="h-[350px]"
-              >
-                <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={analyticsData} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
-                    <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
-                    <XAxis dataKey="name" />
-                    <YAxis />
-                    <RechartsTooltip />
-                    <Legend />
-                    <Bar dataKey="bots" fill="hsl(var(--bot-color))" name="Bots" />
-                    <Bar dataKey="humans" fill="hsl(var(--human-color))" name="Humans" />
-                  </BarChart>
-                </ResponsiveContainer>
-              </ChartContainer>
-
-              <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
-                {(Array.isArray(analyticsData) ? analyticsData : []).map((model, index) => (
-                  <div key={index} className="bg-gray-50 p-3 rounded-lg">
-                    <h3 className="font-medium text-gray-800">{model.name}</h3>
-                    <div className="mt-2 flex justify-between">
-                      <div className="flex items-center">
-                        <div className="h-3 w-3 rounded-full bg-green-500 mr-2"></div>
-                        <span className="text-sm">Bots: {model.bots}</span>
-                      </div>
-                      <div className="flex items-center">
-                        <div className="h-3 w-3 rounded-full bg-red-500 mr-2"></div>
-                        <span className="text-sm">Humans: {model.humans}</span>
-                      </div>
-                    </div>
-                  </div>
-                ))}
+              <div className="mb-6">
+                <label htmlFor="model-select" className="block text-sm font-medium mb-2 mt-4">Select Model</label>
+                <select
+                  id="model-select"
+                  value={model}
+                  onChange={e => setModel(e.target.value)}
+                  className="border p-2 rounded"
+                >
+                  <option value="bert">BERT</option>
+                  <option value="cnn">CNN</option>
+                  <option value="rnn">RNN</option>
+                </select>
               </div>
+              {videoTitle && (
+                <div className="mb-4">
+                  {/* <h2 className="text-lg font-bold">{videoTitle}</h2> */}
+                  <div className="flex flex-wrap gap-4 mt-2">
+                    <span className="bg-gray-100 rounded px-3 py-1 text-sm">Total Comments: {total}</span>
+                    <span className="bg-green-100 rounded px-3 py-1 text-sm text-green-800">Bot Comments: {bots}</span>
+                    <span className="bg-blue-100 rounded px-3 py-1 text-sm text-blue-800">Non-Bot Comments: {nonBots}</span>
+                  </div>
+                </div>
+              )}
+              {labelPlot && (
+                <div className="my-4">
+                  {/* <h3 className="font-semibold mb-2">Prediction Distribution</h3> */}
+                  <img src={`data:image/png;base64,${labelPlot}`} alt="Prediction Distribution" className="rounded border" />
+                </div>
+              )}
+              {confMatrixPlot && (
+                <div className="my-4">
+                  <h3 className="font-semibold mb-2">Confusion Matrix</h3>
+                  <img src={`data:image/png;base64,${confMatrixPlot}`} alt="Confusion Matrix" className="rounded border" />
+                </div>
+              )}
             </CardContent>
           </Card>
-        </TabsContent>
-
-        <TabsContent value="agreement" className="py-4">
-          <Card>
-            <CardHeader>
-              <CardTitle>Model Agreement Analysis</CardTitle>
-              <CardDescription>How often the models agree on bot detection</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <div className="h-[350px]">
-                <ResponsiveContainer width="100%" height="100%">
-                  <RechartsPieChart>
-                    <Pie
-                      data={agreementData}
-                      cx="50%"
-                      cy="50%"
-                      labelLine={false}
-                      outerRadius={140}
-                      fill="#8884d8"
-                      dataKey="value"
-                      label={({ name, percent }) => `${name}: ${(percent * 100).toFixed(0)}%`}
-                    >
-                      {(Array.isArray(agreementData) ? agreementData : []).map((entry, index) => (
-                        <Cell key={`cell-${index}`} fill={entry.color} />
-                      ))}
-                    </Pie>
-                    <RechartsTooltip />
-                  </RechartsPieChart>
-                </ResponsiveContainer>
-              </div>
-
-              <div className="mt-4 grid grid-cols-2 md:grid-cols-5 gap-2">
-                {(Array.isArray(agreementData) ? agreementData : []).map((item, index) => (
-                  <div key={index} className="flex items-center">
-                    <div className="h-3 w-3 rounded-full mr-2" style={{ backgroundColor: item.color }}></div>
-                    <span className="text-xs">{item.name}</span>
-                  </div>
-                ))}
-              </div>
-            </CardContent>
-          </Card>
-        </TabsContent>
-      </Tabs>
     </div>
   )
 }

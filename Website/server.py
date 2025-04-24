@@ -6,9 +6,36 @@ import re
 from flask_cors import CORS
 import requests
 import os
+import time
+
+CACHE_TTL = 3600  # cache results for 1 hour (in seconds)
+video_analysis_cache = {}
+
+def get_cached_result(video_id, model_type):
+    cache_key = f"{video_id}_{model_type}"
+    entry = video_analysis_cache.get(cache_key)
+    if entry:
+        timestamp, result = entry
+        if time.time() - timestamp < CACHE_TTL:
+            return result
+        else:
+            # Expired, remove from cache
+            del video_analysis_cache[cache_key]
+    return None
+
+def cache_result(video_id, model_type, result):
+    cache_key = f"{video_id}_{model_type}"
+    video_analysis_cache[cache_key] = (time.time(), result)
 
 app = Flask(__name__)
-CORS(app, origins=["http://localhost:3000"])  # Allow Next.js frontend during development
+# Enable CORS for all routes with proper configuration
+CORS(app, resources={
+    r"/*": {
+        "origins": ["http://localhost:3000"],
+        "methods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+        "allow_headers": ["Content-Type", "Authorization"]
+    }
+})
 
 YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY")
 
@@ -92,6 +119,12 @@ def analyze():
     if not video_id:
         return jsonify({"error": "Invalid YouTube URL"}), 400
 
+    # Check cache first
+    cached = get_cached_result(video_id, model_type)
+    if cached:
+        return jsonify(cached)
+
+    # Run the model if not cached
     if model_type == "cnn":
         result = run_cnn_inference_on_video(video_id)
     elif model_type == "rnn":
@@ -99,6 +132,11 @@ def analyze():
     else:
         result = run_bert(video_id)
 
+    if isinstance(result, dict) and result.get("error"):
+        return jsonify(result), 400
+
+    # Cache the result
+    cache_result(video_id, model_type, result)
     return jsonify(result)
 
 if __name__ == "__main__":

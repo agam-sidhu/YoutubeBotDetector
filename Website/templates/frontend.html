@@ -10,7 +10,7 @@
 </head>
 <body>
     <h1>YouTube Bot Detection</h1>
-    <input type="text" id="videoUrl" placeholder="Enter YouTube video URL here" />
+    {% comment %} <input type="text" id="videoUrl" placeholder="Enter YouTube video URL here" />
     <button id="analyzeBtn" onclick="analyze()">Analyze Comments</button>
     <div id="results"></div>
     <div id="loading-container" style="display:none; margin-top: 1em;">
@@ -72,6 +72,6 @@
                 document.getElementById("analyzeBtn").click();
             }
         });
-    </script>
+    </script> {% endcomment %}
 </body>
 </html>

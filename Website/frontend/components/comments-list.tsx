@@ -63,7 +63,30 @@ export function CommentsList({ videoId }: CommentsListProps) {
         }
 
         const data = await response.json()
-        const commentsArr: Comment[] = Array.isArray(data.comments) ? data.comments : [];
+        console.log('API Response:', data); // Debug log
+        
+        // Check different possible structures of the response
+        let commentsArr: Comment[] = [];
+        if (Array.isArray(data)) {
+          commentsArr = data;
+        } else if (data.items && Array.isArray(data.items)) {
+          commentsArr = data.items;
+        } else if (data.comments && Array.isArray(data.comments)) {
+          commentsArr = data.comments;
+        }
+        
+        // Process comments to ensure they have the expected structure
+        commentsArr = commentsArr.map(comment => {
+          // If modelResults doesn't exist, create default ones
+          if (!comment.modelResults) {
+            comment.modelResults = {
+              cnnModel: { isBot: false, confidence: 0 },
+              rnnModel: { isBot: false, confidence: 0 },
+              bertModel: { isBot: false, confidence: 0 }
+            };
+          }
+          return comment;
+        });
         setComments(commentsArr)
         setFilteredComments(commentsArr)
 

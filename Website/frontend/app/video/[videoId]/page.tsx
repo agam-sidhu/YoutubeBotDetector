@@ -9,9 +9,9 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Badge } from "@/components/ui/badge"
 
 interface VideoPageProps {
-  params: {
+  params: Promise<{
     videoId: string
-  }
+  }>
 }
 
 interface VideoDetails {
@@ -24,7 +24,7 @@ interface VideoDetails {
 
 export default function VideoPage({ params }: VideoPageProps) {
   // Next.js 15+: params is a Promise, must unwrap with React.use
-  const { videoId } = React.use(params) as { videoId: string };
+  const { videoId } = React.use(params);
   const [videoDetails, setVideoDetails] = useState<VideoDetails | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
