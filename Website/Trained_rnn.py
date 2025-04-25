@@ -1,27 +1,37 @@
 import torch
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader
 from Model_RNN import (
     build_vocabulary, clean_text, extract_features, CommentDataset,
     BotCommentClassifier, MAX_LEN, feature_names
 )
-from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube
+from Trained_bert import fetch_api_comments, save_plot_to_base64, youtube_api_request
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
 # Inference function
 def run_rnn_inference_on_video(video_id, max_results=5000):
     # Get video title
-    video_response = youtube.videos().list(part="snippet", id=video_id).execute()
-    video_title = video_response['items'][0]['snippet']['title'] if video_response['items'] else "Unknown Title"
+    try:
+        video_response = youtube_api_request("videos", {"part": "snippet", "id": video_id})
+        items = video_response.get('items', [])
+        video_title = items[0]['snippet']['title'] if items else "Unknown Title"
+    except Exception as e:
+        print(f"Error fetching video info: {e}")
+        video_title = "Unknown Title"
 
     # Fetch and clean data
     df = fetch_api_comments(video_id, max_results)
     df['CONTENT'] = df['text'].apply(clean_text)
 
-    # Build vocab based on current input
+    # Build vocab based on current input (for tokenization only)
     vocab = build_vocabulary(df)
-    vocab_size = len(vocab)
+
+    # Load the checkpoint to get the correct vocab size for the embedding
+    checkpoint = torch.load("best_RNN_model.pth", map_location=device)
+    vocab_size = checkpoint['embedding.weight'].shape[0]
 
     # Prepare features
     features = df['CONTENT'].apply(extract_features)
@@ -36,7 +46,7 @@ def run_rnn_inference_on_video(video_id, max_results=5000):
         num_features=len(feature_names),
         dropout_rate=0.3
     )
-    model.load_state_dict(torch.load("best_RNN_model.pth", map_location=device))
+    model.load_state_dict(checkpoint)
     model.to(device)
     model.eval()
 
@@ -68,11 +78,29 @@ def run_rnn_inference_on_video(video_id, max_results=5000):
     label_plot_base64 = save_plot_to_base64(fig)
     plt.close(fig)
 
+    # Build enriched comments array
+    comments = []
+    for idx, row in df.iterrows():
+        comment_obj = {
+            'id': str(idx),
+            'text': row.get('text', row.get('CONTENT', '')),
+            'modelResults': {
+                'rnnModel': {
+                    'isBot': bool(row['predicted_label']),
+                    'confidence': 1.0,  # Placeholder, update if you have probability
+                    'reason': ''  # Optionally add explanation if available
+                }
+            },
+            'snippet': row.get('snippet', None)
+        }
+        comments.append(comment_obj)
+
     return {
         "video_title": video_title,
         "total": int(len(df)),
         "non_bots": int(label_counts.get(0, 0)),
         "bots": int(label_counts.get(1, 0)),
         "label_plot": label_plot_base64,
-        "conf_matrix_plot": None
+        "conf_matrix_plot": None,
+        "comments": comments
     }

@@ -7,3 +7,7 @@
 myenv
 myenv/
 myenv/*
+./Website/best_model.pth
+./Website/best_RNN_model.pth
+./Website/best_CNN_model.pth
+./Website/best_bert_model.pth
