@@ -65,7 +65,7 @@ def run_cnn_inference_on_video(video_id, max_results=5000):
     vocab_size = checkpoint['embedding.weight'].shape[0]
     print("Vocab size:", vocab_size)
 
-    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
 
     dataset = CommentDataset(df, vocab)
     dataloader = DataLoader(dataset, batch_size=32, shuffle=False, drop_last=True)
