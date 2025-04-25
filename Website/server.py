@@ -12,6 +12,11 @@ import time
 CACHE_TTL = 3600  # cache results for 1 hour (in seconds)
 video_analysis_cache = {}
 
+# --- Recent Searches (in-memory, not persistent) ---
+RECENT_SEARCHES_MAX = 10
+recent_searches = []
+
+
 def get_cached_result(video_id, model_type):
     cache_key = f"{video_id}_{model_type}"
     entry = video_analysis_cache.get(cache_key)
@@ -76,10 +81,23 @@ def search():
         return jsonify({"error": "Search query is required"}), 400
     search_url = f"https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=9&q={query}&type=video&key={YOUTUBE_API_KEY}"
     resp = requests.get(search_url)
-    print("YouTube API response:", resp.status_code, resp.text) 
+    print("YouTube API response:", resp.status_code, resp.text)
     if resp.status_code != 200:
         return jsonify({"error": "Failed to fetch videos"}), resp.status_code
+    # Log recent search (avoid duplicates in a row, trim to max length)
+    global recent_searches
+    if query:
+        if not recent_searches or recent_searches[0] != query:
+            recent_searches.insert(0, query)
+            if len(recent_searches) > RECENT_SEARCHES_MAX:
+                del recent_searches[RECENT_SEARCHES_MAX:]
     return jsonify(resp.json())
+
+@app.route("/api/recent-searches")
+def get_recent_searches():
+    """Return list of recent search queries (most recent first)"""
+    return jsonify({"recent": recent_searches})
+
 
 @app.route("/api/video")
 def video():

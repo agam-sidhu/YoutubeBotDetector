@@ -27,10 +27,34 @@ export default function Home() {
   const [results, setResults] = useState<SearchResult[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [recent, setRecent] = useState<string[]>([])
   const searchParams = useSearchParams()
   const query = searchParams.get("q") || ""
+  const router = typeof window !== 'undefined' ? require('next/navigation').useRouter() : null;
 
   useEffect(() => {
+    // Fetch recent searches on mount
+    const fetchRecent = async () => {
+      try {
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+        const res = await fetch(`${FLASK_BASE_URL}/api/recent-searches`)
+        if (res.ok) {
+          const data = await res.json()
+          setRecent(data.recent || [])
+        }
+      } catch (e) {
+        // fail silently
+      }
+    }
+    fetchRecent()
+  }, [])
+
+  useEffect(() => {
+    // If query is empty, clear results so recent searches show
+    if (!query) {
+      setResults([])
+      return
+    }
     const fetchResults = async () => {
       if (!query) return
 
@@ -64,6 +88,26 @@ export default function Home() {
     <main className="min-h-screen p-4 md:p-8 bg-gray-50">
       <div className="max-w-7xl mx-auto space-y-8">
         <div className="text-center space-y-2 py-6">
+          {recent.length > 0 && results.length === 0 && !loading && (
+            <div className="mb-6">
+              <h3 className="text-lg font-semibold mb-2">Recent Searches</h3>
+              <div className="flex flex-wrap gap-2 justify-center">
+                {recent.map((item, idx) => (
+                  <button
+                    key={item + idx}
+                    className="px-3 py-1 rounded bg-gray-200 hover:bg-blue-100 text-sm text-blue-900 transition"
+                    onClick={() => {
+                      setResults([]); // Hide recent searches instantly
+                      if (router) router.push(`/?q=${encodeURIComponent(item)}`)
+                    }}
+                    type="button"
+                  >
+                    {item}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         {!query && !loading && (
@@ -93,7 +137,7 @@ export default function Home() {
           </div>
         )}
 
-        {results.length > 0 && (
+        {query && results.length > 0 && (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {results.map((video) => (
               <Link href={`/video/${video.id.videoId}`} key={video.id.videoId}>

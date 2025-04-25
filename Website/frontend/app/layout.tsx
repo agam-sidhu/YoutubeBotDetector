@@ -23,7 +23,7 @@ export default function RootLayout({
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           <Navbar />
-          <div className="pt-4">{children}</div>
+          <div>{children}</div>
         </ThemeProvider>
       </body>
     </html>
