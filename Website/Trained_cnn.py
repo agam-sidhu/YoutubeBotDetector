@@ -57,20 +57,26 @@ def run_cnn_inference_on_video(video_id, max_results=5000):
     df = fetch_api_comments(video_id, max_results)
     df['text'] = df['text'].apply(clean_text)
 
-    # Build vocab and dataset (vocab only for tokenization)
-    vocab = build_vocab_from_comments(df['text'])
+    # Load vocab from file (original CNN vocab)
+    def load_cnn_vocab(vocab_path):
+        vocab = {}
+        with open(vocab_path, "r") as f:
+            for idx, line in enumerate(f):
+                token = line.strip()
+                vocab[token] = idx + 1  # 1-based index, 0 is UNK
+        return vocab
+    vocab = load_cnn_vocab("/Users/seunadekunle/school/deep_learning/YoutubeBotDetector2/cnn_vocab.txt")
 
-    # Load the checkpoint to get the correct vocab size for the embedding
+    # Set vocab_size to match the vocab file (number of tokens + 1 for UNK)
     checkpoint = torch.load("best_CNN_model.pth", map_location=device)
-    vocab_size = checkpoint['embedding.weight'].shape[0]
-    print(type(checkpoint))
-    print("Vocab size:", vocab_size)
+    vocab_size = len(vocab) + 1 
 
     model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
 
     dataset = CommentDataset(df, vocab)
-    dataloader = DataLoader(dataset, batch_size=32, shuffle=False, drop_last=True)
+    dataloader = DataLoader(dataset, batch_size=32, shuffle=False, drop_last=False)
 
+    # Load model weights
     # Load model weights\
     model.load_state_dict(checkpoint)
     model.to(device)

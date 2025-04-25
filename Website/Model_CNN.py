@@ -7,6 +7,11 @@ class CNN(torch.nn.Module):
     CNN model to test.
     """
 
+class CNN(torch.nn.Module):
+    """
+    CNN model to test.
+    """
+
     def __init__(self, batch_size, embedding_dim, output_dim, vocab_size):
         super(CNN, self).__init__()
         self.embedding = nn.Embedding(vocab_size, embedding_dim)
