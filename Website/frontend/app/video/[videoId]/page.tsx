@@ -117,7 +117,7 @@ export default function VideoPage({ params }: VideoPageProps) {
                   <BotAnalyticsGraph videoId={videoId} />
                 </div>
               </TabsContent>
-              <TabsContent value="comments" className="py-4">
+              <TabsContent value="comments" className="py-4 px-4 bg-white rounded-lg shadow-sm">
                 <CommentsList videoId={videoId} />
               </TabsContent>
             </Tabs>

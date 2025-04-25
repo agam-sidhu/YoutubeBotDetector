@@ -5,7 +5,7 @@ from transformers import DistilBertModel
 class BERTWithMetadata(nn.Module):
     def __init__(self, metadata_dim, dropout=0.3):
         super(BERTWithMetadata, self).__init__()
-        self.bert = DistilBertModel.from_pretrained('./model_files')
+        self.bert = DistilBertModel.from_pretrained('distilbert-base-uncased')
         
         self.metadata_net = nn.Sequential(
             nn.Linear(metadata_dim, 32),

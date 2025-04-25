@@ -142,7 +142,19 @@ def extract_video_id(url):
 
 @app.route("/")
 def index():
-    return send_file("frontend.html")
+    # Return API info instead of trying to serve a frontend file
+    return jsonify({
+        "api": "YouTube Bot Detector API",
+        "version": "1.0",
+        "endpoints": [
+            "/api/search",
+            "/api/video",
+            "/api/comments",
+            "/api/analytics",
+            "/api/recent-searches",
+            "/analyze"
+        ]
+    })
 
 
 @app.route("/analyze", methods=["POST"])
