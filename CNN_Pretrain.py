@@ -1,15 +1,13 @@
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from torch import Tensor
+from numpy.ma.extras import average
 from torch.utils.data import Dataset, DataLoader, random_split
 import re
 import pandas as pd
 from collections import Counter
-import torch.nn.functional as F
-import matplotlib.pyplot as plt
-import numpy as np
 from CNN import CNN
+from sklearn.metrics import precision_score, recall_score, f1_score, roc_auc_score, accuracy_score
 
 # Load the dataset
 df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
@@ -133,9 +131,15 @@ if __name__ == "__main__":
     print(f'vocab_size {vocab_size}')
 
     # Train the model
+    best_epoch = 0
     best_accuracy = 0
     model.to(device)
     accuracy_per_epoch = []
+    auc_per_epoch = []
+    precision_per_epoch = []
+    f1_per_epoch = []
+    recall_per_epoch = []
+    acc_per_epoch = []
     for epoch in range(25):  # Train for 5 epochs
         model.train()
         total_loss = 0
@@ -172,6 +176,8 @@ if __name__ == "__main__":
         test_correct = 0
         test_total = 0
 
+        y_pred = []
+        y_true = []
         with torch.no_grad():
             for batch in test_data_loader:
                 text = batch['text'].to(device)
@@ -182,11 +188,25 @@ if __name__ == "__main__":
                 test_correct += (predicted == labels).sum().item()
                 test_total += labels.size(0)
 
+                # Extend the labels list for the scoring later.
+                y_true.extend(batch['label'].tolist())
+                y_pred.extend(predicted.tolist())
+                # print(f'y_true: {labels.toList()}\n\ny_pred: {type(outputs)}')
+
         test_accuracy = test_correct / test_total
         if test_accuracy > best_accuracy:
+            best_epoch = epoch
             best_accuracy = test_accuracy
             torch.save(model.state_dict(), 'best_CNN_model.pth')
         print(f'Test Accuracy: {test_accuracy:.4f}')
+
+        # Save Metrics
+        f1_per_epoch.append(f1_score(y_true, y_pred, average='binary'))
+        precision_per_epoch.append(precision_score(y_true, y_pred, average='binary'))
+        recall_per_epoch.append(recall_score(y_true, y_pred, average='binary'))
+        auc_per_epoch.append(roc_auc_score(y_true, y_pred))
+        acc_per_epoch.append(accuracy_score(y_true, y_pred))
+        print(f'f1: {f1_per_epoch[-1]}, precision: {precision_per_epoch[-1]}, recall: {recall_per_epoch[-1]}, auc: {auc_per_epoch[-1]}, accuracy: {acc_per_epoch[-1]}')
 
     # Load the best model
     print(f'Best Accuracy: {best_accuracy:.4f}')
@@ -215,4 +235,11 @@ if __name__ == "__main__":
     with open("predicted_labels.csv", "w", encoding="utf-8") as file:
         for label in predicted_labels:
             file.write(f"{label}\n")
+
+    with open("cnn_metrics", "w", encoding="utf-8") as file:
+        file.write("precision: %.4f\n" % precision_per_epoch[best_epoch])
+        file.write("recall: %.4f\n" % recall_per_epoch[best_epoch])
+        file.write("accuracy: %.4f\n" % accuracy_per_epoch[best_epoch])
+        file.write("f1_score: {%.4f\n" % f1_per_epoch[best_epoch])
+        file.write("auc: %.4f\n" % auc_per_epoch[best_epoch])
 
