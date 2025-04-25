@@ -116,9 +116,9 @@ class CNN(torch.nn.Module):
     CNN model to test.
     """
 
-    def __init__(self, batch_size, embedding_dim, output_dim):
+    def __init__(self, batch_size, embedding_dim, output_dim, vocab_size):
         super(CNN, self).__init__()
-        self.embedding = nn.Embedding(16, embedding_dim)
+        self.embedding = nn.Embedding(vocab_size, embedding_dim)
         self.conv1 = nn.Conv1d(embedding_dim, batch_size, 5)
         # self.pool = nn.MaxPool2d(2, 2)
         self.conv2 = nn.Conv1d(batch_size, 4, 5)
@@ -153,7 +153,7 @@ if __name__ == "__main__":
 
     # Initialize the model, optimizer, and loss function
     vocab_size = len(vocab) + 1  # +1 for padding token
-    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     criterion = nn.CrossEntropyLoss()
     print(f'vocab_size {vocab_size}')

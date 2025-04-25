@@ -125,7 +125,7 @@ if __name__ == "__main__":
 
     # Initialize the model, optimizer, and loss function
     vocab_size = len(vocab) + 1  # +1 for padding token
-    model = CNN(batch_size=32, embedding_dim=100, output_dim=2)
+    model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
     optimizer = optim.Adam(model.parameters(), lr=0.001)
     criterion = nn.CrossEntropyLoss()
     print(f'vocab_size {vocab_size}')
