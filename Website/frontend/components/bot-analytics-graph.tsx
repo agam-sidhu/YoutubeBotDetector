@@ -52,7 +52,7 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
       setLoading(true);
       setError(null);
       try {
-        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_BASE_URL!;
         const videoUrl = `https://www.youtube.com/watch?v=${videoId}`;
         const response = await fetch(`${FLASK_BASE_URL}/analyze`, {
           method: "POST",

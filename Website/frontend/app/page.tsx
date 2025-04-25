@@ -36,7 +36,7 @@ export default function Home() {
     // Fetch recent searches on mount
     const fetchRecent = async () => {
       try {
-        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_BASE_URL!;
         const res = await fetch(`${FLASK_BASE_URL}/api/recent-searches`)
         if (res.ok) {
           const data = await res.json()
@@ -63,7 +63,7 @@ export default function Home() {
       setError(null)
 
       try {
-        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_BASE_URL!;
         console.debug('[Home] Sending search request to:', `${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`);
     const response = await fetch(`${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`)
 

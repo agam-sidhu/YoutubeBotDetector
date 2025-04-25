@@ -37,13 +37,16 @@ def cache_result(video_id, model_type, result):
 
 
 app = Flask(__name__)
+app.url_map.strict_slashes = False
+
 # Enable CORS for all routes with proper configuration
 CORS(
     app,
     origins="*",
     methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type", "Authorization"],
-    supports_credentials=True,
+    allow_headers=["Content-Type", "Authorization", "Origin", "Accept"],
+    supports_credentials=False,
+    send_wildcard=True
 )
 
 
@@ -53,14 +56,6 @@ if not YOUTUBE_API_KEY:
     raise RuntimeError(
         "YOUTUBE_API_KEY environment variable not set. Please set it to your YouTube API key."
     )
-
-
-@app.after_request
-def after_request(response):
-    response.headers.add('Access-Control-Allow-Origin', '*')
-    response.headers.add('Access-Control-Allow-Headers', 'Content-Type,Authorization')
-    response.headers.add('Access-Control-Allow-Methods', 'GET,POST,PUT,DELETE,OPTIONS')
-    return response
 
 # --- API Endpoints for Next.js frontend ---
 @app.route("/api/analytics")

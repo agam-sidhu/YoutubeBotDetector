@@ -37,7 +37,7 @@ export default function VideoPage({ params }: VideoPageProps) {
       setError(null)
 
       try {
-        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_BASE_URL!;
         const response = await fetch(`${FLASK_BASE_URL}/api/video?videoId=${videoId}`);
 
         if (!response.ok) {
