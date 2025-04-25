@@ -9,9 +9,12 @@ from collections import Counter
 from CNN import CNN
 from sklearn.metrics import precision_score, recall_score, f1_score, roc_auc_score, accuracy_score
 
+from Website.Trained_bert import fetch_api_comments
+
 # Load the dataset
 df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
-real_comments_df = pd.read_csv('validation_data.csv')
+# real_comments_df = pd.read_csv('validation_data.csv')
+real_comments_df = fetch_api_comments()
 
 # Define a function to clean the text
 def clean_text(text):

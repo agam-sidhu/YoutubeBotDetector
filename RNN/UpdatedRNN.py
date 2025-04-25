@@ -299,6 +299,9 @@ for epoch in range(EPOCHS):
     if test_accuracy > best_accuracy:
         best_accuracy = test_accuracy
         best_epoch = epoch
+        # Save the best model
+        torch.save(model.state_dict(), 'best_RNN_model.pth')
+        print("Saved best model checkpoint.")
 
     # Compute metrics
     precision = precision_score(all_labels, all_preds_epoch, zero_division=0)
@@ -364,7 +367,7 @@ for epoch in range(EPOCHS):
     #         break
 
 # Load the best model
-# model.load_state_dict(torch.load('best_RNN_model.pth'))
+model.load_state_dict(torch.load('best_RNN_model.pth'))
 
 # Dictionary to store prediction results
 prediction_results = {}
