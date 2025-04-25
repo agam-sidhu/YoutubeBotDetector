@@ -1,5 +1,6 @@
 from flask import Flask, request, jsonify, send_file
 from Trained_bert import run_inference_on_video as run_bert
+# Trained_cnn now handles model/vocab caching and batch inference efficiently
 from Trained_cnn import run_cnn_inference_on_video
 from Trained_rnn import run_rnn_inference_on_video
 import re
@@ -75,6 +76,7 @@ def search():
         return jsonify({"error": "Search query is required"}), 400
     search_url = f"https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=9&q={query}&type=video&key={YOUTUBE_API_KEY}"
     resp = requests.get(search_url)
+    print("YouTube API response:", resp.status_code, resp.text) 
     if resp.status_code != 200:
         return jsonify({"error": "Failed to fetch videos"}), resp.status_code
     return jsonify(resp.json())
@@ -86,6 +88,7 @@ def video():
         return jsonify({"error": "Video ID is required"}), 400
     video_url = f"https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&id={video_id}&key={YOUTUBE_API_KEY}"
     resp = requests.get(video_url)
+    print("YouTube API response:", resp.status_code, resp.text)  
     if resp.status_code != 200:
         return jsonify({"error": "Failed to fetch video details"}), resp.status_code
     data = resp.json()

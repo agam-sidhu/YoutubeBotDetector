@@ -55,6 +55,11 @@ def run_cnn_inference_on_video(video_id, max_results=5000):
 
     # Fetch and clean comments
     df = fetch_api_comments(video_id, max_results)
+    if df is None or df.empty or 'text' not in df.columns:
+        print(f"[CNN] No comments or missing 'text' column for video_id={video_id}")
+        return {
+            "error": "No comments fetched or missing 'text' column. Check YouTube API key, quota, or video availability."
+        }
     df['text'] = df['text'].apply(clean_text)
 
     # Load vocab from file (original CNN vocab)
