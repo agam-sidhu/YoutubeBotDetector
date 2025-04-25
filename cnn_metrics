@@ -1,5 +1,5 @@
-precision: 0.9161
-recall: 0.9317
-accuracy: 97.8423
-f1_score: {0.9239
-auc: 0.9217
+precision: 0.9270
+recall: 0.8523
+accuracy: 99.6280
+f1_score: {0.8881
+auc: 0.8902
