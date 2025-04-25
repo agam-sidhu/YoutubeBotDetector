@@ -43,6 +43,31 @@ class CommentDataset(Dataset):
         return torch.tensor(tokens, dtype=torch.long)
 
 
+# --- Model and vocab loaded ONCE at module level ---
+CNN_MODEL_PATH = "best_CNN_model.pth"
+CNN_VOCAB_PATH = "/Users/seunadekunle/school/deep_learning/YoutubeBotDetector2/cnn_vocab.txt"
+
+# Load vocab once
+_cnn_vocab = {}
+with open(CNN_VOCAB_PATH, "r") as f:
+    for idx, line in enumerate(f):
+        token = line.strip()
+        _cnn_vocab[token] = idx + 1  # 1-based index, 0 is UNK
+
+# Set vocab_size to match the vocab file (number of tokens + 1 for UNK)
+_cnn_vocab_size = len(_cnn_vocab) + 1
+
+# Load model once
+_cnn_model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=_cnn_vocab_size)
+_cnn_checkpoint = torch.load(CNN_MODEL_PATH, map_location=device)
+_cnn_model.load_state_dict(_cnn_checkpoint)
+_cnn_model.to(device)
+_cnn_model.eval()
+
+# --- Comment-level cache (in-memory, per session) ---
+_cnn_comment_cache = {}
+
+
 def run_cnn_inference_on_video(video_id, max_results=5000):
     # Get video title
     try:
@@ -62,40 +87,42 @@ def run_cnn_inference_on_video(video_id, max_results=5000):
         }
     df['text'] = df['text'].apply(clean_text)
 
-    # Load vocab from file (original CNN vocab)
-    def load_cnn_vocab(vocab_path):
-        vocab = {}
-        with open(vocab_path, "r") as f:
-            for idx, line in enumerate(f):
-                token = line.strip()
-                vocab[token] = idx + 1  # 1-based index, 0 is UNK
-        return vocab
-    vocab = load_cnn_vocab("/Users/seunadekunle/school/deep_learning/YoutubeBotDetector2/cnn_vocab.txt")
+    # --- Efficient Preprocessing (vectorized) ---
+    # Check comment-level cache
+    comment_results = []
+    comments_to_process = []
+    indices_to_process = []
+    for idx, row in df.iterrows():
+        comment_text = row['text']
+        cache_key = (video_id, comment_text)
+        if cache_key in _cnn_comment_cache:
+            comment_results.append(_cnn_comment_cache[cache_key])
+        else:
+            comment_results.append(None)
+            comments_to_process.append(comment_text)
+            indices_to_process.append(idx)
 
-    # Set vocab_size to match the vocab file (number of tokens + 1 for UNK)
-    checkpoint = torch.load("best_CNN_model.pth", map_location=device)
-    vocab_size = len(vocab) + 1 
+    # Only process uncached comments
+    if comments_to_process:
+        temp_df = df.loc[indices_to_process].copy()
+        temp_dataset = CommentDataset(temp_df, _cnn_vocab)
+        temp_dataloader = DataLoader(temp_dataset, batch_size=32, shuffle=False, drop_last=False)
+        predictions = []
+        with torch.no_grad():
+            for batch in temp_dataloader:
+                batch = batch.to(device)
+                outputs = _cnn_model(batch)
+                _, predicted = torch.max(outputs, dim=1)
+                predictions.extend(predicted.cpu().numpy())
+        # Store results in cache and update comment_results
+        for idx2, pred in enumerate(predictions):
+            cache_key = (video_id, comments_to_process[idx2])
+            pred_label = int(pred)
+            _cnn_comment_cache[cache_key] = pred_label
+            comment_results[indices_to_process[idx2]] = pred_label
 
-    model = CNN(batch_size=32, embedding_dim=100, output_dim=2, vocab_size=vocab_size)
-
-    dataset = CommentDataset(df, vocab)
-    dataloader = DataLoader(dataset, batch_size=32, shuffle=False, drop_last=False)
-
-    # Load model weights
-    # Load model weights\
-    model.load_state_dict(checkpoint)
-    model.to(device)
-    model.eval()
-
-    predictions = []
-    with torch.no_grad():
-        for batch in dataloader:
-            batch = batch.to(device)
-            outputs = model(batch)
-            _, predicted = torch.max(outputs, dim=1)
-            predictions.extend(predicted.cpu().numpy())
-
-    df['predicted_label'] = predictions
+    # Now, comment_results has all predictions in order
+    df['predicted_label'] = comment_results
     label_counts = df['predicted_label'].value_counts().sort_index()
 
     # Bar Plot

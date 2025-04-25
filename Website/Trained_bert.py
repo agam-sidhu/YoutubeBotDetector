@@ -158,6 +158,27 @@ def save_plot_to_base64(fig):
     return img_base64
 
 # Specify the video ID for inference.
+# --- Model, tokenizer, scaler loaded ONCE at module level ---
+BERT_MODEL_PATH = "best_model.pth"
+SCALER_PATH = "scaler.pkl"
+
+# Load model once
+_bert_model = BERTWithMetadata(metadata_dim=4)
+_bert_model.load_state_dict(torch.load(BERT_MODEL_PATH, map_location=device))
+_bert_model.to(device)
+_bert_model.eval()
+
+# Prepare the tokenizer once
+_bert_tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
+
+# Load the scaler once
+with open(SCALER_PATH, "rb") as _f:
+    _bert_scaler = pickle.load(_f)
+
+# --- Comment-level cache (in-memory, per session) ---
+_bert_comment_cache = {}
+
+
 def run_inference_on_video(video_id, max_results=5000):
     # Get video title
     try:
@@ -171,52 +192,72 @@ def run_inference_on_video(video_id, max_results=5000):
     new_comments_df = fetch_api_comments(video_id, max_results)
     print("Fetched new comments:", new_comments_df.shape[0])
 
-    # Metadata preprocessing
     meta_features = ['like_count', 'published_at', 'viewer_rating', 'has_link']
-    # Error handling for empty DataFrame or missing columns
     if new_comments_df.empty or not all(col in new_comments_df.columns for col in meta_features):
         print("No comments fetched or missing expected columns. Returning error.")
         return {
             "error": "No comments fetched or missing expected columns. Check YouTube API key, quota, or video availability."
         }
     meta_data = new_comments_df[meta_features]
-    meta_scaled = scaler.transform(meta_data)
+    meta_scaled = _bert_scaler.transform(meta_data)
     meta_tensor = torch.tensor(meta_scaled, dtype=torch.float)
 
-    # Text tokenization
-    encodings = tokenizer(list(new_comments_df['text']), padding=True, truncation=True, return_tensors='pt')
+    # --- Efficient Preprocessing (vectorized) and comment-level cache ---
+    comment_results = []
+    comments_to_process = []
+    indices_to_process = []
+    for idx, row in new_comments_df.iterrows():
+        comment_text = row['text']
+        cache_key = (video_id, comment_text)
+        if cache_key in _bert_comment_cache:
+            comment_results.append(_bert_comment_cache[cache_key])
+        else:
+            comment_results.append(None)
+            comments_to_process.append(comment_text)
+            indices_to_process.append(idx)
 
-    class InferenceDataset(torch.utils.data.Dataset):
-        def __init__(self, encodings, metadata):
-            self.encodings = encodings
-            self.metadata = metadata
+    # Only process uncached comments
+    if comments_to_process:
+        temp_df = new_comments_df.loc[indices_to_process].copy()
+        temp_meta_data = temp_df[meta_features]
+        temp_meta_scaled = _bert_scaler.transform(temp_meta_data)
+        temp_meta_tensor = torch.tensor(temp_meta_scaled, dtype=torch.float)
+        temp_encodings = _bert_tokenizer(list(temp_df['text']), padding=True, truncation=True, return_tensors='pt')
 
-        def __getitem__(self, idx):
-            return {
-                'input_ids': self.encodings['input_ids'][idx],
-                'attention_mask': self.encodings['attention_mask'][idx],
-                'metadata': self.metadata[idx]
-            }
+        class InferenceDataset(torch.utils.data.Dataset):
+            def __init__(self, encodings, metadata):
+                self.encodings = encodings
+                self.metadata = metadata
+            def __getitem__(self, idx):
+                return {
+                    'input_ids': self.encodings['input_ids'][idx],
+                    'attention_mask': self.encodings['attention_mask'][idx],
+                    'metadata': self.metadata[idx]
+                }
+            def __len__(self):
+                return len(self.metadata)
 
-        def __len__(self):
-            return len(self.metadata)
+        temp_dataset = InferenceDataset(temp_encodings, temp_meta_tensor)
+        temp_loader = torch.utils.data.DataLoader(temp_dataset, batch_size=8, shuffle=False)
+        predictions = []
+        with torch.no_grad():
+            for batch in tqdm(temp_loader, desc="Running inference"):
+                input_ids = batch['input_ids'].to(device)
+                attention_mask = batch['attention_mask'].to(device)
+                metadata = batch['metadata'].to(device)
+                outputs = _bert_model(input_ids, attention_mask, metadata)
+                preds = (outputs > 0.5).float()
+                predictions.extend(preds.cpu().numpy())
+        predictions = np.array(predictions).reshape(-1)
+        # Store results in cache and update comment_results
+        for idx2, pred in enumerate(predictions):
+            cache_key = (video_id, comments_to_process[idx2])
+            pred_label = int(pred)
+            _bert_comment_cache[cache_key] = pred_label
+            comment_results[indices_to_process[idx2]] = pred_label
 
-    # Run inference
-    dataset = InferenceDataset(encodings, meta_tensor)
-    loader = torch.utils.data.DataLoader(dataset, batch_size=8, shuffle=False)
-
-    all_preds = []
-    with torch.no_grad():
-        for batch in tqdm(loader, desc="Running inference"):
-            input_ids = batch['input_ids'].to(device)
-            attention_mask = batch['attention_mask'].to(device)
-            metadata = batch['metadata'].to(device)
-            outputs = model(input_ids, attention_mask, metadata)
-            preds = (outputs > 0.5).float()
-            all_preds.extend(preds.cpu().numpy())
-
-    all_preds = np.array(all_preds).reshape(-1)
-    new_comments_df['predicted_label'] = all_preds.astype(int)
+    # Now, comment_results has all predictions in order
+    new_comments_df['predicted_label'] = comment_results
 
     # Plot label distribution
     label_counts = new_comments_df['predicted_label'].value_counts().sort_index()
@@ -233,7 +274,7 @@ def run_inference_on_video(video_id, max_results=5000):
     conf_matrix_base64 = None
     if 'label' in new_comments_df.columns and new_comments_df['label'].nunique() > 1:
         from sklearn.metrics import confusion_matrix
-        cm = confusion_matrix(new_comments_df['label'].values, all_preds)
+        cm = confusion_matrix(new_comments_df['label'].values, new_comments_df['predicted_label'].values)
         fig2, ax2 = plt.subplots(figsize=(6, 4))
         sns.heatmap(cm, annot=True, fmt="d", cmap="Blues", ax=ax2)
         ax2.set_xlabel("Predicted")
