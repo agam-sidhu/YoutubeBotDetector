@@ -15,7 +15,7 @@ export default function VideoAnalyzer() {
     setResult(null);
 
     try {
-      const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || "http://localhost:5001";
+      const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
       const res = await fetch(`${FLASK_BASE_URL}/analyze`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },

@@ -36,7 +36,7 @@ export default function Home() {
     // Fetch recent searches on mount
     const fetchRecent = async () => {
       try {
-        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
+        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
         const res = await fetch(`${FLASK_BASE_URL}/api/recent-searches`)
         if (res.ok) {
           const data = await res.json()
@@ -56,24 +56,32 @@ export default function Home() {
       return
     }
     const fetchResults = async () => {
+  console.debug('[Home] Starting fetchResults for query:', query);
       if (!query) return
 
       setLoading(true)
       setError(null)
 
       try {
-        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001';
-        const response = await fetch(`${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`)
+        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        console.debug('[Home] Sending search request to:', `${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`);
+    const response = await fetch(`${FLASK_BASE_URL}/api/search?q=${encodeURIComponent(query)}`)
 
-        if (!response.ok) {
+        console.debug('[Home] Received response status:', response.status);
+    if (!response.ok) {
           throw new Error("Failed to search videos")
         }
 
-        const data = await response.json()
-        setResults(data.items || [])
+        const data = await response.json();
+    if (data) {
+      console.debug('[Home] Search data retrieved from backend:', data);
+    } else {
+      console.warn('[Home] No search data received from backend.');
+    }
+    setResults(data.items || [])
       } catch (err) {
         setError("Error searching videos. Please try again.")
-        console.error(err)
+    console.error('[Home] Search fetch error:', err)
       } finally {
         setLoading(false)
       }

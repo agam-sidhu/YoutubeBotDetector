@@ -1,0 +1,29 @@
+# Exclude virtual environment
+.venv/
+venv/
+
+# Exclude Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Exclude Git files (if using git)
+.git/
+.gitignore
+
+# Exclude IDE/Editor config
+.vscode/
+.idea/
+
+# Exclude temporary/log files
+*.log
+*.tmp
+
+# Exclude OS-specific files
+.DS_Store
+Thumbs.db
+
+# Exclude deployment artifacts if not needed inside image
+app.yaml
+.gcloudignore

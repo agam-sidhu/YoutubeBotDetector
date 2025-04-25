@@ -44,7 +44,7 @@ model.to(device)
 model.eval()
 
 # Prepare the tokenizer.
-tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
+tokenizer = DistilBertTokenizer.from_pretrained('./model_files')
 
 # Load the scaler (from training) using pickle.
 with open("scaler.pkl", "rb") as f:
@@ -169,7 +169,7 @@ _bert_model.to(device)
 _bert_model.eval()
 
 # Prepare the tokenizer once
-_bert_tokenizer = DistilBertTokenizer.from_pretrained('distilbert-base-uncased')
+_bert_tokenizer = DistilBertTokenizer.from_pretrained('./model_files')
 
 # Load the scaler once
 with open(SCALER_PATH, "rb") as _f:

@@ -45,7 +45,7 @@ class CommentDataset(Dataset):
 
 # --- Model and vocab loaded ONCE at module level ---
 CNN_MODEL_PATH = "best_CNN_model.pth"
-CNN_VOCAB_PATH = "/Users/seunadekunle/school/deep_learning/YoutubeBotDetector2/cnn_vocab.txt"
+CNN_VOCAB_PATH = "cnn_vocab.txt"
 
 # Load vocab once
 _cnn_vocab = {}

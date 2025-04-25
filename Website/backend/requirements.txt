@@ -1,4 +1,6 @@
-flask
+Flask
+flask-cors
+gunicorn
 transformers
 scikit-learn
 matplotlib
@@ -9,3 +11,4 @@ pandas
 numpy
 torch
 google-api-python-client
+requests

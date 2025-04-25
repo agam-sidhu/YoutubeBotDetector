@@ -49,26 +49,32 @@ export function CommentsList({ videoId }: CommentsListProps) {
 
   useEffect(() => {
     const fetchComments = async () => {
+  console.debug('[CommentsList] Fetching comments for videoId:', videoId);
       if (!videoId) return
 
       setLoading(true)
       setError(null)
 
       try {
-        const FLASK_BASE_URL = process.env.NEXT_PUBLIC_FLASK_API_URL || 'http://localhost:5001'
+        const FLASK_BASE_URL = "https://youtube-bot-backend-670943429087.us-central1.run.app";
+        console.debug('[CommentsList] Sending request to:', `${FLASK_BASE_URL}/analyze`);
         const response = await fetch(`${FLASK_BASE_URL}/analyze`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ url: `https://www.youtube.com/watch?v=${videoId}`, model: 'all' }),
         })
 
+        console.debug('[CommentsList] Received response status:', response.status);
         if (!response.ok) {
           throw new Error('Failed to fetch comments')
         }
 
-        const data = await response.json()
-        console.log('API Response:', data) // Debug log
-
+        const data = await response.json();
+        if (data) {
+          console.debug('[CommentsList] Data retrieved from backend:', data);
+        } else {
+          console.warn('[CommentsList] No data received from backend.');
+        }
         // Check for backend error and surface it
         if (data.error) {
           setError(data.error)
@@ -117,14 +123,16 @@ export function CommentsList({ videoId }: CommentsListProps) {
           non_bots: total - bots,
         })
       } catch (err) {
+        console.error('[CommentsList] Fetch error:', err);
         setError("Error loading comments. Please try again.")
-        console.error(err)
       } finally {
         setLoading(false)
       }
     }
 
+    console.debug('[CommentsList] Starting fetchComments()');
     fetchComments()
+    console.debug('[CommentsList] Finished fetchComments()');
   }, [videoId])
 
   useEffect(() => {

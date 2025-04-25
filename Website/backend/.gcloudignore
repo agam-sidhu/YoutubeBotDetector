@@ -1,0 +1,40 @@
+# Exclude local development and cache files
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Exclude version control and config
+.git/
+.gitignore
+.gcloudignore
+
+# Exclude large model and data files not needed at runtime
+# best_CNN_model.pth
+# best_RNN_model.pth
+# best_model.pth
+# commentsForAPI.txt
+# excluded_commentsForAPI.txt
+# scaler.pkl
+*.csv
+*.ipynb
+*.log
+*.db
+*.sqlite3
+*.bak
+*.tmp
+*.swp
+*.env
+*.egg-info/
+*.egg
+
+# Exclude frontend and node_modules if present
+frontend/
+node_modules/
+
+# Exclude build/config files not needed
+/setup.cfg
+README.md
+
+# You can remove exclusions above for files you actually need at runtime!
