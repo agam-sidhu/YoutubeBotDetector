@@ -115,8 +115,8 @@ export function BotAnalyticsGraph({ videoId }: BotAnalyticsGraphProps) {
                   {/* <h2 className="text-lg font-bold">{videoTitle}</h2> */}
                   <div className="flex flex-wrap gap-4 mt-2">
                     <span className="bg-gray-100 rounded px-3 py-1 text-sm">Total Comments: {total}</span>
-                    <span className="bg-blue-100 rounded px-3 py-1 text-sm text-blue-800">Human Comments: {nonBots}</span>
-                    <span className="bg-green-100 rounded px-3 py-1 text-sm text-green-800">Bot Comments: {bots}</span>
+                    <span className="bg-green-100 rounded px-3 py-1 text-sm text-green-800">Human Comments: {nonBots}</span>
+                    <span className="bg-red-100 rounded px-3 py-1 text-sm text-red-800">Bot Comments: {bots}</span>
                   </div>
                 </div>
               )}
