@@ -46,6 +46,10 @@ vocab = {word: idx for idx, (word, _) in enumerate(vocab.most_common())}
 real_comments_vocab = Counter(real_comments_all_tokens)
 real_comments_vocab = {word: idx for idx, (word, _) in enumerate(real_comments_vocab.most_common())}
 
+with open("cnn_vocab", "w", encoding="utf-8") as file:
+    for word in vocab:
+        file.write(word + '\n')
+
 
 # Create a dataset class
 class CommentDataset(Dataset):
