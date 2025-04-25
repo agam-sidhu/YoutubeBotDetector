@@ -7,9 +7,9 @@ class CNN(torch.nn.Module):
     CNN model to test.
     """
 
-    def __init__(self, batch_size, embedding_dim, output_dim):
+    def __init__(self, batch_size, embedding_dim, output_dim, vocab_size):
         super(CNN, self).__init__()
-        self.embedding = nn.Embedding(16, embedding_dim)
+        self.embedding = nn.Embedding(vocab_size, embedding_dim)
         self.conv1 = nn.Conv1d(embedding_dim, batch_size, 5)
         # self.pool = nn.MaxPool2d(2, 2)
         self.conv2 = nn.Conv1d(batch_size, 4, 5)
