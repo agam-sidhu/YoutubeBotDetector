@@ -29,7 +29,7 @@ CLASS_WEIGHTS = [0.6, 1.4]  # More weight on bot class
 
 # Load the dataset
 print("Loading dataset...")
-df = pd.read_csv('/content/Youtube-Spam-Dataset.csv')
+df = pd.read_csv('data/Youtube Spam Dataset/Youtube-Spam-Dataset.csv')
 
 # Basic text preprocessing
 def clean_text(text):
@@ -206,7 +206,13 @@ class BotCommentClassifier(nn.Module):
         return output
 
 # Initialize model, optimizer, and loss function
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+if torch.backends.mps.is_available():
+    device = torch.device("mps")  # Mac GPU
+elif torch.cuda.is_available():
+    device = torch.device("cuda")  # NVIDIA GPU
+else:
+    device = torch.device("cpu")  # CPU fallback
+
 model = BotCommentClassifier(
     vocab_size, 
     EMBEDDING_DIM, 
@@ -229,6 +235,12 @@ loss_history = []
 epoch_numbers = []
 best_accuracy = 0
 patience_counter = 0
+
+auc_per_epoch = []
+precision_per_epoch = []
+f1_per_epoch = []
+recall_per_epoch = []
+best_epoch = 0
 
 for epoch in range(EPOCHS):
     model.train()
@@ -262,6 +274,8 @@ for epoch in range(EPOCHS):
     all_probs_epoch = []
 
     model.eval()
+    test_correct = 0
+    test_total = 0
     with torch.no_grad():
         for batch in train_loader:
             text = batch['text'].to(device)
@@ -276,12 +290,26 @@ for epoch in range(EPOCHS):
             all_preds_epoch.extend(predicted.cpu().numpy())
             all_probs_epoch.extend(probs[:, 1].cpu().numpy())
 
+            test_total += labels.size(0)
+            test_correct += (predicted == labels).sum().item()
+
+    test_accuracy = test_correct / test_total
+    test_accuracy_history.append(100 * test_accuracy)
+
+    if test_accuracy > best_accuracy:
+        best_accuracy = test_accuracy
+        best_epoch = epoch
+
     # Compute metrics
     precision = precision_score(all_labels, all_preds_epoch, zero_division=0)
     recall = recall_score(all_labels, all_preds_epoch, zero_division=0)
     f1 = f1_score(all_labels, all_preds_epoch, zero_division=0)
     roc_auc = roc_auc_score(all_labels, all_probs_epoch)
 
+    auc_per_epoch.append(roc_auc)
+    precision_per_epoch.append(precision)
+    f1_per_epoch.append(f1)
+    recall_per_epoch.append(recall)
     # Store for plotting
 
     loss_history.append(avg_loss)
@@ -289,8 +317,8 @@ for epoch in range(EPOCHS):
     
     # Store for plotting
     
-    loss_history.append(avg_loss)
-    epoch_numbers.append(epoch + 1)
+    # loss_history.append(avg_loss)
+    # epoch_numbers.append(epoch + 1)
 
     # Print everything
     print(f"Epoch {epoch+1}/{EPOCHS}, Loss: {avg_loss:.4f}")
@@ -304,30 +332,31 @@ for epoch in range(EPOCHS):
     # model.eval()
     # test_correct = 0
     # test_total = 0
-    
+
+
     # with torch.no_grad():
     #     for batch in test_loader:
     #         text = batch['text'].to(device)
     #         features = batch['features'].to(device) if batch['features'] is not None else None
     #         labels = batch['label'].to(device)
-            
+    #
     #         outputs = model(text, features)
     #         _, predicted = torch.max(outputs, 1)
-            
+    #
     #         test_total += labels.size(0)
     #         test_correct += (predicted == labels).sum().item()
-    
+    #
     # test_accuracy = test_correct / test_total
-    # test_accuracy_history.append(100 * test_accuracy) 
+    # test_accuracy_history.append(100 * test_accuracy)
     # print(f"Test Accuracy: {100*test_accuracy:.2f}%")
     
     # Early stopping
-    if test_accuracy > best_accuracy:
-        best_accuracy = test_accuracy
-        patience_counter = 0
-        # Save the best model
-        torch.save(model.state_dict(), 'best_RNN_model.pth')
-        print("Saved best model checkpoint.")
+    # if test_accuracy > best_accuracy:
+    #     best_accuracy = test_accuracy
+    #     patience_counter = 0
+    #     # Save the best model
+    #     torch.save(model.state_dict(), 'best_RNN_model.pth')
+    #     print("Saved best model checkpoint.")
     # else:
     #     patience_counter += 1
     #     if patience_counter >= EARLY_STOPPING_PATIENCE:
@@ -335,9 +364,9 @@ for epoch in range(EPOCHS):
     #         break
 
 # Load the best model
-Model.load_state_dict(torch.load('best_RNN_model.pth'))
+# model.load_state_dict(torch.load('best_RNN_model.pth'))
 
-Dictionary to store prediction results
+# Dictionary to store prediction results
 prediction_results = {}
 
 # Function to predict and calculate percentage of bot comments
@@ -400,7 +429,7 @@ def predict_bot_comments(model, filepath, dataset_name):
 
 # Predict on the datasets
 
-hobbits_file = '/content/hobbits_to_isengard.csv'
+hobbits_file = 'data/Real Comments/hobbits_to_isengard.csv'
 predict_bot_comments(model, hobbits_file, 'Hobbits To Isengard')
 
 # Create visualization
@@ -456,3 +485,11 @@ for i, dataset_name in enumerate(datasets):
 plt.tight_layout()
 plt.savefig('bot_detection_results.png', dpi=300)
 plt.show()
+
+
+with open("rnn_metrics", "w", encoding="utf-8") as file:
+    file.write("precision: %.4f\n" % precision_per_epoch[best_epoch])
+    file.write("recall: %.4f\n" % recall_per_epoch[best_epoch])
+    file.write("accuracy: %.4f\n" % accuracy_history[best_epoch])
+    file.write("f1_score: %.4f\n" % f1_per_epoch[best_epoch])
+    file.write("auc: %.4f\n" % auc_per_epoch[best_epoch])
