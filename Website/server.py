@@ -129,11 +129,14 @@ def analyze():
         # Only aggregate RNN and BERT results (skip CNN)
         rnn_result = run_rnn_inference_on_video(video_id)
         bert_result = run_bert(video_id)
+        cnn_result = run_cnn_inference_on_video(video_id)
 
         comments = []
         try:
             rnn_comments = rnn_result.get('comments', [])
             bert_comments = bert_result.get('comments', [])
+            cnn_comments = cnn_result.get('comments', [])
+            
             # Use RNN as base, fallback to BERT if empty
             base_comments = rnn_comments if rnn_comments else bert_comments
             for i, base_comment in enumerate(base_comments):
@@ -142,7 +145,8 @@ def analyze():
                     'text': base_comment.get('text', ''),
                     'modelResults': {
                         'rnnModel': rnn_comments[i]['modelResults']['rnnModel'] if i < len(rnn_comments) and 'modelResults' in rnn_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''},
-                        'bertModel': bert_comments[i]['modelResults']['bertModel'] if i < len(bert_comments) and 'modelResults' in bert_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''}
+                        'bertModel': bert_comments[i]['modelResults']['bertModel'] if i < len(bert_comments) and 'modelResults' in bert_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''},
+                        'cnnModel': cnn_comments[i]['modelResults']['cnnModel'] if i < len(cnn_comments) and 'modelResults' in cnn_comments[i] else {'isBot': False, 'confidence': 0, 'reason': ''}
                     }
                 }
                 comment_obj['snippet'] = base_comment.get('snippet', None)
@@ -155,7 +159,8 @@ def analyze():
         bots = sum([
             1 for c in comments if sum([
                 c['modelResults']['rnnModel']['isBot'],
-                c['modelResults']['bertModel']['isBot']
+                c['modelResults']['bertModel']['isBot'],
+                c['modelResults']['cnnModel']['isBot']
             ]) >= 1  # Mark as bot if either model says so
         ])
         humans = total - bots
@@ -169,13 +174,7 @@ def analyze():
             'video_title': bert_result.get('video_title', '')
         }
     else:
-        # Single model: inject per-comment predictions
-        # model_func = {'cnn': run_cnn_inference_on_video, 'rnn': run_rnn_inference_on_video, 'bert': run_bert}.get(model_type, run_bert)
-        # model_result = model_func(video_id)
-        # If CNN is requested, return error (or fallback to BERT)
-        if model_type == 'cnn':
-            return jsonify({'error': 'CNN model is temporarily unavailable due to missing vocabulary. Please use BERT or RNN.'}), 400
-        model_func = {'rnn': run_rnn_inference_on_video, 'bert': run_bert}.get(model_type, run_bert)
+        model_func = {'rnn': run_rnn_inference_on_video, 'bert': run_bert, 'cnn': run_cnn_inference_on_video}.get(model_type, run_bert)
         model_result = model_func(video_id)
         comments = model_result.get('comments', [])
         # Compose stats
