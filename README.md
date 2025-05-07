@@ -1,5 +1,1 @@
-### Demo
-
-<video src="https://drive.google.com/uc?id=19AOQvQcI6z8a2hOYQOZWtQKGXTPOE9aX" controls width="600">
-  Your browser does not support the video tag.
-</video>
+[Click here to watch the demo](https://www.youtube.com/watch?v=dzbseT1Zsws&ab_channel=seun)
