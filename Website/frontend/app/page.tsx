@@ -6,6 +6,7 @@ import { Loader2, Bot } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
+import { decodeHtml, decodeHtmlToString } from "@/lib/html-utils"
 
 interface SearchResult {
   id: {
@@ -164,8 +165,8 @@ export default function Home() {
                     </div>
                   </div>
                   <div className="p-4">
-                    <h3 className="font-semibold line-clamp-2">{video.snippet.title}</h3>
-                    <p className="text-sm text-gray-500 mt-1">{video.snippet.channelTitle}</p>
+                    <h3 className="font-semibold line-clamp-2">{decodeHtml(video.snippet.title)}</h3>
+                    <p className="text-sm text-gray-500 mt-1">{decodeHtml(video.snippet.channelTitle)}</p>
                   </div>
                 </Card>
               </Link>

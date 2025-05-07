@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge"
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 import { Button } from "@/components/ui/button"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { decodeHtml, decodeHtmlToString } from "@/lib/html-utils"
 
 interface ModelResult {
   isBot: boolean
@@ -241,7 +242,7 @@ export function CommentsList({ videoId }: CommentsListProps) {
                 </Avatar>
                 <span className="font-semibold">{author}</span>
               </div>
-              <div className="mt-2">{text}</div>
+              <div className="mt-2">{decodeHtml(text)}</div>
               <div className="mt-2">
                 <span className="text-xs text-gray-500">Model predictions:</span>
                 <div className="flex flex-row gap-2 mt-1">

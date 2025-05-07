@@ -7,6 +7,7 @@ import { BotAnalyticsGraph } from "@/components/bot-analytics-graph"
 import { Loader2, Bot, MessageSquare } from "lucide-react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Badge } from "@/components/ui/badge"
+import { decodeHtml, decodeHtmlToString } from "@/lib/html-utils"
 
 interface VideoPageProps {
   params: Promise<{
@@ -78,14 +79,14 @@ export default function VideoPage({ params }: VideoPageProps) {
         ) : (
           <div className="space-y-8">
             <div className="bg-white rounded-lg shadow-sm overflow-hidden">
-              <VideoPlayer videoId={videoId} title={videoDetails?.title || ""} />
+              <VideoPlayer videoId={videoId} title={decodeHtmlToString(videoDetails?.title) || ""} />
 
               <div className="p-4">
-                <h1 className="text-xl font-bold">{videoDetails?.title}</h1>
+                <h1 className="text-xl font-bold">{decodeHtml(videoDetails?.title)}</h1>
 
                 <div className="flex flex-wrap items-center gap-4 mt-3">
                   <Badge variant="outline" className="flex items-center gap-1">
-                    <span>{videoDetails?.channelTitle}</span>
+                    <span>{decodeHtml(videoDetails?.channelTitle)}</span>
                   </Badge>
 
                   <div className="flex items-center gap-1 text-sm text-gray-500">
