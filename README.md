@@ -1,5 +1,5 @@
+
 ### Demo
 
-<video src="https://github.com/dsamia25/YoutubeBotDetector2/raw/main/docs/compressed_bot_video.mp4" controls width="600">
-  Your browser does not support the video tag.
-</video>
+
+<video src="https://github.com/user-attachments/assets/856fcb5d-0e53-4231-b5dc-75ae3e4e47f0" controls></video>
